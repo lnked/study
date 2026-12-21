@@ -1,0 +1,9 @@
+.superdesign/
+.DS_Store
+node_modules/
+web/dist/
+coverage/
+*.tsbuildinfo
+api/server
+.env
+.env.*

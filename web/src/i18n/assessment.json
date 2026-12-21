@@ -1,0 +1,728 @@
+{
+  "Зачёт сохранён": [
+    "Credit retained",
+    "Crédito retenido",
+    "Crédito retido",
+    "Rückbehalt",
+    "Crédit conservé",
+    "已保留通过记录"
+  ],
+  "Ваш результат": [
+    "Your result",
+    "Tu resultado",
+    "O seu resultado",
+    "Dein Ergebnis",
+    "Votre résultat",
+    "你的结果"
+  ],
+  "Условия зачёта": [
+    "Passing requirements",
+    "Requisitos para aprobar",
+    "Requisitos para aprovação",
+    "Voraussetzungen zum Bestehen",
+    "Conditions de réussite",
+    "通过条件"
+  ],
+  "Решено задач": [
+    "Tasks solved",
+    "Tareas resueltas",
+    "Tarefas resolvidas",
+    "Aufgaben gelöst",
+    "Tâches résolues",
+    "已解决的任务"
+  ],
+  "Контрольная зачтена": [
+    "Final task passed",
+    "Final task passed",
+    "A tarefa final foi aprovada",
+    "Endgültige Aufgabe erfüllt",
+    "La tâche finale est passée",
+    "最终考核已通过"
+  ],
+  "Контрольная": [
+    "Final task",
+    "Prueba final",
+    "Prova final",
+    "Abschlussaufgabe",
+    "Épreuve finale",
+    "最终考核"
+  ],
+  "Самостоятельно": [
+    "Solved independently",
+    "Sin ayuda",
+    "Sem ajuda",
+    "Selbstständig",
+    "En autonomie",
+    "独立完成"
+  ],
+  "Зачтено с решением": [
+    "Solved with the solution",
+    "Resuelto con la solución",
+    "Resolvido com a solução",
+    "Gelöst mit der Lösung",
+    "Résolue avec la solution",
+    "查看解答后通过"
+  ],
+  "Балл сохранён · Можно решить самостоятельно": [
+    "Credit retained · You can still solve this independently",
+    "Crédito retenido · Todavía puede resolver esto de forma independiente",
+    "Crédito retido · Você ainda pode resolver isso de forma independente",
+    "Kredit beibehalten · Sie können dies immer noch unabhängig lösen",
+    "Crédit retenu · Vous pouvez toujours résoudre cela indépendamment",
+    "已保留得分 · 仍可独立完成"
+  ],
+  "Решение просмотрено": [
+    "Solution viewed",
+    "Solución vista",
+    "Solução visualizada",
+    "Lösung betrachtet",
+    "Solution vue",
+    "已查看解答"
+  ],
+  "Выполнено": ["Completed", "Completado", "Concluído", "Abgeschlossen", "Achevé", "已完成"],
+  "Осталось": ["Remaining", "Permaneciendo", "Restante", "Verbleibend", "Rester", "待完成"],
+  "Запрос отменён. Обновите итоги, чтобы проверить зачёт.": [
+    "Request canceled. Refresh the results to check your credit.",
+    "Solicitud cancelada. Reduzca los resultados para comprobar su crédito.",
+    "Pedido cancelado. Atualizar os resultados para verificar o seu crédito.",
+    "Anfrage storniert. Aktualisieren Sie die Ergebnisse, um Ihren Kredit zu überprüfen.",
+    "Demande annulée. Rafraîchir les résultats pour vérifier votre crédit.",
+    "请求已取消。请刷新结果以查看是否通过。"
+  ],
+  "Проверяем решение…": [
+    "Checking the solution…",
+    "Comprobando la solución...",
+    "A verificar a solução...",
+    "Die Lösung prüfen...",
+    "Vérification de la solution...",
+    "正在检查解答…"
+  ],
+  "Задача зачтена.": [
+    "Task passed.",
+    "La tarea pasó.",
+    "Tarefa aprovada.",
+    "Aufgabe bestanden.",
+    "La tâche est passée.",
+    "任务已通过。"
+  ],
+  "Вывод отличается.": [
+    "The output differs.",
+    "La salida difiere.",
+    "A saída difere.",
+    "Der Output unterscheidet sich.",
+    "La sortie est différente.",
+    "输出不一致。"
+  ],
+  "Вариант изменился. Вернитесь к списку и откройте задачу снова.": [
+    "The variant has changed. Go back to the list and reopen the task.",
+    "La variante ha cambiado. Go de vuelta a la lista y reabrir la tarea.",
+    "A variante mudou. Go de volta para a lista e reabrir a tarefa.",
+    "Die Variante hat sich geändert. Go zurück zur Liste und öffnen Sie die Aufgabe erneut.",
+    "La variante a changé. Go retour à la liste et rouvrir la tâche.",
+    "任务版本已更改。请返回列表并重新打开任务。"
+  ],
+  "Здесь функция возвращает строку. Например, `return fmt.Sprint(\"Дом \", n)` вернёт «Дом 4», а при вызове `Solve(9)` — «Дом 9».": [
+    "This function returns a string. For example, `return fmt.Sprint(\"Дом \", n)` gives «Дом 4» for `Solve(4)` and «Дом 9» for `Solve(9)`.",
+    "Esta función devuelve una cadena. Por ejemplo, `return fmt.Sprint(\"Дом \", n)` da «Дом 4» con `Solve(4)` y «Дом 9» con `Solve(9)`.",
+    "Esta função retorna uma string. Por exemplo, `return fmt.Sprint(\"Дом \", n)` retorna «Дом 4» para `Solve(4)` e «Дом 9» para `Solve(9)`.",
+    "Diese Funktion gibt einen String zurück. So ergibt `return fmt.Sprint(\"Дом \", n)` bei `Solve(4)` den Text „Дом 4“ und bei `Solve(9)` den Text „Дом 9“.",
+    "Cette fonction renvoie une chaîne. Par exemple, `return fmt.Sprint(\"Дом \", n)` donne « Дом 4 » pour `Solve(4)` et « Дом 9 » pour `Solve(9)`.",
+    "此函数返回字符串。例如，使用 `return fmt.Sprint(\"Дом \", n)` 时，`Solve(4)` 返回“Дом 4”，而 `Solve(9)` 返回“Дом 9”。"
+  ],
+  "После просмотра решения вы получите новую контрольную.": [
+    "Viewing the solution will give you a new final task.",
+    "Ver la solución te dará una nueva tarea final.",
+    "Ver a solução lhe dará uma nova tarefa final.",
+    "Wenn Sie sich die Lösung ansehen, erhalten Sie eine neue letzte Aufgabe.",
+    "La vision de la solution vous donnera une nouvelle tâche finale.",
+    "查看解答后，你将获得新的最终考核题。"
+  ],
+  "Полученный зачёт сохранится.": [
+    "You will keep your credit.",
+    "Tú mantendrás tu crédito.",
+    "Vais ficar com o teu crédito.",
+    "Du wirst deinen Kredit behalten.",
+    "Vous garderez votre crédit.",
+    "已获得的通过记录将保留。"
+  ],
+  "После просмотра решения для самостоятельного зачёта понадобится новый вариант.": [
+    "After viewing the solution you will need a new variant to earn independent credit.",
+    "Después de ver la solución necesitará una nueva variante para ganar crédito independiente.",
+    "Depois de ver a solução, você precisará de uma nova variante para ganhar crédito independente.",
+    "Nachdem Sie die Lösung angesehen haben, benötigen Sie eine neue Variante, um einen unabhängigen Kredit zu erhalten.",
+    "Après avoir vu la solution, vous aurez besoin d'une nouvelle variante pour gagner du crédit indépendant.",
+    "查看解答后，需要使用新版本才能获得独立完成的记录。"
+  ],
+  "Показать решение": [
+    "Show solution",
+    "Mostrar solución",
+    "Mostrar solução",
+    "Lösung anzeigen",
+    "Afficher la solution",
+    "查看解答"
+  ],
+  "Следующая подсказка": [
+    "Next hint",
+    "Siguiente pista",
+    "Próxima dica",
+    "Nächster Hinweis",
+    "Indice suivant",
+    "下一条提示"
+  ],
+  "Получить подсказку": [
+    "Get a hint",
+    "Obtener una pista",
+    "Obter dica",
+    "Hinweis anzeigen",
+    "Obtenir un indice",
+    "获取提示"
+  ],
+  "Код превышает 32 КиБ": [
+    "Code exceeds 32 KiB",
+    "El código supera el 32 KiB",
+    "Código superior a 32 KiB",
+    "Code überschreitet 32 KiB",
+    "Code supérieur à 32 KiB",
+    "代码超过 32 KiB"
+  ],
+  "Черновик в этой вкладке": [
+    "Draft in this tab",
+    "Borrador en esta pestaña",
+    "Rascunho nesta página",
+    "Entwurf in diesem Tab",
+    "Ébauche dans cet onglet",
+    "草稿保存在此标签页"
+  ],
+  "Не удалось сохранить черновик": [
+    "Could not save draft",
+    "No se puede salvar el proyecto",
+    "Não foi possível salvar o rascunho",
+    "Konnte den Entwurf nicht retten",
+    "Impossible d'enregistrer le projet",
+    "无法保存草稿"
+  ],
+  "Вернуть шаблон": [
+    "Restore template",
+    "Restaurar plantilla",
+    "Restaurar modelo",
+    "Vorlage wiederherstellen",
+    "Rétablir le modèle",
+    "恢复模板"
+  ],
+  "← Все задачи этапа": [
+    "← All tasks in this stage",
+    "← Todas las tareas de la etapa",
+    "← Todas as tarefas da etapa",
+    "← Alle Aufgaben der Etappe",
+    "← Tous les exercices de l’étape",
+    "← 本阶段所有任务"
+  ],
+  "решено": ["solved", "resueltas", "resolvidas", "gelöst", "résolus", "已解决"],
+  "Решение предыдущего варианта №": [
+    "Solution for the previous variant",
+    "Solución para la variante anterior",
+    "Solução para a variante anterior",
+    "Lösung für die vorherige Variante",
+    "Solution pour la variante précédente",
+    "上一版本的解答，版本号"
+  ],
+  "Для зачёта решите новый вариант ниже.": [
+    "Solve the new variant below to earn credit.",
+    "Solve la nueva variante a continuación para ganar crédito.",
+    "Solve a nova variante abaixo para ganhar crédito.",
+    "Solve die neue Variante unten, um Kredit zu verdienen.",
+    "Solve la nouvelle variante ci-dessous pour gagner du crédit.",
+    "请完成下方新版本的任务以获得通过记录。"
+  ],
+  "Этап пройден": [
+    "Stage passed",
+    "Etapa pasada",
+    "Fase aprovada",
+    "Vorübergegangene Stufe",
+    "Étape franchie",
+    "阶段已通过"
+  ],
+  "Практический проект": [
+    "Practical project",
+    "Proyecto práctico",
+    "Projecto prático",
+    "Praktisches Projekt",
+    "Projet pratique",
+    "实践项目"
+  ],
+  "Приёмка выпускного проекта": [
+    "Final project review",
+    "Examen final del proyecto",
+    "Revisão final do projecto",
+    "Endgültige Projektprüfung",
+    "Examen final du projet",
+    "毕业项目验收"
+  ],
+  "Зачёт в учебнике проверяет вычисления над объявлениями. Сам HTTP-сервис проверяется отдельно на компьютере.": [
+    "This assessment checks calculations on ads. Test the HTTP service separately on your computer.",
+    "Esta evaluación comprueba los cálculos de anuncios. Prueba el servicio HTTP por separado en tu computadora.",
+    "Esta avaliação verifica os cálculos dos anúncios. Teste o serviço HTTP separadamente no seu computador.",
+    "Testen Sie den Dienst HTTP separat auf Ihrem Computer.",
+    "Cette évaluation vérifie les calculs sur les annonces. Testez le service HTTP séparément sur votre ordinateur.",
+    "本次考核检查分类信息的计算逻辑。HTTP 服务需要在你的电脑上单独测试。"
+  ],
+  "Откройте labs/README.md в проекте. Запустите `go test ./...` из папки labs, проверьте доступ к операциям записи, обработку ошибок, отмену и запуск в Docker. Приложите описание API и результаты проверок.": [
+    "Open labs/README.md in the project. Run `go test ./...` from the labs directory. Check write permissions, error handling, cancellation and startup in Docker. Include an API description and test results.",
+    "Abrir labs/README.md en el proyecto. Ejecutar `go test ./...` desde el directorio de laboratorios. Compruebe los permisos de escritura, manipulación de errores, cancelación y puesta en marcha en Docker. Incluya una descripción API y resultados de prueba.",
+    "Abra labs/README.md no projeto. Execute `go test ./...` do diretório labs. Verifique permissões de escrita, manipulação de erros, cancelamento e inicialização em Docker. Inclua uma descrição de API e resultados de teste.",
+    "labs/README.md im Projekt öffnen, `go test ./...` aus dem Laborverzeichnis ausführen, Schreibberechtigungen, Fehlerbehandlung, Löschung und Start in Docker überprüfen, eine API-Beschreibung und Testergebnisse einfügen.",
+    "Ouvrez labs/README.md dans le projet. Exécutez `go test ./...` à partir du répertoire des laboratoires. Vérifiez les permissions d'écriture, la gestion des erreurs, l'annulation et le démarrage en Docker. Inclure une description API et les résultats de test.",
+    "打开项目中的 labs/README.md。在 labs 目录中运行 `go test ./...`，检查写入权限、错误处理、取消操作和 Docker 启动。附上 API 说明和测试结果。"
+  ],
+  "· Вариант": ["· Variant", "· Variante", "· Variante", "· Variante", "· Variante", "· 版本"],
+  "Вы прошли этап по прежней программе. Новые задачи доступны для практики.": [
+    "You passed this stage under the previous curriculum. You can practice with the new tasks.",
+    "Pasaste esta etapa bajo el currículo anterior. Puedes practicar con las nuevas tareas.",
+    "Você passou nesta etapa sob o currículo anterior. Você pode praticar com as novas tarefas.",
+    "Sie haben diese Phase unter dem vorherigen Lehrplan bestanden. Sie können mit den neuen Aufgaben üben.",
+    "Vous avez passé cette étape dans le programme précédent. Vous pouvez pratiquer avec les nouvelles tâches.",
+    "你已按旧课程完成此阶段。新任务可用于练习。"
+  ],
+  "Все уроки завершены": [
+    "All lessons completed",
+    "Todas las lecciones completadas",
+    "Todas as lições concluídas",
+    "Alle Lektionen abgeschlossen",
+    "Tous les enseignements sont terminés",
+    "所有课程已完成"
+  ],
+  "Решено": ["Solved", "Resueltas", "Resolvidas", "Gelöst", "Résolus", "已解决"],
+  "· нужно": ["· required", "· se requieren", "· mínimo", "· erforderlich", "· minimum", "· 需要"],
+  "· нужно 2": [
+    "· required 2",
+    "· se requieren 2",
+    "· mínimo 2",
+    "· erforderlich 2",
+    "· minimum 2",
+    "· 需要 2"
+  ],
+  "Контрольная без просмотра решения": [
+    "Complete the final task without viewing the solution",
+    "Completar la tarea final sin ver la solución",
+    "Complete a tarefa final sem visualizar a solução",
+    "Beenden Sie die letzte Aufgabe, ohne die Lösung anzusehen",
+    "Terminer la tâche finale sans visionner la solution",
+    "不查看解答完成最终考核"
+  ],
+  "Следующий этап": [
+    "Next stage",
+    "Siguiente etapa",
+    "Próxima etapa",
+    "Nächste Phase",
+    "Prochaine étape",
+    "下一阶段"
+  ],
+  "Вернуться к программе": [
+    "Back to the course",
+    "Volver al curso",
+    "De volta ao curso",
+    "Zurück zum Kurs",
+    "Retour au cours",
+    "返回课程"
+  ],
+  "Первые три подсказки не влияют на зачёт. После просмотра решения возьмите новый вариант, чтобы решить задачу самостоятельно.": [
+    "The first three hints do not affect credit. After viewing the solution, choose a new variant to solve the task independently.",
+    "Las tres primeras insinuaciones no afectan el crédito. Después de ver la solución, elija una nueva variante para resolver la tarea de forma independiente.",
+    "As três primeiras dicas não afetam o crédito. Após visualizar a solução, escolha uma nova variante para resolver a tarefa de forma independente.",
+    "Die ersten drei Hinweise haben keinen Einfluss auf den Kredit. Wählen Sie nach dem Betrachten der Lösung eine neue Variante, um die Aufgabe unabhängig zu lösen.",
+    "Les trois premiers indices n'affectent pas le crédit. Après avoir visionné la solution, choisissez une nouvelle variante pour résoudre la tâche indépendamment.",
+    "前三条提示不影响通过记录。查看解答后，请选择新版本来独立完成任务。"
+  ],
+  "Как проверяем": [
+    "How grading works",
+    "Cómo se evalúa",
+    "Como avaliamos",
+    "So wird geprüft",
+    "Comment fonctionne la vérification",
+    "评测方式"
+  ],
+  "«Запустить» выполняет ваш пример. «Проверить» сверяет вывод и вызывает `Solve` с аргументом из примера и другими числами. Всего проверок —": [
+    "Run executes your example. Check compares the output and calls `Solve` with the example argument and other numbers. Total checks —",
+    "«Ejecutar» ejecuta el ejemplo. «Comprobar» compara la salida y llama a `Solve` con el argumento del ejemplo y otros números. Total de pruebas —",
+    "«Executar» roda seu exemplo. «Verificar» compara a saída e chama `Solve` com o argumento do exemplo e outros números. Total de testes —",
+    "„Ausführen“ startet dein Beispiel. „Prüfen“ vergleicht die Ausgabe und ruft `Solve` mit dem Beispielwert und weiteren Zahlen auf. Anzahl der Tests —",
+    "« Exécuter » lance votre exemple. « Vérifier » compare la sortie et appelle `Solve` avec l’argument de l’exemple et d’autres nombres. Nombre de tests —",
+    "“运行”会执行示例。“检查”会比对输出，并用示例参数和其他数值调用 `Solve`。测试总数为"
+  ],
+  "Сохраните `main` и импорт `fmt` из шаблона. Возвращайте ответ через `return`.": [
+    "Keep `main` and the `fmt` import from the template. Use `return` to return your answer.",
+    "Conserva `main` y la importación de `fmt` de la plantilla. Devuelve la respuesta con `return`.",
+    "Mantenha `main` e a importação de `fmt` do modelo. Use `return` para retornar a resposta.",
+    "Behalte `main` und den Import von `fmt` aus der Vorlage bei. Gib die Antwort mit `return` zurück.",
+    "Gardez `main` et l’import de `fmt` du modèle. Renvoyez la réponse avec `return`.",
+    "保留模板中的 `main` 和 `fmt` 导入。用 `return` 返回结果。"
+  ],
+  "Как работает Solve": [
+    "How Solve works",
+    "Cómo funciona Solve",
+    "Como funciona o Solve",
+    "Wie Solve funktioniert",
+    "Comment fonctionne Solve",
+    "Solve 的工作原理"
+  ],
+  "В записи `Solve(n int)` буква `n` обозначает целое число, которое программа передаст функции. При вызове `Solve(4)` внутри функции `n` равно 4.": [
+    "In `Solve(n int)`, `n` is the integer passed to the function. When calling `Solve(4)`, the value of `n` inside the function is 4.",
+    "En `Solve(n int)`, `n` es el entero pasó a la función. Al llamar `Solve(4)`, el valor de `n` dentro de la función es 4.",
+    "Em `Solve(n int)`, `n` é o inteiro passado para a função. Ao chamar `Solve(4)`, o valor de `n` dentro da função é 4.",
+    "In `Solve(n int)` ist `n` die ganze Zahl, die an die Funktion übergeben wird Beim Aufruf von `Solve(4)` ist der Wert von `n` innerhalb der Funktion 4.",
+    "En `Solve(n int)`, `n` est l'entier passé à la fonction. En appelant `Solve(4)`, la valeur de `n` à l'intérieur de la fonction est 4.",
+    "在 `Solve(n int)` 中，`n` 表示程序传入的整数。调用 `Solve(4)` 时，函数内 `n` 的值为 4。"
+  ],
+  "Например, если написать `return n + 17`, функция вернёт 21. При вызове `Solve(9)` тот же код вернёт 26.": [
+    "For example, `return n + 17` returns 21. When calling `Solve(9)`, the same code returns 26.",
+    "Por ejemplo, `return n + 17` devuelve 21. Al llamar `Solve(9)`, el mismo código devuelve 26.",
+    "Por exemplo, `return n + 17` retorna 21. Ao chamar `Solve(9)`, o mesmo código retorna 26.",
+    "Beispielsweise gibt `return n + 17` 21 zurück, während beim Aufruf von `Solve(9)` der gleiche Code 26 zurückgibt.",
+    "Par exemple, `return n + 17` retourne 21. En appelant `Solve(9)`, le même code renvoie 26.",
+    "例如，写下 `return n + 17` 会返回 21。调用 `Solve(9)` 时，同样的代码会返回 26。"
+  ],
+  "Попробуйте поменять аргумент в `main` и нажать «Запустить». Перед проверкой верните исходный аргумент.": [
+    "Try changing the argument in `main` and select Run. Restore the original argument before checking.",
+    "Trate de cambiar el argumento en `main` y seleccione Run. Restaurar el argumento original antes de comprobar.",
+    "Tente mudar o argumento em `main` e selecione Executar. Restaure o argumento original antes de verificar.",
+    "Versuchen Sie, das Argument in `main` zu ändern und wählen Sie Ausführen aus. Stellen Sie das ursprüngliche Argument wieder her, bevor Sie es überprüfen.",
+    "Essayez de modifier l'argument en `main` et sélectionnez Exécuter. Restaurer l'argument original avant de vérifier.",
+    "试着修改 `main` 中的参数，然后点击“运行”。检查前请恢复原始参数。"
+  ],
+  "Остаток от деления на два помогает проверить чётность. Для положительного нечётного числа выражение `n % 2` равно 1, для чётного — 0.": [
+    "Use the remainder after division by two to check parity. For positive odd numbers `n % 2` is 1. For even numbers it is 0.",
+    "Utilice el resto después de la división por dos para comprobar la paridad. Para números extraños positivos `n % 2` es 1. Para números uniformes es 0.",
+    "Use o restante após a divisão por dois para verificar a paridade. Para números ímpares positivos `n % 2` é 1. Para números pares é 0.",
+    "Für positive ungerade Zahlen ist `n % 2` 1 und für gerade Zahlen 0.",
+    "Utilisez le reste après division par deux pour vérifier la parité. Pour les nombres impairs positifs `n % 2` est 1. Pour les nombres égaux, il est 0.",
+    "用除以二的余数判断奇偶性。对于正奇数，`n % 2` 等于 1，对于偶数则等于 0。"
+  ],
+  "Проверяется точное совпадение вывода, включая перенос строки в конце.": [
+    "The output must match exactly, including the final newline.",
+    "La salida debe coincidir exactamente, incluyendo la última línea.",
+    "A saída deve corresponder exatamente, incluindo a última nova linha.",
+    "Die Ausgabe muss genau übereinstimmen, einschließlich der endgültigen Newline.",
+    "La sortie doit correspondre exactement, y compris la nouvelle ligne finale.",
+    "输出必须完全一致，包括末尾的换行符。"
+  ],
+  "Подсказки": ["Hints", "Pistas", "Dicas", "Hinweise", "Indices", "提示"],
+  "из 4": ["of 4", "de 4", "de 4", "von 4", "sur 4", "/ 4"],
+  "Решение просмотрено. Можно заработать самостоятельный зачёт на другом варианте.": [
+    "Solution viewed. You can earn independent credit with another variant.",
+    "Solución vista. Usted puede ganar crédito independiente con otra variante.",
+    "Solução visualizada. Você pode ganhar crédito independente com outra variante.",
+    "Lösung angesehen. Sie können unabhängige Kredite mit einer anderen Variante verdienen.",
+    "Solution vue. Vous pouvez gagner un crédit indépendant avec une autre variante.",
+    "已查看解答。你可以通过另一个版本获得独立完成的记录。"
+  ],
+  "Взять новый вариант": [
+    "Get a new variant",
+    "Obtener otra variante",
+    "Obter nova variante",
+    "Neue Variante anfordern",
+    "Obtenir une nouvelle variante",
+    "获取新版本"
+  ],
+  "Посмотреть итоги": [
+    "View results",
+    "Ver resultados",
+    "Ver os resultados",
+    "Sichtergebnisse",
+    "Afficher les résultats",
+    "查看结果"
+  ],
+  "Следующая задача": [
+    "Next task",
+    "Siguiente tarea",
+    "Próxima tarefa",
+    "Nächste Aufgabe",
+    "Tâche suivante",
+    "下一题"
+  ],
+  "Ошибка компиляции": [
+    "Compilation error",
+    "Error de compilación",
+    "Erro de compilação",
+    "Kompilationsfehler",
+    "Erreur de compilation",
+    "编译错误"
+  ],
+  "Время вышло. Проверьте, завершается ли цикл.": [
+    "Time limit exceeded. Check that the loop terminates.",
+    "El límite de tiempo excedió. Comprueba que el bucle termina.",
+    "O tempo limite foi ultrapassado. Verifique se o ciclo termina.",
+    "Zeitlimit überschritten. Prüfen Sie, ob die Schleife endet.",
+    "Vérifiez que la boucle se termine.",
+    "已超时。请检查循环能否结束。"
+  ],
+  "Вывод превысил 16 КиБ. Сократите число сообщений.": [
+    "Output exceeds 16 KiB. Print fewer messages.",
+    "La salida supera 16 KiB. Imprima menos mensajes.",
+    "Saída superior a 16 KiB. Imprima menos mensagens.",
+    "Die Ausgabe übersteigt 16 KiB. Drucken Sie weniger Nachrichten.",
+    "Sortie supérieure à 16 KiB. Imprimez moins de messages.",
+    "输出超过 16 KiB，请减少输出内容。"
+  ],
+  "Очередь заполнена. Повторите запуск через несколько секунд.": [
+    "The queue is full. Try again in a few seconds.",
+    "La cola está llena, intente de nuevo en unos segundos.",
+    "A fila está cheia. Tente novamente em alguns segundos.",
+    "Die Warteschlange ist voll. Versuchen Sie es in wenigen Sekunden noch einmal.",
+    "La file d'attente est pleine. Essayez encore en quelques secondes.",
+    "队列已满，请稍后重试。"
+  ],
+  "Среда запуска недоступна. Код не будет запущен вне неё.": [
+    "The runtime is unavailable. Code cannot run outside it.",
+    "El tiempo de ejecución es indisponible. El código no puede funcionar fuera de él.",
+    "O tempo de execução não está disponível. O código não pode ser executado fora dele.",
+    "Die Laufzeit ist nicht verfügbar. Code kann nicht außerhalb davon laufen.",
+    "L'exécution n'est pas possible. Le code ne peut pas s'exécuter en dehors de celui-ci.",
+    "运行环境不可用。不会在该环境之外运行代码。"
+  ],
+  "Не удалось получить результат. Проверьте соединение.": [
+    "Could not get the result. Check your connection.",
+    "No pude conseguir el resultado. Revisa tu conexión.",
+    "Não foi possível obter o resultado. Verifique a sua ligação.",
+    "Konnte das Ergebnis nicht bekommen. Überprüfen Sie Ihre Verbindung.",
+    "Impossible d'obtenir le résultat. Vérifiez votre connexion.",
+    "无法获取结果。请检查网络连接。"
+  ],
+  "Проверить": ["Check", "Comprobar", "Verificar", "Prüfen", "Vérifier", "检查"],
+  "Сначала исправьте синтаксис Go.": [
+    "Fix the Go syntax first.",
+    "Arregla primero la sintaxis Go.",
+    "Corrija primeiro a sintaxe Go.",
+    "Beheben Sie zuerst die Go-Syntax.",
+    "Fixez d'abord la syntaxe Go.",
+    "请先修复 Go 语法错误。"
+  ],
+  "Не удалось выполнить запрос. Проверьте подключение и размер кода.": [
+    "Request failed. Check your connection and code size.",
+    "La solicitud falló. Compruebe su conexión y tamaño de código.",
+    "Falha na solicitação. Verifique sua conexão e tamanho do código.",
+    "Anfrage fehlgeschlagen. Überprüfen Sie die Verbindungs- und Codegröße.",
+    "Demande échouée. Vérifiez votre connexion et la taille du code.",
+    "请求失败。请检查网络连接和代码大小。"
+  ],
+  "Свернуть": [
+    "Exit full screen",
+    "Exit pantalla completa",
+    "Sair da tela cheia",
+    "Vollbildausstieg",
+    "Sortie en plein écran",
+    "退出全屏"
+  ],
+  "На весь экран": [
+    "Full screen",
+    "Pantalla completa",
+    "Ecrã completo",
+    "Vollständiger Bildschirm",
+    "Plein écran",
+    "全屏"
+  ],
+  "Ошибка запуска": [
+    "Run failed",
+    "Corre falló.",
+    "A execução falhou",
+    "Lauf fehlgeschlagen",
+    "L'exécution a échoué",
+    "运行失败"
+  ],
+  "Тест пройден": [
+    "Test passed",
+    "Prueba pasada",
+    "Passado o teste",
+    "Test bestanden",
+    "Essai réussi",
+    "测试通过"
+  ],
+  "Свой тест": [
+    "Custom test",
+    "Prueba personalizada",
+    "Teste personalizado",
+    "Zollprüfung",
+    "Test personnalisé",
+    "自定义测试"
+  ],
+  "Проверяется полный main.go. Ввод доступен через os.Stdin. На зачёт этот запуск не влияет.": [
+    "This runs the entire main.go file. Input is available via os.Stdin. This run does not affect credit.",
+    "Esto ejecuta todo el archivo main.go. La entrada está disponible a través de os.Stdin. Esta ejecución no afecta el crédito.",
+    "Isto executa todo o arquivo main.go. Entrada está disponível via os.Stdin. Esta execução não afeta o crédito.",
+    "Diese Datei führt die gesamte main.go-Datei aus. Die Eingabe ist über os.Stdin verfügbar. Diese Ausführung hat keinen Einfluss auf den Kredit.",
+    "Cette exécution fonctionne avec le fichier main.go entier. L'entrée est disponible via os.Stdin. Cette exécution n'affecte pas le crédit.",
+    "此处运行完整的 main.go，可通过 os.Stdin 读取输入。此次运行不影响通过记录。"
+  ],
+  "Стандартный ввод": [
+    "Standard input",
+    "Entrada estándar",
+    "Entrada padrão",
+    "Standard-Input",
+    "Entrée standard",
+    "标准输入"
+  ],
+  "Выполнить тест": [
+    "Run test",
+    "Prueba de ejecución",
+    "Executar o teste",
+    "Laufprüfung",
+    "Essai d ' essai",
+    "运行测试"
+  ],
+  "Отменить запрос": [
+    "Cancel request",
+    "Solicitud de cancelación",
+    "Cancelar pedido",
+    "Stornierungsantrag",
+    "Annuler la demande",
+    "取消请求"
+  ],
+  "Ctrl / ⌘ + Enter — запуск · Shift + Ctrl / ⌘ + Enter — проверка": [
+    "Ctrl / ⌘ + Enter — run · Shift + Ctrl / ⌘ + Enter — check",
+    "Ctrl / ⌘ + Enter — ejecutar · Shift + Ctrl / ⌘ + Enter — comprobar",
+    "Ctrl / ⌘ + Enter — execução · Shift + Ctrl / ⌘ + Enter — verificação",
+    "Ctrl / ⌘ + Enter — Lauf · Shift + Ctrl / ⌘ + Enter — Überprüfung",
+    "Ctrl / ⌘ + Enter — exécution · Shift + Ctrl / ⌘ + Enter — contrôle",
+    "Ctrl / ⌘ + Enter — 运行 · Shift + Ctrl / ⌘ + Enter — 检查"
+  ],
+  "Уберите лишний импорт или используйте пакет в программе.": [
+    "Remove the unused import or use the package in the program.",
+    "Eliminar la importación no utilizada o utilizar el paquete en el programa.",
+    "Remova a importação não utilizada ou use o pacote no programa.",
+    "Entfernen Sie den unbenutzten Import oder verwenden Sie das Paket im Programm.",
+    "Supprimer l'importation inutilisée ou utiliser le paquet dans le programme.",
+    "删除未使用的导入，或在程序中使用该包。"
+  ],
+  "В Go локальную переменную нужно использовать. Проверьте, где читается её значение.": [
+    "Go requires local variables to be used. Check where the value is read.",
+    "Go requiere que se utilicen variables locales. Compruebe dónde se lee el valor.",
+    "Go requer que as variáveis locais sejam usadas. Verifique onde o valor é lido.",
+    "Go erfordert, dass lokale Variablen verwendet werden.",
+    "Go exige l'utilisation de variables locales. Vérifiez où la valeur est lue.",
+    "Go 要求使用局部变量。检查在哪里读取了它的值。"
+  ],
+  "Проверьте написание имени, регистр букв и область видимости переменной или функции.": [
+    "Check the spelling, capitalization and scope of the variable or function.",
+    "Revise la ortografía, capitalización y alcance de la variable o función.",
+    "Verifique a ortografia, capitalização e escopo da variável ou função.",
+    "Überprüfen Sie die Schreibweise, Kapitalisierung und Umfang der Variablen oder Funktion.",
+    "Vérifiez l'orthographe, la capitalisation et la portée de la variable ou de la fonction.",
+    "检查变量或函数名称的拼写、大小写及作用域。"
+  ],
+  "Функция должна вернуть значение на каждом пути выполнения. Проверьте все ветки условия.": [
+    "The function must return a value on every execution path. Check all branches.",
+    "La función debe devolver un valor en cada ruta de ejecución. Verifique todas las ramas.",
+    "A função deve retornar um valor em cada caminho de execução. Verifique todos os ramos.",
+    "Die Funktion muss einen Wert für jeden Ausführungspfad zurückgeben.",
+    "La fonction doit renvoyer une valeur sur chaque chemin d'exécution. Vérifiez toutes les branches.",
+    "函数在每条执行路径上都必须返回值。请检查所有分支。"
+  ],
+  "Сравните тип значения с типом параметра или результата функции.": [
+    "Compare the type of the value with the type of the parameter or return value.",
+    "Compare el tipo de valor con el tipo del parámetro o el valor de retorno.",
+    "Compare o tipo do valor com o tipo do parâmetro ou valor de retorno.",
+    "Vergleichen Sie den Typ des Werts mit dem Typ des Parameters oder des Rückgabewerts.",
+    "Comparer le type de valeur avec le type de paramètre ou de valeur de retour.",
+    "比较值的类型与函数参数或返回值的类型。"
+  ],
+  "Для изменения уже объявленных переменных используйте = вместо :=.": [
+    "To change declared variables use = instead of :=.",
+    "Para cambiar las variables declaradas use = en lugar de :=.",
+    "Para alterar as variáveis declaradas use = em vez de :=.",
+    "Um deklarierte Variablen zu ändern, verwenden Sie = anstelle von :=.",
+    "Pour modifier les variables déclarées, utiliser = au lieu de :=.",
+    "修改已声明的变量时，请用 = 而不是 :=。"
+  ],
+  "Проверьте, что операция подходит для типов обоих операндов.": [
+    "Check that the operation supports both operand types.",
+    "Comprueba que la operación admite ambos tipos de operando.",
+    "Verifique se a operação suporta ambos os tipos de operando.",
+    "Prüfen Sie, ob die Operation beide Operandentypen unterstützt.",
+    "Vérifiez que l'opération prend en charge les deux types d'opérandes.",
+    "检查运算是否适用于两个操作数的类型。"
+  ],
+  "Проверьте скобки и запятые в указанной строке и строкой выше.": [
+    "Check brackets and commas on this line and the previous line.",
+    "Compruebe los corchetes y comas en esta línea y la línea anterior.",
+    "Verifique os parênteses e vírgulas nesta linha e na linha anterior.",
+    "Prüfen Sie Klammern und Kommas auf dieser Linie und der vorherigen Zeile.",
+    "Vérifiez les crochets et les virgules sur cette ligne et la ligne précédente.",
+    "检查该行及上一行的括号和逗号。"
+  ],
+  "Результаты тестов": [
+    "Test results",
+    "Resultados de prueba",
+    "Resultados dos ensaios",
+    "Prüfergebnisse",
+    "Résultats des essais",
+    "测试结果"
+  ],
+  "Пример": ["Example", "Ejemplo", "Exemplo", "Beispiel", "Exemple", "示例"],
+  "Скрытый тест": [
+    "Hidden test",
+    "Prueba oculta",
+    "Teste oculto",
+    "Versteckter Test",
+    "Essai caché",
+    "隐藏测试"
+  ],
+  "без результата": [
+    "no result",
+    "sin resultado",
+    "sem resultado",
+    "kein Ergebnis",
+    "aucun résultat",
+    "无结果"
+  ],
+  "пройден": ["passed", "aprobado", "passado", "vorbeigegangen", "passé", "已通过"],
+  "не пройден": ["failed", "fallado", "falhou", "gescheitert", "échoué", "未通过"],
+  "Без ввода": [
+    "No input",
+    "No hay entrada",
+    "Sem entrada",
+    "Kein Input",
+    "Pas d'entrée",
+    "无输入"
+  ],
+  "Остальные результаты недоступны. Исправьте ошибку и повторите проверку.": [
+    "The remaining results are unavailable. Fix the error and try again.",
+    "Los resultados restantes no están disponibles. Arregla el error y prueba de nuevo.",
+    "Os resultados restantes não estão disponíveis. Corrija o erro e tente novamente.",
+    "Die restlichen Ergebnisse sind nicht verfügbar. Beheben Sie den Fehler und versuchen Sie es erneut.",
+    "Les résultats restants ne sont pas disponibles. Correction de l'erreur et réessayer.",
+    "其余结果暂不可用。请修复错误后重新检查。"
+  ],
+  "Ожидалось": ["Expected", "Se prevé", "Esperado", "Erwartet", "Attendu", "预期值"],
+  "Получено": ["Actual", "Actualidad", "Real", "Tatsächlich", "Nombre effectif", "实际值"],
+  "Сессия истекла. Войдите снова.": [
+    "Session expired. Sign in again.",
+    "Sesión vencida. Inicie sesión de nuevo.",
+    "A sessão expirou. Inicie sessão novamente.",
+    "Die Sitzung ist abgelaufen. Melden Sie sich erneut an.",
+    "La session a expiré.",
+    "会话已过期。请重新登录。"
+  ],
+  "Урок пока недоступен. Проверьте условия на карте курса.": [
+    "Lesson unavailable. Check the requirements on the course map.",
+    "Consulta los requisitos en el mapa del curso.",
+    "Lição não disponível. Verifique os requisitos no mapa do curso.",
+    "Lektion nicht verfügbar. Prüfen Sie die Anforderungen auf der Kurskarte.",
+    "Leçon non disponible. Vérifiez les exigences sur la carte du cours.",
+    "暂时无法访问本课。请在课程地图中查看要求。"
+  ],
+  "Урок не найден.": [
+    "Lesson not found.",
+    "Lección no encontrada.",
+    "Lição não encontrada.",
+    "Lektion nicht gefunden.",
+    "La leçon n'est pas trouvée.",
+    "未找到课程。"
+  ],
+  "Не удалось связаться с сервером. Попробуйте ещё раз.": [
+    "Could not reach the server. Try again.",
+    "No pude llegar al servidor. Intente de nuevo.",
+    "Não foi possível aceder ao servidor. Tente novamente.",
+    "Konnte den Server nicht erreichen. Versuchen Sie es erneut.",
+    "Impossible d'atteindre le serveur.",
+    "无法连接服务器，请重试。"
+  ]
+}

@@ -1,0 +1,3133 @@
+{
+  "Книга контактов": [
+    "Address book",
+    "Libro de direcciones",
+    "Livro de endereços",
+    "Adressbuch",
+    "Carnet d'adresses",
+    "通讯簿"
+  ],
+  "Трекер расходов": [
+    "Expense tracker",
+    "Rastreador de gastos",
+    "Rastreador de despesas",
+    "Expense Tracker",
+    "Suivi des dépenses",
+    "支出跟踪器"
+  ],
+  "Конкурентный загрузчик": [
+    "Concurrent downloader",
+    "Descargador concurrente",
+    "Baixador concorrente",
+    "Paralleler Downloader",
+    "Téléchargement concurrent",
+    "并发下载器"
+  ],
+  "REST API каталога": [
+    "Catalog REST API",
+    "Catálogo REST API",
+    "Catálogo REST API",
+    "Katalog REST API",
+    "Catalogue REST API",
+    "API号目录"
+  ],
+  "Доска объявлений": [
+    "Classified ads",
+    "Anuncios clasificados",
+    "Anúncios classificados",
+    "Klassifizierte Anzeigen",
+    "Petites annonces",
+    "分类广告"
+  ],
+  "Проект сдан": [
+    "Project passed",
+    "Proyecto aprobado",
+    "Projeto aprovado",
+    "Projekt bestanden",
+    "Projet validé",
+    "项目已通过"
+  ],
+  "Заменить оба файла версией с сервера? Несохранённые изменения будут потеряны.": [
+    "Replace both files with the server version? Unsaved changes will be lost.",
+    "Reemplazar ambos archivos con la versión del servidor? Se perderán cambios sin guardar.",
+    "Substituir ambos os ficheiros pela versão do servidor? As alterações não salvas serão perdidas.",
+    "Ersetzen Sie beide Dateien mit der Serverversion? Nicht gespeicherte Änderungen gehen verloren.",
+    "Remplacer les deux fichiers par la version du serveur? Des modifications non enregistrées seront perdues.",
+    "将两个文件替换为服务器版本? 未保存的更改将丢失 。"
+  ],
+  "Открываем проект…": [
+    "Opening project…",
+    "Abriendo proyecto…",
+    "Abrindo projeto…",
+    "Projekt wird geöffnet…",
+    "Ouverture du projet…",
+    "正在打开项目…"
+  ],
+  "Проект недоступен.": [
+    "Project unavailable.",
+    "Proyecto no disponible.",
+    "Projecto indisponível.",
+    "Projekt nicht verfügbar.",
+    "Projet non disponible.",
+    "无法执行项目 。"
+  ],
+  "Повторить загрузку": [
+    "Try loading again",
+    "Intenta cargar de nuevo.",
+    "Tentar carregar novamente",
+    "Versuchen Sie erneut laden",
+    "Essayez de charger à nouveau",
+    "再试一次加载"
+  ],
+  "Сохраняем…": ["Saving…", "Salvando...", "Salvando...", "Rettung...", "Sauver...", "正在保存..."],
+  "Запускаем…": ["Running…", "Corriendo...", "A correr...", "Laufen...", "Courir...", "运行..."],
+  "Сохранено": ["Saved", "Guardado", "Gravado", "Gerettet", "Enregistrer", "已保存"],
+  "Пройдены не все проверки": [
+    "Some checks failed",
+    "Algunos cheques fallaron",
+    "Algumas verificações falharam",
+    "Einige Checks sind fehlgeschlagen",
+    "Quelques vérifications ont échoué",
+    "一些检查失败"
+  ],
+  "Программа завершена": [
+    "Program finished",
+    "Programa terminado",
+    "A aplicação terminou",
+    "Programm abgeschlossen",
+    "Programme terminé",
+    "程序完成"
+  ],
+  "Версия на сервере изменилась. Скопируйте свой код перед загрузкой новой версии.": [
+    "The server version changed. Copy your code before reloading.",
+    "La versión del servidor cambió. Copia tu código antes de recargar.",
+    "A versão do servidor foi alterada. Copie o seu código antes de recarregar.",
+    "Die Serverversion wurde geändert. Kopieren Sie Ihren Code vor dem erneuten Laden.",
+    "La version du serveur a changé. Copiez votre code avant de recharger.",
+    "服务器版本已更改。 在重新装入前复制您的代码 。"
+  ],
+  "Есть несохранённые изменения": [
+    "Unsaved changes",
+    "Cambios no salvos",
+    "Alterações não salvas",
+    "Nicht gespeicherte Änderungen",
+    "Changements non enregistrés",
+    "未保存的更改"
+  ],
+  "← К карте курса": [
+    "← Course map",
+    "← Mapa del curso",
+    "← Mapa do curso",
+    "← Kurskarte",
+    "← Carte du cours",
+    "路线图"
+  ],
+  "Загрузить с сервера": [
+    "Load from server",
+    "Carga del servidor",
+    "Carregar a partir do servidor",
+    "Laden vom Server",
+    "Charger à partir du serveur",
+    "从服务器装入"
+  ],
+  "План проекта": [
+    "Project plan",
+    "Plan de proyecto",
+    "Plano do projecto",
+    "Projektplan",
+    "Plan du projet",
+    "项目计划"
+  ],
+  "Пример ввода": [
+    "Sample input",
+    "Entrada de muestra",
+    "Entrada da amostra",
+    "Probeneingang",
+    "Exemple d'entrée",
+    "样本输入"
+  ],
+  "Результат": ["Output", "Producto", "Saída", "Ausgabe", "Produit", "产出"],
+  "Все проверки проекта независимы от зачёта этапа. Для итогового экзамена нужно сдать пять проектов.": [
+    "Project checks do not affect stage credit. Pass the five additional projects to unlock the exam.",
+    "Los cheques del proyecto no afectan el crédito de etapa. Pase los cinco proyectos adicionales para desbloquear el examen.",
+    "As verificações do projeto não afetam o crédito de estágio. Passe os cinco projetos adicionais para desbloquear o exame.",
+    "Projektprüfungen haben keinen Einfluss auf die Bühnenkredite. Bestehen Sie die fünf zusätzlichen Projekte, um die Prüfung freizuschalten.",
+    "Les vérifications de projet n'affectent pas le crédit d'étape. Passez les cinq projets supplémentaires pour débloquer l'examen.",
+    "项目检查不影响舞台信用,通过另外五个项目解锁考试."
+  ],
+  "Точка входа · только чтение": [
+    "Entry point · read only",
+    "Punto de entrada · leído solamente",
+    "Ponto de entrada · apenas para leitura",
+    "Eintrittspunkt · nur lesen",
+    "Point d'entrée · lire seulement",
+    "输入点 * 只读"
+  ],
+  "Открываем редактор…": [
+    "Opening editor…",
+    "Editor de apertura...",
+    "A abrir o editor...",
+    "Eröffnungsredakteur...",
+    "Ouvrir l'éditeur...",
+    "打开编辑器..."
+  ],
+  "Консоль": ["Console", "Consola", "Consola", "Konsole", "Console", "控制台"],
+  "Проверка": ["Test", "Prueba", "Ensaio", "Test", "Essai", "测试"],
+  "Ввод программы": [
+    "Program input",
+    "Introducción del programa",
+    "Entrada do programa",
+    "Programmeingang",
+    "Contribution au programme",
+    "方案投入"
+  ],
+  "Запрос отменён": [
+    "Request cancelled",
+    "Solicitud cancelada",
+    "Pedido cancelado",
+    "Antrag storniert",
+    "Demande annulée",
+    "请求已取消"
+  ],
+  "Остановить": ["Stop", "Para.", "Parar", "Stoppen", "Arrête.", "停下来"],
+  "Запустить": ["Run", "Corre", "Executar", "Lauf", "Exécuter", "运行"],
+  "Сохранить": ["Save", "Guardar", "Salvar", "Speichern", "Enregistrer", "保存"],
+  "Сдать проект": [
+    "Submit project",
+    "Presentar proyecto",
+    "Enviar projeto",
+    "Projekt einreichen",
+    "Soumettre le projet",
+    "提交项目"
+  ],
+  "Нет связи с сервером.": [
+    "Cannot reach the server.",
+    "No puede llegar al servidor.",
+    "Não é possível aceder ao servidor.",
+    "Kann den Server nicht erreichen.",
+    "Impossible d'atteindre le serveur.",
+    "无法到达服务器 。"
+  ],
+  "Есть более свежая версия. Обновите копию для сравнения.": [
+    "A newer version is available. Refresh your copy to compare.",
+    "Una versión más nueva está disponible. Reemplazar su copia para comparar.",
+    "Está disponível uma versão mais recente. Actualize a sua cópia para comparar.",
+    "Eine neuere Version ist verfügbar. Aktualisieren Sie Ihre Kopie zum Vergleichen.",
+    "Une version plus récente est disponible. Rafraîchir votre copie à comparer.",
+    "已有更新版本。 刷新您的副本以进行比较 。"
+  ],
+  "Сохранение не удалось.": [
+    "Could not save.",
+    "No podía salvar.",
+    "Não foi possível salvar.",
+    "Konnte nicht retten.",
+    "Je n'ai pas pu sauver.",
+    "无法保存 。"
+  ],
+  "Сохранено в аккаунте": [
+    "Saved to account",
+    "Guardado en cuenta",
+    "Gravado na conta",
+    "Auf dem Konto gespeichert",
+    "Enregistré dans un compte",
+    "保存到账户"
+  ],
+  "Сохранить в аккаунте": [
+    "Save to account",
+    "Guardar en cuenta",
+    "Gravar na conta",
+    "Sparen auf dem Konto",
+    "Enregistrer dans un compte",
+    "保存到账户"
+  ],
+  "Версия из аккаунта": [
+    "Account version",
+    "Versión de la cuenta",
+    "Versão da conta",
+    "Kontoversion",
+    "Version du compte",
+    "账户版本"
+  ],
+  "Заменить код в редакторе": [
+    "Replace editor contents",
+    "Sustitúyase el contenido del editor",
+    "Substituir o conteúdo do editor",
+    "Ersetzen von Editor-Inhalten",
+    "Remplacer le contenu de l'éditeur",
+    "替换编辑器内容"
+  ],
+  "Обновить копию": [
+    "Refresh copy",
+    "Copia de reserva",
+    "Actualizar a cópia",
+    "Erfrischende Kopie",
+    "Rafraîchir la copie",
+    "刷新副本"
+  ],
+  "Стартовые файлы": [
+    "Starter files",
+    "Archivos de inicio",
+    "Ficheiros de arranque",
+    "Startdateien",
+    "Fichiers de démarrage",
+    "启动文件"
+  ],
+  "Размер проекта превышает 32 КиБ": [
+    "Project exceeds 32 KiB",
+    "El proyecto supera el 32 KiB",
+    "Projecto superior a 32 KiB",
+    "Projekt übertrifft 32 KiB",
+    "Projet supérieur à 32 KiB",
+    "项目超过32公斤"
+  ],
+  "Нет связи с сервером": [
+    "Cannot reach the server",
+    "No se puede llegar al servidor",
+    "Não foi possível alcançar o servidor",
+    "Kann den Server nicht erreichen",
+    "Impossible d'atteindre le serveur",
+    "无法到达服务器"
+  ],
+  "Файлы изменились на другом устройстве": [
+    "Files changed on another device",
+    "Los archivos cambiaron en otro dispositivo",
+    "Arquivos alterados em outro dispositivo",
+    "Dateien auf einem anderen Gerät geändert",
+    "Fichiers changés sur un autre périphérique",
+    "在另一个设备上更改了文件"
+  ],
+  "Запрос отменён. Обновите проект, чтобы проверить результат.": [
+    "Request cancelled. Reload the project to check the result.",
+    "Solicitud cancelada. Recargar el proyecto para comprobar el resultado.",
+    "Pedido cancelado. Recarregue o projeto para verificar o resultado.",
+    "Anfrage storniert: Laden Sie das Projekt neu, um das Ergebnis zu überprüfen.",
+    "Rechargez le projet pour vérifier le résultat.",
+    "请求已取消。 重新装入项目以检查结果 。"
+  ],
+  "Проверяем проект…": [
+    "Checking project…",
+    "Proyecto de chequeo...",
+    "Verificando o projeto...",
+    "Projekt prüfen...",
+    "Vérification du projet...",
+    "正在检查工程..."
+  ],
+  "Все проверки пройдены. Проект сдан!": [
+    "All checks passed. Project complete!",
+    "Todos los cheques aprobados. ¡Proyecto completo!",
+    "Todos os cheques passaram.",
+    "Alle Kontrollen sind bestanden. Projekt abgeschlossen!",
+    "Tous les chèques sont passés.",
+    "所有检查都通过,项目完成!"
+  ],
+  "Проверьте пункты без галочек.": [
+    "Review the unchecked items.",
+    "Revise los artículos no comprobados.",
+    "Reveja os itens não verificados.",
+    "Überprüfen Sie die nicht überprüften Elemente.",
+    "Examiner les éléments non vérifiés.",
+    "审查未加管制的项目。"
+  ],
+  "Версия устарела. Обновите страницу для загрузки сохранённых файлов.": [
+    "Stale version. Reload to retrieve saved files.",
+    "Versión de archivo. Recargar para recuperar archivos guardados.",
+    "Versão em branco. Recarregue para recuperar arquivos salvos.",
+    "Stale Version. Neu laden, um gespeicherte Dateien abzurufen.",
+    "Recharger pour récupérer les fichiers sauvegardés.",
+    "Stale 版本。 重新装入以获取保存的文件 。"
+  ],
+  "К карте курса": [
+    "Course map",
+    "Mapa del curso",
+    "Mapa do curso",
+    "Kurskarte",
+    "Plan du parcours",
+    "航道图"
+  ],
+  "Модуль 01 · Этап 06": [
+    "Module 01 · Stage 06",
+    "Módulo 01 · Etapa 06",
+    "Módulo 01 · Estágio 06",
+    "Modul 01 · Stufe 06",
+    "Module 01 · Étape 06",
+    "单元01 06阶段"
+  ],
+  "Проект «Калькулятор»": [
+    "Calculator project",
+    "Proyecto de cálculo",
+    "Projeto calculador",
+    "Kalkulatorprojekt",
+    "Projet de calculatrice",
+    "计算器工程"
+  ],
+  "Повторить": ["Retry", "Retrocedimiento", "Repetir", "Wiederholen", "Réessayer", "重试"],
+  "Хранилище вкладки недоступно. Дождитесь сохранения на сервере.": [
+    "Tab storage is unavailable. Wait for the server to save your work.",
+    "El almacenamiento de pestañas no está disponible. Espere al servidor para guardar su trabajo.",
+    "O armazenamento de páginas está indisponível. Espere pelo servidor para gravar o seu trabalho.",
+    "Tab-Speicher ist nicht verfügbar. Warten Sie, bis der Server Ihre Arbeit speichert.",
+    "Le stockage des onglets n'est pas disponible. Attendez que le serveur enregistre votre travail.",
+    "标签存储无法使用。 等待服务器保存您的工作 。"
+  ],
+  "Выберите, какие файлы сохранить": [
+    "Choose which files to keep",
+    "Elija qué archivos guardar",
+    "Escolha quais os arquivos a manter",
+    "Wählen Sie aus, welche Dateien Sie behalten",
+    "Choisissez les fichiers à conserver",
+    "选择要保存的文件"
+  ],
+  "На сервере ·": [
+    "On the server ·",
+    "En el servidor ·",
+    "No servidor ·",
+    "Auf dem Server ·",
+    "Sur le serveur ·",
+    "在服务器上..."
+  ],
+  "Сохранить оба моих файла": [
+    "Save both of my files",
+    "Guarda ambos archivos",
+    "Salvar ambos os meus arquivos",
+    "Speichern Sie meine beiden Dateien",
+    "Enregistrer mes deux fichiers",
+    "保存我的两份文件"
+  ],
+  "Взять оба файла с сервера": [
+    "Use both files from the server",
+    "Utilice ambos archivos desde el servidor",
+    "Usar ambos os ficheiros do servidor",
+    "Verwenden Sie beide Dateien vom Server",
+    "Utiliser les deux fichiers du serveur",
+    "使用服务器上的两个文件"
+  ],
+  "Задание": ["Task", "Tareas", "Tarefa", "Aufgabe", "Tâche", "任务"],
+  "Код": ["Code", "Código", "Código", "Code", "Code", "代码"],
+  "Проверки": ["Tests", "Pruebas", "Ensaios", "Prüfungen", "Essais", "测试"],
+  "Техническое задание": [
+    "Requirements",
+    "Necesidades",
+    "Requisitos",
+    "Anforderungen",
+    "Exigences",
+    "所需经费"
+  ],
+  "Напишите консольный калькулятор. В каждой строке по одному выражению, например": [
+    "Write a command-line calculator. Read one expression per line, for example",
+    "Escriba una calculadora de línea de comandos. Lea una expresión por línea, por ejemplo",
+    "Escreva uma calculadora de linha de comando. Leia uma expressão por linha, por exemplo",
+    "Schreibe einen Befehlszeilenrechner, lies z.B. einen Ausdruck pro Zeile",
+    "Écrire une calculatrice de ligne de commande. Lire une expression par ligne, par exemple",
+    "写入命令行计算器。 例如, 每行读取一个表达式"
+  ],
+  ". Результат —": [
+    ". Result —",
+    "Resultado",
+    ". Resultado",
+    ". Ergebnis —",
+    ". Résultat —",
+    ". 结果 -"
+  ],
+  "В": ["In", "En ", "Em ", "In", "Dans", "在"],
+  "разделите строку на число, знак и число. Используйте": [
+    "split the line into two numbers and an operator. Use",
+    "dividir la línea en dos números y un operador.",
+    "dividir a linha em dois números e um operador. Use",
+    "Teilen Sie die Linie in zwei Zahlen und einen Operator.",
+    "diviser la ligne en deux numéros et un opérateur.",
+    "将行分割为两个数字和一个运算符。使用"
+  ],
+  "и": ["and", "y", "e", "und", "et", "和"],
+  "с точностью 64 бита.": [
+    "with 64-bit precision.",
+    "con 64 -bit de precisión.",
+    "com precisão de 64 bits.",
+    "B. mit 64-Bit-Präzision.",
+    "avec précision 64 -bit.",
+    "与64 - 位精度。"
+  ],
+  "реализуйте операции": [
+    "implement the operations",
+    "ejecución de las operaciones",
+    "executar as operações",
+    "Durchführung der Vorhaben",
+    "mettre en œuvre les opérations",
+    "执行各项业务"
+  ],
+  ". При успехе верните результат и": [
+    ". On success, return the result and",
+    ". Con éxito, devolver el resultado y",
+    ". No sucesso, devolver o resultado e",
+    "Nach dem Erfolg geben Sie das Ergebnis zurück und",
+    ". En cas de succès, retourner le résultat et",
+    "。成功时,返回结果和"
+  ],
+  "Верните ошибку при неверном вводе, неизвестном знаке или делении на ноль. Файл": [
+    "Return an error for invalid input, an unknown operator or division by zero. The file",
+    "Devuelve un error por entrada inválida, un operador desconocido o división por cero.",
+    "Devolve um erro para a entrada inválida, um operador desconhecido ou divisão por zero. O ficheiro",
+    "Geben Sie einen Fehler für ungültige Eingabe, einen unbekannten Operator oder eine Division durch Null zurück.",
+    "Retourne une erreur pour entrée non valide, un opérateur inconnu ou une division par zéro.",
+    "输入无效、运算符未知或除数为零时，返回错误。文件 "
+  ],
+  "напечатает": ["prints", "impresiones", "impressões", "Drucke", "estampes", "指纹"],
+  "В режиме запуска проверьте свои примеры. Для зачёта сдайте оба файла вместе.": [
+    "Run your own examples first. Submit both files together for credit.",
+    "Ejecutar sus propios ejemplos primero. Presentar ambos archivos juntos para el crédito.",
+    "Execute seus próprios exemplos primeiro. Envie ambos os arquivos juntos para o crédito.",
+    "Führen Sie zuerst Ihre eigenen Beispiele aus.",
+    "Exécutez vos propres exemples d'abord. Soumettez les deux fichiers ensemble pour le crédit.",
+    "首先运行您自己的示例。 将两个文件一起提交以获取信用 。"
+  ],
+  "Как разобрать строку": [
+    "How to parse a line",
+    "Cómo analizar una línea",
+    "Como analisar uma linha",
+    "Wie man eine Linie analysiert",
+    "Comment analyser une ligne",
+    "如何分析一条线"
+  ],
+  "Добавьте импорты": [
+    "Add the imports",
+    "Añada las importaciones",
+    "Adicionar as importações",
+    "Addieren Sie die Einfuhren",
+    "Ajouter les importations",
+    "添加导入"
+  ],
+  "в файл разбора.": [
+    "to the parser file.",
+    "al archivo de parser.",
+    "para o ficheiro do analisador.",
+    "zur Parser-Datei.",
+    "dans le fichier d'analyse.",
+    "到解析器文件。"
+  ],
+  "Проверьте, что": [
+    "Check that",
+    "Mira eso.",
+    "Verifica isso.",
+    "Prüfen Sie, ob",
+    "Vérifiez.",
+    "检查"
+  ],
+  ", до обращения к элементам. Знак находится в": [
+    "before accessing the elements. The operator is in",
+    "antes de acceder a los elementos.",
+    "antes de aceder aos elementos.",
+    "Vor dem Zugriff auf die Elemente.",
+    "avant d'accéder aux éléments. L'opérateur est dans",
+    "在访问元素之前。操作员在"
+  ],
+  "Если": ["If", "Si.", "Se", "Wenn", "Si", "若为"],
+  ", верните ошибку. Повторите преобразование для второго числа из": [
+    ", return an error. Repeat the conversion for the second number from",
+    ", devuelve un error. Repita la conversión para el segundo número de",
+    ", retorne um erro. Repita a conversão para o segundo número de",
+    "Wiederholen Sie die Konvertierung für die zweite Zahl von",
+    ", retournez une erreur. Répétez la conversion pour le deuxième nombre de",
+    ",返回错误。重复第二个数字的转换。"
+  ],
+  "Файлы проекта": [
+    "Project files",
+    "Archivo de proyectos",
+    "Ficheiros de projecto",
+    "Projektdateien",
+    "Fichiers de projet",
+    "项目文件"
+  ],
+  " · Только чтение": [
+    " · Read only",
+    " · Leer sólo",
+    " · Somente leitura",
+    " · Nur lesen",
+    " · Lire seulement",
+    " 单读"
+  ],
+  "Загружаем редактор…": [
+    "Loading editor…",
+    "Cargando editor...",
+    "A carregar o editor...",
+    "Lade-Editor...",
+    "Chargement de l'éditeur...",
+    "正在装入编辑器..."
+  ],
+  "Загружаем файлы…": [
+    "Loading files…",
+    "Carga de archivos...",
+    "A carregar os ficheiros...",
+    "Ladedateien...",
+    "Chargement des fichiers...",
+    "正在装入文件..."
+  ],
+  "Не удалось открыть файлы. Проверьте подключение.": [
+    "Could not open files. Check your connection.",
+    "No se pueden abrir archivos. Revise su conexión.",
+    "Não foi possível abrir os ficheiros. Verifique a sua ligação.",
+    "Ich konnte keine Dateien öffnen. Überprüfen Sie Ihre Verbindung.",
+    "Impossible d'ouvrir les fichiers. Vérifiez votre connexion.",
+    "无法打开文件。 请检查您的连接 。"
+  ],
+  "Здесь появится результат": [
+    "Output will appear here",
+    "La salida aparecerá aquí",
+    "O resultado aparecerá aqui",
+    "Der Output wird hier erscheinen",
+    "La sortie apparaîtra ici",
+    "输出会在这里出现"
+  ],
+  "К строке": [
+    "Go to line",
+    "Go a la línea",
+    "Go para a linha",
+    "Go an die Linie",
+    "Go à la ligne",
+    "Go到行中"
+  ],
+  "в": ["in", "en", "em", "in", "dans", "在"],
+  "Ввод превышает 4 КиБ": [
+    "Input exceeds 4 KiB",
+    "La entrada supera los 4 KiB",
+    "Entrada superior a 4 KiB",
+    "Der Input übersteigt 4 KiB",
+    "Entrée supérieure à 4 KiB",
+    "输入量超过4 KB"
+  ],
+  "Проверки ·": ["Tests ·", "Pruebas ·", "Testes ·", "Prüfungen ·", "Essais", "测试 ·"],
+  "Проект зачтён": [
+    "Project passed",
+    "Proyecto aprobado",
+    "Projeto aprovado",
+    "Projekt bestanden",
+    "Projet passé",
+    "通过的项目"
+  ],
+  "Проверки проекта": [
+    "Project tests",
+    "Pruebas de proyectos",
+    "Ensaios do projecto",
+    "Projektprüfungen",
+    "Essais de projet",
+    "项目测试"
+  ],
+  "из": ["of", "de", "de", "von", "sur", "/"],
+  "для текущей версии": [
+    "for this version",
+    "para esta versión",
+    "para esta versão",
+    "für diese Version",
+    "pour cette version",
+    "用于此版本"
+  ],
+  "Пройдено": ["Complete", "Completado", "Concluído", "Abgeschlossen", "Terminé", "已完成"],
+  "Не зачтено": [
+    "Not passed",
+    "No pasó.",
+    "Não aprovado",
+    "Nicht bestanden",
+    "Non passé",
+    "未通过"
+  ],
+  "Все пункты должны пройти за одну сдачу. Правки сохраняют полученный зачёт.": [
+    "All tests must pass in one submission. Later edits preserve credit.",
+    "Todas las pruebas deben pasar en una presentación. Más tarde ediciones preservar crédito.",
+    "Todos os testes devem passar em uma submissão. Edições posteriores preservam o crédito.",
+    "Alle Tests müssen in einer Einreichung bestehen.",
+    "Tous les tests doivent passer en une seule soumission. Les modifications ultérieures préservent le crédit.",
+    "所有测试必须在一个提交文件中通过。 以后的编辑会保存信用 。"
+  ],
+  "Загружаем черновик…": [
+    "Loading draft…",
+    "Carga de borrador...",
+    "Carregando rascunho...",
+    "Ladeentwurf...",
+    "Chargement de l'ébauche...",
+    "正在装入草稿..."
+  ],
+  "Пример из урока": [
+    "Lesson example",
+    "Ejemplo de la lección",
+    "Exemplo da lição",
+    "Unterrichtsbeispiel",
+    "Exemple de leçon",
+    "经验教训实例"
+  ],
+  "Конфликт версий": [
+    "Version conflict",
+    "Versión conflicto",
+    "Conflito de versões",
+    "Versionskonflikt",
+    "Conflit de version",
+    "版本冲突"
+  ],
+  "Размер кода превышает 32 КиБ.": [
+    "Code exceeds 32 KiB.",
+    "El código supera el 32 KiB.",
+    "O código excede 32 KiB.",
+    "Code überschreitet 32 KiB.",
+    "Code supérieur à 32 KiB.",
+    "代码超过32 KiB."
+  ],
+  "Запрос отменён.": [
+    "Request cancelled.",
+    "Solicitud cancelada.",
+    "Pedido cancelado.",
+    "Antrag abgesagt.",
+    "Demande annulée.",
+    "请求已取消。"
+  ],
+  "Запускаем программу…": [
+    "Running program…",
+    "Programa de ejecución...",
+    "A executar o programa...",
+    "Laufendes Programm...",
+    "Programme d'exécution...",
+    "运行中的程序..."
+  ],
+  "Проверяем вывод…": [
+    "Checking output…",
+    "Comprobando la salida...",
+    "A verificar o resultado...",
+    "Prüfung des Outputs...",
+    "Vérification de la sortie...",
+    "正在检查输出..."
+  ],
+  "Вывод совпадает с примером.": [
+    "Output matches the example.",
+    "La salida coincide con el ejemplo.",
+    "O resultado corresponde ao exemplo.",
+    "Output entspricht dem Beispiel.",
+    "La sortie correspond à l'exemple.",
+    "输出与示例相符。"
+  ],
+  "Вывод отличается от примера. Проверьте пробелы и переносы строк.": [
+    "Output differs. Check spaces and line breaks.",
+    "La salida difiere. Comprobar espacios y rupturas de líneas.",
+    "A saída difere. Verifique espaços e quebras de linha.",
+    "Der Output ist unterschiedlich. Leerzeichen und Leitungsumbrüche prüfen.",
+    "Sortie différente. Vérifiez les espaces et les ruptures de ligne.",
+    "输出不同。 请检查空格和换行符 。"
+  ],
+  "Изменить и запустить": [
+    "Edit and run",
+    "Editar y ejecutar",
+    "Editar e executar",
+    "Edit und Run",
+    "Modifier et exécuter",
+    "编辑和运行"
+  ],
+  "Закрыть редактор": [
+    "Close editor",
+    "Editor cercano",
+    "Fechar editor",
+    "Close Editor",
+    "Fermer l'éditeur",
+    "关闭编辑器"
+  ],
+  "Напишите программу, которая выведет текст из примера. Сохраните пробелы и переносы строк.": [
+    "Write a program that prints the sample text. Preserve spaces and line breaks.",
+    "Escribe un programa que imprime el texto de la muestra. Preserve espacios y rupturas de líneas.",
+    "Escreva um programa que imprima o texto de exemplo. Preservar espaços e quebras de linha.",
+    "Schreiben Sie ein Programm, das den Beispieltext druckt. Speichern Sie Leerzeichen und Zeilenumbrüche.",
+    "Écrivez un programme qui imprime le texte de l'échantillon. Préservez les espaces et les pauses de ligne.",
+    "写入一个打印样本文本的程序。保留空格和换行符。"
+  ],
+  "Ожидаемый вывод": [
+    "Expected output",
+    "Producto previsto",
+    "Resultado esperado",
+    "Erwarteter Output",
+    "Produit escompté",
+    "预期产出"
+  ],
+  "Пока код не сохранён на сервере, не закрывайте вкладку.": [
+    "Keep this tab open until your code is saved on the server.",
+    "Mantenga esta pestaña abierta hasta que su código se guarde en el servidor.",
+    "Mantenha esta aba aberta até que seu código seja salvo no servidor.",
+    "Halten Sie diese Registerkarte offen, bis Ihr Code auf dem Server gespeichert ist.",
+    "Gardez cet onglet ouvert jusqu'à ce que votre code soit enregistré sur le serveur.",
+    "保持此标签打开, 直到您的代码保存在服务器上 。"
+  ],
+  "На сервере другая версия": [
+    "Another version is on the server",
+    "Otra versión está en el servidor",
+    "Outra versão está no servidor",
+    "Eine andere Version befindet sich auf dem Server",
+    "Une autre version est sur le serveur",
+    "另一个版本在服务器上"
+  ],
+  "Пустой файл": [
+    "Empty file",
+    "Archivo vacío",
+    "Ficheiro vazio",
+    "Leerdatei",
+    "Fichier vide",
+    "空文件"
+  ],
+  "Сохранить мой код поверх неё": [
+    "Overwrite with my code",
+    "Sobreescribir con mi código",
+    "Sobrescrever com o meu código",
+    "Überschreiben mit meinem Code",
+    "Écraser avec mon code",
+    "用我的代码覆盖"
+  ],
+  "Взять версию сервера": [
+    "Use server version",
+    "Usar versión servidor",
+    "Usar a versão do servidor",
+    "Serverversion verwenden",
+    "Utiliser la version du serveur",
+    "使用服务器版本"
+  ],
+  "Вернуть пример": [
+    "Restore example",
+    "Restaurar ejemplo",
+    "Restaurar exemplo",
+    "Beispiel Wiederherstellen",
+    "Restaurer l'exemple",
+    "恢复示例"
+  ],
+  "Программа курса": [
+    "Syllabus",
+    "Programa del curso",
+    "Programa do curso",
+    "Kursprogramm",
+    "Syllabe",
+    "锡拉布斯"
+  ],
+  "Программирование на Go": [
+    "Programming in Go",
+    "Programación en Go",
+    "Programação em Go",
+    "Programmierung in Go",
+    "Programmation en Go",
+    "Go年方案拟订"
+  ],
+  "Язык названий тем": [
+    "Topic language",
+    "Lenguaje temático",
+    "Língua do tópico",
+    "Thematische Sprache",
+    "Langue thématique",
+    "专题语言"
+  ],
+  "Общий прогресс": [
+    "Overall progress",
+    "Progresos generales",
+    "Evolução global",
+    "Gesamtfortschritt",
+    "Progrès d ' ensemble",
+    "总体进展"
+  ],
+  "Пройдено этапов": [
+    "Stages completed",
+    "Puestos terminados",
+    "Etapas concluídas",
+    "Abgeschlossene Phasen",
+    "Étapes achevées",
+    "已完成的阶段"
+  ],
+  "Практика": ["Practice", "Práctica", "Prática", "Praxis", "Pratique", "实践"],
+  "Открыть проект": [
+    "Open project",
+    "Proyecto abierto",
+    "Abrir projeto",
+    "Offenes Projekt",
+    "Projet ouvert",
+    "打开工程"
+  ],
+  "Перейти к задачам": [
+    "Go to exercises",
+    "Go a ejercicios",
+    "Go a exercícios",
+    "Go zu Übungen",
+    "Go exercices",
+    "Go人参加演习"
+  ],
+  "Повторение": ["Review", "Examen", "Revisão", "Überprüfung", "Révision", "审查"],
+  "Продолжить обучение": [
+    "Continue learning",
+    "Seguir aprendiendo",
+    "Continuar a aprendizagem",
+    "Lernen weiter",
+    "Poursuivre l'apprentissage",
+    "继续学习"
+  ],
+  "Первый урок": [
+    "First lesson",
+    "Primera lección",
+    "Primeira lição",
+    "Erste Lektion",
+    "Première leçon",
+    "第一课"
+  ],
+  "Повторить урок": [
+    "Review lesson",
+    "Lección de examen",
+    "Lição de revisão",
+    "Prüfungslektion",
+    "Cours de révision",
+    "审查经验教训"
+  ],
+  "Начать курс": [
+    "Start course",
+    "Curso de inicio",
+    "Iniciar curso",
+    "Startkurs",
+    "Début du cours",
+    "开始航道"
+  ],
+  "Продолжить урок": [
+    "Continue lesson",
+    "Continuar la lección",
+    "Continuar a lição",
+    "Fortsetzungsunterricht",
+    "Continuer la leçon",
+    "继续上课"
+  ],
+  "Следующий урок": [
+    "Next lesson",
+    "Siguiente lección",
+    "Próxima lição",
+    "Nächste Lektion",
+    "Leçon suivante",
+    "下一课"
+  ],
+  "Вернуться к уроку «": [
+    "Return to «",
+    "Volver a «",
+    "Voltar para «",
+    "Zurück zu «",
+    "Revenir à «",
+    "返回 «"
+  ],
+  "Модули": ["Modules", "Módulos", "Módulos", "Module", "Modules", "模块"],
+  "Этап": ["Stage", "Etapa", "Etapa", "Abschnitt", "Étape", "阶段"],
+  " из ": [" of ", " de ", " de ", " von ", " sur ", " / "],
+  " уроков": [" lessons", " lecciones", " aulas", " Lektionen", " leçons", " 节课"],
+  "Итоги этапа": [
+    "Stage results",
+    "Resultados de la etapa",
+    "Resultados da fase",
+    "Stadienergebnisse",
+    "Résultats de l'étape",
+    "阶段成果"
+  ],
+  "Задачи этапа": [
+    "Stage exercises",
+    "Ejercicios de estadio",
+    "Exercícios de fase",
+    "Bühnenübungen",
+    "Exercices d'étape",
+    "阶段练习"
+  ],
+  "Чтобы открыть проект, завершите этап «Функции».": [
+    "Complete the Functions stage to unlock this project.",
+    "Completa la etapa Funciones para desbloquear este proyecto.",
+    "Complete o estágio Funções para desbloquear este projeto.",
+    "Schließen Sie die Funktionsphase ab, um dieses Projekt freizuschalten.",
+    "Terminez l'étape Fonctions pour débloquer ce projet.",
+    "完成函数阶段以解锁此工程 。"
+  ],
+  "Не удалось загрузить курс.": [
+    "Could not load course.",
+    "No podía cargar el rumbo.",
+    "Não foi possível carregar a rota.",
+    "Konnte den Kurs nicht laden.",
+    "Impossible de charger la route.",
+    "无法装入航道 。"
+  ],
+  "Не удалось сохранить прогресс. Повторите попытку.": [
+    "Could not save progress. Try again.",
+    "No pude salvar el progreso, intenta de nuevo.",
+    "Não foi possível salvar o progresso. Tente novamente.",
+    "Ich konnte den Fortschritt nicht retten. Versuchen Sie es noch einmal.",
+    "Impossible d'enregistrer des progrès.",
+    "无法保存进度 。 请再试一次 。"
+  ],
+  "Загружаем курс…": [
+    "Loading course…",
+    "Cargando...",
+    "Carregando curso...",
+    "Ladeverlauf...",
+    "Chargement du cours...",
+    "正在装入航道..."
+  ],
+  "Активность за неделю": [
+    "Weekly activity",
+    "Actividad semanal",
+    "Actividade semanal",
+    "Wöchentliche Aktivität",
+    "Activité hebdomadaire",
+    "每周活动"
+  ],
+  "Освоенные навыки ·": [
+    "Skills earned ·",
+    "Habilidades ganadas ·",
+    "Competências adquiridas ·",
+    "Erworbene Fähigkeiten",
+    "Compétences acquises",
+    "获得的技能"
+  ],
+  "Завершите первый этап, чтобы увидеть результат.": [
+    "Complete the first stage to see your progress.",
+    "Complete la primera etapa para ver su progreso.",
+    "Complete a primeira etapa para ver o seu progresso.",
+    "Schließen Sie die erste Phase ab, um Ihren Fortschritt zu sehen.",
+    "Terminez la première étape pour voir vos progrès.",
+    "完成第一个阶段 看你的进展。"
+  ],
+  "Возвращайтесь к теме через 1, 3, 7 и 14 дней после зачёта. Повторение добровольное.": [
+    "Review topics 1, 3, 7 and 14 days after passing. Reviews are optional.",
+    "Temas de revisión 1, 3, 7 y 14 días después del paso. Comentarios son opcionales.",
+    "Reveja os tópicos 1, 3, 7 e 14 dias após a passagem. As revisões são opcionais.",
+    "Besprechungsthemen 1, 3, 7 und 14 Tage nach dem Passieren.",
+    "Revue 1, 3, 7 et 14 jours après le passage. Les revues sont facultatives.",
+    "审查题目1、3、7和14天之后,审查是可选的。"
+  ],
+  "· День": ["· Day", "· Día", "· Dia", "· Tag", "· Jour", "· 天数"],
+  "Отметить повторение": [
+    "Mark as reviewed",
+    "Marcar como repasado",
+    "Marcar como revisto",
+    "Kennzeichnung als überprüft",
+    "Marque telle que révisée",
+    "标为已审查"
+  ],
+  "Напоминания": ["Reminders", "Recordadores", "Lembretes", "Erinnerungen", "Rappels", "提醒"],
+  "Письма на": [
+    "Email reminders to",
+    "Recordatorios de correo electrónico a",
+    "Chamadas de e- mail para",
+    "E-Mail Erinnerungen an",
+    "Rappels par courriel à",
+    "电子邮件提醒到"
+  ],
+  "На локальном стенде письма приходят в Mailpit.": [
+    "Local emails go to Mailpit.",
+    "Los correos electrónicos locales van a Mailpit.",
+    "Os emails locais vão para Mailpit.",
+    "Lokale E-Mails gehen an Mailpit.",
+    "Les courriels locaux vont à Mailpit.",
+    "本地邮件会发送到邮件亭。"
+  ],
+  "Пн": ["Mon", "Lun", "Seg", "Mo", "Lun", "周一"],
+  "Вт": ["Tue", "Mar", "Ter", "Di", "Mar", "周二"],
+  "Ср": ["Wed", "Mié", "Qua", "Mi", "Mer", "周三"],
+  "Чт": ["Thu", "Jue", "Qui", "Do", "Jeu", "周四"],
+  "Пт": ["Fri", "Vie", "Sex", "Fr", "Ven", "周五"],
+  "Сб": ["Sat", "Sáb", "Sáb", "Sa", "Sam", "周六"],
+  "Вс": ["Sun", "Dom", "Dom", "So", "Dim", "周日"],
+  "Время": ["Time", "Hora", "Tempo", "Uhrzeit", "Heure", "时间"],
+  "Часовой пояс": [
+    "Time zone",
+    "Zona horaria",
+    "Fuso horário",
+    "Zeitzone",
+    "Fuseau horaire",
+    "时区"
+  ],
+  "Оформление": ["Appearance", "Apariencia", "Aparência", "Aussehen", "Apparence", "外观"],
+  "Как в системе": ["System", "Sistema", "Sistema", "System", "Système", "系统"],
+  "Светлая": ["Light", "Luz", "Luz", "Licht", "Lumière", "光线"],
+  "Тёмная": ["Dark", "Oscuro", "Escuro", "Dunkel", "Sombre", "暗处"],
+  "Выберите хотя бы один день.": [
+    "Select at least one day.",
+    "Seleccione al menos un día.",
+    "Selecione pelo menos um dia.",
+    "Wählen Sie mindestens einen Tag.",
+    "Choisissez au moins un jour.",
+    "选择至少一天。"
+  ],
+  "Сохранить настройки": [
+    "Save settings",
+    "Guardar configuración",
+    "Gravar as opções",
+    "Speichereinstellungen",
+    "Enregistrer les paramètres",
+    "保存设置"
+  ],
+  "Настройки сохранены": [
+    "Settings saved",
+    "Configuración guardada",
+    "Configurações salvas",
+    "Einstellungen gespeichert",
+    "Paramètres enregistrés",
+    "设置已保存"
+  ],
+  " · Вариант ": [
+    " · Variant ",
+    " · Variante ",
+    " · Variante ",
+    " · Variante ",
+    " · Variante ",
+    " • 变式 "
+  ],
+  "Не удалось загрузить историю. Обновите страницу.": [
+    "Could not load history. Reload the page.",
+    "No podía cargar la historia. Recarga la página.",
+    "Não foi possível carregar o histórico. Recarregar a página.",
+    "Die Geschichte konnte nicht geladen werden.",
+    "Impossible de charger l'historique. Rechargez la page.",
+    "无法装入历史。 重新装入页面 。"
+  ],
+  "Загружаем историю…": [
+    "Loading history…",
+    "Cargando historia...",
+    "A carregar o histórico...",
+    "Ladegeschichte...",
+    "Chargement de l'historique...",
+    "正在装入历史..."
+  ],
+  "Отправьте первую программу на проверку. Здесь появятся ваши попытки.": [
+    "Submit a program to see your attempts here.",
+    "Presentar un programa para ver sus intentos aquí.",
+    "Envie um programa para ver suas tentativas aqui.",
+    "Reichen Sie ein Programm ein, um Ihre Versuche hier zu sehen.",
+    "Soumettez un programme pour voir vos tentatives ici.",
+    "提交程序来查看您的尝试 。"
+  ],
+  "Выберите две попытки, чтобы сравнить код. Слева от строк появятся знаки − и +.": [
+    "Select two attempts to compare code. Changes are marked with − and +.",
+    "Seleccione dos intentos para comparar código. Los cambios están marcados con − y +.",
+    "Selecione duas tentativas para comparar código. As alterações são marcadas com − e +.",
+    "Wählen Sie zwei Vergleichsversuche für Code aus. Änderungen werden mit - und + markiert.",
+    "Sélectionnez deux tentatives de comparer le code. Les changements sont marqués par − et +.",
+    "选择两次尝试来比较代码。更改标记为 −和 +。"
+  ],
+  "Сравнение решений": [
+    "Compare solutions",
+    "Compara soluciones",
+    "Comparar as soluções",
+    "Lösungen vergleichen",
+    "Comparer les solutions",
+    "比较解决方案"
+  ],
+  "Копия решения": [
+    "Copy of solution",
+    "Copia de la solución",
+    "Cópia da solução",
+    "Kopie der Lösung",
+    "Copie de la solution",
+    "解决方案副本"
+  ],
+  "Копия не меняет ваш черновик. Скопируйте текст перед уходом со страницы.": [
+    "This copy leaves your draft unchanged. Copy the text before leaving.",
+    "Esta copia deja su borrador sin cambios. Copia el texto antes de salir.",
+    "Esta cópia deixa o seu rascunho inalterado. Copie o texto antes de sair.",
+    "Diese Kopie lässt Ihren Entwurf unverändert. Kopieren Sie den Text vor dem Verlassen.",
+    "Cette copie laisse votre projet inchangé. Copiez le texte avant de partir.",
+    "此副本保留您的草稿不变 。 在离开前复制文本 。"
+  ],
+  "Закрыть копию": [
+    "Close copy",
+    "Copia cercana",
+    "Fechar cópia",
+    "Schließen Sie die Kopie",
+    "Fermer la copie",
+    "关闭复制"
+  ],
+  "Зачтено": ["Passed", "Pasado", "Passado", "Passiert", "Décédé", "通过"],
+  "Проверка не пройдена": [
+    "Check failed",
+    "Falló el cheque.",
+    "Falha na verificação",
+    "Prüfung fehlgeschlagen",
+    "La vérification a échoué",
+    "检查失败"
+  ],
+  "· Курс": ["· Course", "· Curso", "· Curso", "· Kurs", "· Cours", "课程"],
+  "Посмотреть код": [
+    "View code",
+    "Ver código",
+    "Ver o código",
+    "Sichtcode",
+    "Afficher le code",
+    "查看代码"
+  ],
+  "Открыть копию": [
+    "Open copy",
+    "Copia abierta",
+    "Abrir cópia",
+    "Offene Kopie",
+    "Ouvrir la copie",
+    "打开副本"
+  ],
+  "Ещё попытки": [
+    "More attempts",
+    "Más intentos",
+    "Mais tentativas",
+    "Mehr Versuche",
+    "Encore des tentatives",
+    "更多尝试"
+  ],
+  "Калькулятор": ["Calculator", "Calculadora", "Calculadora", "Rechner", "Calculatrice", "计算器"],
+  "Контакты": ["Contacts", "Contactos", "Contactos", "Kontakte", "Personnes-ressources", "联系人"],
+  "Учёт расходов": ["Expenses", "Gastos", "Despesas", "Ausgaben", "Dépenses", "支出"],
+  "Параллельная загрузка": [
+    "Parallel downloads",
+    "Descargas paralelas",
+    "Transferências paralelas",
+    "Parallele Downloads",
+    "Téléchargements parallèles",
+    "平行下载"
+  ],
+  "API объявлений": [
+    "Classified ads API",
+    "Anuncios clasificados API",
+    "Anúncios classificados API",
+    "Klassifizierte Anzeigen API",
+    "petites annonces API",
+    "API 分类广告"
+  ],
+  "Не удалось получить статистику.": [
+    "Could not load statistics.",
+    "No podía cargar estadísticas.",
+    "Não foi possível carregar estatísticas.",
+    "Statistiken konnten nicht geladen werden.",
+    "Impossible de charger des statistiques.",
+    "无法装入统计 。"
+  ],
+  "Цель сохранена": [
+    "Goal saved",
+    "Objetivo salvado",
+    "Objetivo salvo",
+    "Ziel gerettet",
+    "Objectif sauvé",
+    "目标已保存"
+  ],
+  "Экзамен сдан": [
+    "Exam passed",
+    "El examen pasó",
+    "Exame aprovado",
+    "Prüfung bestanden",
+    "Examen passé",
+    "考试通过"
+  ],
+  "Есть ошибки. Проверьте ответы.": [
+    "Some answers are incorrect. Check your choices.",
+    "Algunas respuestas son incorrectas. Compruebe sus opciones.",
+    "Algumas respostas estão incorretas. Verifique suas escolhas.",
+    "Einige Antworten sind falsch. Überprüfen Sie Ihre Auswahl.",
+    "Certaines réponses sont incorrectes. Vérifiez vos choix.",
+    "有些答案是不正确的,请检查您的选择 。"
+  ],
+  "Не удалось выполнить запрос. Обновите страницу.": [
+    "Request failed. Reload the page.",
+    "La solicitud falló. Recarga la página.",
+    "A solicitação falhou. Recarregar a página.",
+    "Die Anforderung ist fehlgeschlagen.",
+    "Demande échouée. Rechargez la page.",
+    "请求失败。 重新装入页面 。"
+  ],
+  "Загрузка…": [
+    "Loading…",
+    "Cargando...",
+    "Carregando...",
+    "Beladung...",
+    "Chargement...",
+    "正在装入..."
+  ],
+  "Практикум": ["Projects", "Proyectos", "Projectos", "Projekte", "Projets", "项目"],
+  "Проекты открываются вместе с соответствующими этапами. Калькулятор входит в курс. Остальные пять проектов нужны для допуска к экзамену.": [
+    "Projects open with their stages. The calculator is part of the course. Pass the other five projects to qualify for the exam.",
+    "Proyectos abiertos con sus etapas. La calculadora es parte del curso. Pase los otros cinco proyectos para calificar para el examen.",
+    "Projetos abertos com suas etapas. A calculadora faz parte do curso. Passe os outros cinco projetos para se qualificar para o exame.",
+    "Projekte öffnen sich mit ihren Stufen. Der Rechner ist Teil des Kurses. Passieren Sie die anderen fünf Projekte, um sich für die Prüfung zu qualifizieren.",
+    "Projets ouverts avec leurs étapes. La calculatrice fait partie du cours. Passez les cinq autres projets pour se qualifier pour l'examen.",
+    "项目随阶段而开放,计算器是课程的一部分,通过其他五个项目来取得考试资格."
+  ],
+  "✓ Сдан": ["✓ Passed", "✓ Aprobado", "⇩ Passado", "✓ bestanden", "✓ Passé", "通过了"],
+  "Доступен": ["Available", "Disponible", "Disponível", "Verfügbar", "Disponible", "可用"],
+  "Откроется на этапе «": [
+    "Unlocks at stage «",
+    "Se desbloquea en «",
+    "Disponível em «",
+    "Verfügbar in «",
+    "Disponible à l’étape «",
+    "解锁阶段 «"
+  ],
+  "Свидетельство об окончании курса Go": [
+    "Go course completion certificate",
+    "Go certificado de terminación del curso",
+    "Go certificado de conclusão do curso",
+    "Go Abschlusszeugnis",
+    "Go certificat d'achèvement du cours",
+    "Go个课程结业证书"
+  ],
+  "Курс study · 35 этапов, 6 проектов и итоговый экзамен": [
+    "study · 35 stages, 6 projects and a final exam",
+    "estudio · 35 etapas, 6 proyectos y un examen final",
+    "estudo · 35 etapas, 6 projetos e um exame final",
+    "Studie · 35 Stufen, 6 Projekte und eine Abschlussprüfung",
+    "étude · 35 étapes, 6 projets et un examen final",
+    "35个阶段、6个项目和期末考试"
+  ],
+  "Распечатать": ["Print", "Imprimir", "Imprimir", "Druck", "Imprimer", "打印"],
+  "Итоговый экзамен": [
+    "Final exam",
+    "Examen final",
+    "Exame final",
+    "Abschlussprüfung",
+    "Examen final",
+    "期末考试"
+  ],
+  "Завершите курс и сдайте проекты. Для получения свидетельства ответьте верно на все семь вопросов. Попытки не ограничены.": [
+    "Complete the course and projects. Answer all seven questions correctly for a certificate. You can try as often as you like.",
+    "Complete el curso y los proyectos.Responda las siete preguntas correctamente para un certificado. Puede probar con la mayor frecuencia que desee.",
+    "Complete o curso e os projetos. Responda as sete perguntas corretamente para um certificado. Você pode tentar quantas vezes quiser.",
+    "Schließen Sie den Kurs und die Projekte ab. Beantworten Sie alle sieben Fragen richtig für ein Zertifikat. Sie können es so oft Sie möchten versuchen.",
+    "Remplissez le cours et les projets. Répondez correctement aux sept questions pour un certificat. Vous pouvez essayer aussi souvent que vous le souhaitez.",
+    "完成课程和工程。 正确回答所有七个问题以获取证书。 您可以随时尝试 。"
+  ],
+  "Начать экзамен": [
+    "Start exam",
+    "Examen de inicio",
+    "Iniciar o exame",
+    "Beginn der Prüfung",
+    "Début de l'examen",
+    "开始考试"
+  ],
+  "Сдать экзамен": [
+    "Submit exam",
+    "Exámen presentado",
+    "Enviar exame",
+    "Prüfung einreichen",
+    "Soumettre l'examen",
+    "提交考试"
+  ],
+  "Сегодня ·": ["Today ·", "Hoy ·", "Hoje ·", "Heute ·", "Aujourd'hui ·", "今天,"],
+  "Дни подряд —": [
+    "Consecutive days —",
+    "Días consecutivos —",
+    "Dias consecutivos —",
+    "Aufeinanderfolgende Tage —",
+    "Jours consécutifs —",
+    "连续数日——"
+  ],
+  ". За день учитываются завершённые уроки и действия в практике.": [
+    ". Completed lessons and practice activities count toward your daily goal.",
+    "Las lecciones completas y las actividades de práctica cuentan con su objetivo diario.",
+    ". Aulas completas e atividades de prática contam para o seu objetivo diário.",
+    "Abgeschlossene Lektionen und Übungsaktivitäten zählen zu Ihrem täglichen Ziel.",
+    ". Les leçons complétées et les activités de pratique comptent pour votre objectif quotidien.",
+    "已完成的教训和实践活动都符合你的日常目标。"
+  ],
+  "Действий в день": [
+    "Activities per day",
+    "Actividades por día",
+    "Atividades por dia",
+    "Aktivitäten pro Tag",
+    "Activités par jour",
+    "每天的活动"
+  ],
+  "Сохранить цель": [
+    "Save goal",
+    "Guardar el objetivo",
+    "Gravar o objectivo",
+    "Ziel retten",
+    "Enregistrer l'objectif",
+    "保存目标"
+  ],
+  "✓ Цель дня ": [
+    "✓ Daily goal ",
+    "✓ Objetivo diario ",
+    "✓ Meta diária ",
+    "✓ Tägliches Ziel ",
+    "✓ Objectif quotidien ",
+    "每日目标 "
+  ],
+  "✓ Неделя подряд ": [
+    "✓ Seven days in a row ",
+    "✓ Siete días seguidos ",
+    "⇩ Sete dias seguidos ",
+    "✓ Sieben Tage hintereinander ",
+    "✓ Sept jours de suite ",
+    "连续七天 "
+  ],
+  "✓ Первый этап ": [
+    "✓ First stage ",
+    "✓ Primera etapa ",
+    "✓ Primeira etapa ",
+    "✓ Erste Phase ",
+    "✓ Première étape ",
+    "第一阶段 "
+  ],
+  "✓ Автор проекта": [
+    "✓ Project author",
+    "✓ Autor de un proyecto",
+    "Autor do projecto ?",
+    "✓ Projektautor",
+    "✓ Auteur du projet",
+    "项目作者"
+  ],
+  "Что потренировать": [
+    "What to practice",
+    "Qué hacer para practicar",
+    "O que praticar",
+    "Was zu üben",
+    "Quoi pratiquer",
+    "如何实践"
+  ],
+  "Пока нет задач с ошибками. Продолжайте курс.": [
+    "No failed exercises yet. Keep learning.",
+    "No hay ejercicios fallidos todavía.",
+    "Nenhum exercício falhou ainda. Continue aprendendo.",
+    "Noch keine gescheiterten Übungen. Lernen Sie weiter.",
+    "Pas encore d'exercices ratés. Continuez à apprendre.",
+    "还没有失败的练习,继续学习。"
+  ],
+  "Успешно": ["Passed", "Pasado", "Passado", "Passiert", "Décédé", "通过"],
+  "Проекты и экзамен →": [
+    "Projects and exam →",
+    "Proyectos y examen →",
+    "Projetos e exame →",
+    "Projekte und Prüfung →",
+    "Projets et examen →",
+    "项目和考试"
+  ],
+  "Редактор курса →": [
+    "Course editor →",
+    "Editor de cursos →",
+    "Editor de cursos →",
+    "Course Editor",
+    "Éditeur de cours →",
+    "课程编辑员__"
+  ],
+  "Данные и удаление аккаунта": [
+    "Data and account deletion",
+    "Eliminación de datos y cuentas",
+    "Dados e exclusão da conta",
+    "Daten- und Kontolöschung",
+    "Suppression des données et des comptes",
+    "数据和账户删除"
+  ],
+  "На локальном сервере хранятся почта, настройки, прогресс, заметки и отправленные решения. Удаление необратимо и завершит все сеансы. Резервные копии, письма в Mailpit и локальные копии кода в браузере удаляются отдельно.": [
+    "The local server stores your email address, settings, progress, notes and submissions. Deletion is permanent and ends all sessions. Backups, Mailpit messages and local browser copies must be removed separately.",
+    "El servidor local almacena su dirección de correo electrónico, configuración, progreso, notas y presentaciones. La eliminación es permanente y termina todas las sesiones. Respaldos, mensajes Mailpit y copias del navegador local deben eliminarse por separado.",
+    "O servidor local armazena o seu endereço de e- mail, configurações, progresso, notas e submissões. A exclusão é permanente e termina todas as sessões. Backups, mensagens Mailpit e cópias do navegador local devem ser removidos separadamente.",
+    "Der lokale Server speichert Ihre E-Mail-Adresse, Einstellungen, Fortschritte, Notizen und Einreichungen. Löschung ist dauerhaft und beendet alle Sitzungen. Backups, Mailpit-Nachrichten und lokale Browserkopien müssen separat entfernt werden.",
+    "Le serveur local stocke votre adresse e-mail, paramètres, progrès, notes et soumissions. La suppression est permanente et met fin à toutes les sessions. Les sauvegardes, les messages Mailpit et les copies du navigateur local doivent être supprimés séparément.",
+    "本地服务器存储您的电子邮件地址、 设置、 进度、 注释和提交。 删除是永久的, 并结束所有会话。 备份、 Mailpit 信件和本地浏览器副本必须分别删除 。"
+  ],
+  "Для удаления введите свой email": [
+    "Enter your email address to delete the account",
+    "Introduzca su dirección de correo electrónico para eliminar la cuenta",
+    "Digite seu endereço de e- mail para excluir a conta",
+    "Geben Sie Ihre E-Mail-Adresse ein, um das Konto zu löschen",
+    "Saisissez votre adresse e-mail pour supprimer le compte",
+    "输入您要删除账户的电子邮件地址"
+  ],
+  "Удалить аккаунт и все результаты обучения?": [
+    "Delete your account and all learning results?",
+    "Eliminar su cuenta y todos los resultados de aprendizaje?",
+    "Excluir sua conta e todos os resultados de aprendizagem?",
+    "Löschen Sie Ihr Konto und alle Lernergebnisse?",
+    "Supprimer votre compte et tous les résultats d'apprentissage?",
+    "删除您的账户和所有学习结果 ?"
+  ],
+  "Не удалось удалить аккаунт. Проверьте, что вы вошли в нужную учётную запись.": [
+    "Could not delete the account. Check that you signed in to the correct account.",
+    "No se puede borrar la cuenta. Compruebe que usted firmó en la cuenta correcta.",
+    "Não foi possível apagar a conta. Verifique se você se inscreveu na conta correta.",
+    "Sie können das Konto nicht löschen. Überprüfen Sie, ob Sie sich beim richtigen Konto angemeldet haben.",
+    "Impossible de supprimer le compte. Vérifiez que vous vous êtes connecté au compte correct.",
+    "无法删除账户。 请检查您是否在正确的账户中签名 。"
+  ],
+  "Удалить аккаунт": [
+    "Delete account",
+    "Suprimir la cuenta",
+    "Apagar conta",
+    "Konto löschen",
+    "Supprimer le compte",
+    "删除账户"
+  ],
+  "Шаг": ["Step", "Paso", "Passo", "Schritt", "Étape", "步骤"],
+  "Текст заметки": ["Note", "Nota", "Nota", "Anmerkung:", "Remarque", "说明"],
+  "Что важно запомнить?": [
+    "What should you remember?",
+    "¿Qué deberías recordar?",
+    "De que te deves lembrar?",
+    "Woran sollten Sie sich erinnern?",
+    "De quoi vous souvenez-vous ?",
+    "你该记得什么?"
+  ],
+  "Сохранить заметку": [
+    "Save note",
+    "Guardar nota",
+    "Gravar nota",
+    "Sicherungsschein",
+    "Enregistrer la note",
+    "保存便条"
+  ],
+  "Отмена": ["Cancel", "Cancelar", "Cancelar", "Stornierung", "Annuler", "取消( E)"],
+  "Убрать закладку": [
+    "Remove bookmark",
+    "Quitar marcadores",
+    "Remover marcador",
+    "Lesezeichen entfernen",
+    "Supprimer le signet",
+    "删除书签"
+  ],
+  "В закладки": ["Bookmark", "Marcador", "Favorito", "Lesezeichen", "Signet", "书签"],
+  "Заметка к шагу": [
+    "Step note",
+    "Nota de la medida",
+    "Nota do passo",
+    "Stufenanmerkung",
+    "Note d'étape",
+    "步骤说明"
+  ],
+  "Закладки": ["Bookmarks", "Marcas", "Favoritos", "Lesezeichen", "Signets", "书签"],
+  "Словарь": ["Glossary", "Glosario", "Glossário", "Glossar", "Glossaire", "词汇表"],
+  "· Шаг": ["· Step", "· Paso", "· Passo", "· Schritt", "· Étape", "步骤"],
+  "Изменить": ["Edit", "Editar", "Editar", "Bearbeiten", "Modifier", "编辑"],
+  "Удалить заметку?": [
+    "Delete note?",
+    "¿Supir nota?",
+    "Apagar a nota?",
+    "Notiz löschen?",
+    "Supprimer la note ?",
+    "删除便条?"
+  ],
+  "Удалить": ["Delete", "Suprímase", "Apagar", "Löschung", "Supprimer", "删除"],
+  "Заметки": ["Notes", "Notas", "Notas", "Anmerkungen", "Remarques", "笔记"],
+  "Язык словаря": [
+    "Glossary language",
+    "Lenguaje glosario",
+    "Língua Glossária",
+    "Glossarsprache",
+    "Langue du glossaire",
+    "词汇"
+  ],
+  "Поиск в библиотеке": [
+    "Search library",
+    "Buscar biblioteca",
+    "Procurar biblioteca",
+    "Suchbibliothek",
+    "Bibliothèque de recherche",
+    "搜索库"
+  ],
+  "Ничего не найдено.": [
+    "No results.",
+    "No hay resultados.",
+    "Sem resultados.",
+    "Keine Ergebnisse.",
+    "Aucun résultat.",
+    "无结果。"
+  ],
+  "Сохраните нужный шаг разбора в уроке. Он появится здесь.": [
+    "Bookmark a lesson step to see it here.",
+    "Marcar un paso de lección para verlo aquí.",
+    "Marque um passo de lição para vê-lo aqui.",
+    "Bookmark einen Lektionsschritt, um es hier zu sehen.",
+    "Signet une étape de leçon pour le voir ici.",
+    "书签一个教训步骤,在这里看到它。"
+  ],
+  "Редактор курса": [
+    "Course editor",
+    "Editor de cursos",
+    "Editor de cursos",
+    "Course Editor",
+    "Éditeur de cours",
+    "课程编辑器"
+  ],
+  "Не удалось загрузить личные данные.": [
+    "Could not load your profile.",
+    "No podía cargar su perfil.",
+    "Não foi possível carregar o seu perfil.",
+    "Ihr Profil konnte nicht geladen werden.",
+    "Impossible de charger votre profil.",
+    "无法装入您的配置文件 。"
+  ],
+  "Настройки изменились в другой вкладке. Проверьте обновлённые значения.": [
+    "Settings changed in another tab. Review the new values.",
+    "Los ajustes cambiaron en otra pestaña. Revisar los nuevos valores.",
+    "Configurações alteradas em outra aba. Revise os novos valores.",
+    "Einstellungen in einem anderen Tab geändert. Überprüfen Sie die neuen Werte.",
+    "Les paramètres ont changé dans un autre onglet.",
+    "在另一个标签中设置已更改。 请检查新值 。"
+  ],
+  "Не удалось сохранить изменения. Обновите данные и повторите попытку.": [
+    "Could not save changes. Refresh and try again.",
+    "No podía guardar cambios. Refresca e intenta de nuevo.",
+    "Não foi possível salvar as alterações. Atualizar e tentar novamente.",
+    "Konnte keine Änderungen speichern. Auffrischen und erneut versuchen.",
+    "Impossible d'enregistrer les modifications. Rafraîchir et réessayer.",
+    "无法保存更改。 刷新并再次尝试 。"
+  ],
+  "Обновить данные": [
+    "Refresh",
+    "Actualizar",
+    "Atualizar",
+    "Erfrischend",
+    "Rafraîchir",
+    "刷新( R)"
+  ],
+  "Личный кабинет": ["Account", "Cuenta", "Conta", "Konto", "Compte", "账户"],
+  "Ваш прогресс в Go": [
+    "Your Go progress",
+    "Tu progreso de Go",
+    "O seu progresso em Go",
+    "Ihr Go Fortschritt",
+    "Vos Go progrès",
+    "你Go年的进展"
+  ],
+  "История попыток": [
+    "Attempt history",
+    "Intento de la historia",
+    "Histórico de tentativas",
+    "Versuch Geschichte",
+    "Historique des tentatives",
+    "尝试历史"
+  ],
+  "Настройки Telegram недоступны.": [
+    "Telegram settings unavailable.",
+    "Ajustes de telegramas no disponibles.",
+    "Configuração do Telegrama indisponível.",
+    "Telegrammeinstellungen nicht verfügbar.",
+    "Paramètres de télégramme non disponibles.",
+    "无法提供电报设置 。"
+  ],
+  "Подтверждение пока не получено. Проверка выполняется раз в минуту.": [
+    "No confirmation yet. We check once a minute.",
+    "No hay confirmación todavía, lo comprobamos una vez al minuto.",
+    "Ainda não há confirmação, verificamos uma vez por minuto.",
+    "Noch keine Bestätigung. Wir checken einmal pro Minute.",
+    "Pas encore de confirmation.",
+    "还没有确认,我们每分钟检查一次"
+  ],
+  "Сохраните дни и время занятий. Если канал уже подключён, обновите статус.": [
+    "Save the study schedule. If already linked, refresh the status.",
+    "Ahorre el horario de estudio. Si ya está vinculado, refresque el estado.",
+    "Salve o agendamento do estudo. Se já estiver ligado, atualize o status.",
+    "Speichern Sie den Studienplan, falls bereits verknüpft, aktualisieren Sie den Status.",
+    "Enregistrer le calendrier d'étude. Si déjà lié, rafraîchir l'état.",
+    "保存学习时间表。 如果已经链接, 请刷新状态 。"
+  ],
+  "Не удалось обновить настройки Telegram.": [
+    "Could not update Telegram settings.",
+    "No podía actualizar la configuración de Telegram.",
+    "Não foi possível atualizar as configurações do Telegram.",
+    "Es konnte keine Telegram-Einstellungen aktualisieren.",
+    "Impossible de mettre à jour les paramètres de Télégramme.",
+    "无法更新Telegram 设置 。"
+  ],
+  "Чат подтверждён. ": [
+    "Chat confirmed. ",
+    "Chat confirmado. ",
+    "Conversa confirmada. ",
+    "Chat bestätigt. ",
+    "C'est confirmé. ",
+    "聊天确认。 "
+  ],
+  "Для напоминаний используется расписание выше. Чтобы отписаться, нажмите «Отключить» или отправьте /stop боту.": [
+    "Reminders follow the schedule above. To unsubscribe, disconnect here or send /stop to the bot.",
+    "Los recordatorios siguen el horario anterior. Para darse de baja, desconéctese aquí o envíe /stop al bot.",
+    "Os lembretes seguem a programação acima. Para cancelar, clique em «Desconectar» ou envie /stop ao bot.",
+    "Um sich abzumelden, hier abzuschalten oder /stop an den Bot zu senden.",
+    "Les rappels suivent l'horaire ci-dessus. Pour vous désabonner, déconnectez-vous ici ou envoyez /stop au robot.",
+    "提醒遵循上面的调度。 要取消订阅, 在此断开或发送/stop 到 bot 。"
+  ],
+  "На этом стенде бот не настроен. Сообщения не отправляются.": [
+    "No bot is configured here. No messages will be sent.",
+    "No bot está configurado aquí. No se enviarán mensajes.",
+    "Nenhum bot está configurado aqui. Nenhuma mensagem será enviada.",
+    "Hier ist kein Bot konfiguriert. Es werden keine Nachrichten gesendet.",
+    "Aucun bot n'est configuré ici. Aucun message ne sera envoyé.",
+    "这里没有配置机器人。 没有发送信件 。"
+  ],
+  "Откройте личный чат с @": [
+    "Open a private chat with @",
+    "Abrir un chat privado con @",
+    "Abra uma conversa privada com @",
+    "Öffnen Sie einen privaten Chat mit @",
+    "Ouvrir un chat privé avec @",
+    "打开与 @"
+  ],
+  "и в течение 10 минут отправьте команду. Никому её не пересылайте.": [
+    "and send this command within 10 minutes. Keep it private.",
+    "y enviar este comando dentro de 10 minutos. Mantenlo privado.",
+    "E envie este comando dentro de 10 minutos.",
+    "und senden Sie diesen Befehl innerhalb von 10 Minuten. Halten Sie ihn privat.",
+    "et envoyez cette commande dans 10 minutes.",
+    "10分钟内发出命令 保密"
+  ],
+  "Новый код": ["New code", "Nuevo código", "Novo código", "Neuer Code", "Nouveau code", "新代码"],
+  "Подключить Telegram": [
+    "Connect Telegram",
+    "Telegram",
+    "Ligar o Telegrama",
+    "Telegramm verbinden",
+    "Connecter le télégramme",
+    "连接电报"
+  ],
+  "Обновить статус": [
+    "Refresh status",
+    "Estado de referencia",
+    "Actualizar o estado",
+    "Auffrischungsstatus",
+    "Actualisation de l'état",
+    "刷新状态"
+  ],
+  "Отключить": ["Disconnect", "Desconexión", "Desligar", "Trennung", "Déconnecter", "断开连接"],
+  "Отменить привязку": [
+    "Cancel pairing",
+    "Cancelar pares",
+    "Cancelar emparelhamento",
+    "Annullierungspaarung",
+    "Annuler l'appariement",
+    "取消配对"
+  ],
+  "Нет доступа к редактору.": [
+    "Access to the editor denied.",
+    "Acceso al editor negado.",
+    "Acesso ao editor negado.",
+    "Der Zugriff auf den Editor wird verweigert.",
+    "L'accès à l'éditeur a été refusé.",
+    "无法访问编辑器 。"
+  ],
+  "Не удалось получить оглавление.": [
+    "Could not load the syllabus.",
+    "No podía cargar el programa.",
+    "Não foi possível carregar o programa.",
+    "Konnte den Syllabus nicht laden.",
+    "Impossible de charger le programme.",
+    "无法装入教学大纲 。"
+  ],
+  "Урок": ["Lesson", "Lección", "Lição", "Lektion", "Leçon", "课程"],
+  "Язык дополнения": [
+    "Supplement language",
+    "Idioma complementario",
+    "Língua do suplemento",
+    "Ergänzende Sprache",
+    "Supplément linguistique",
+    "补充语言"
+  ],
+  "Не удалось открыть материал.": [
+    "Could not open material.",
+    "No podía abrir material.",
+    "Não foi possível abrir o material.",
+    "Konnte kein Material öffnen.",
+    "Impossible d'ouvrir le matériel.",
+    "无法打开材料 。"
+  ],
+  "Опубликовано": ["Published", "Publicado", "Publicado", "Veröffentlicht", "Publié", "已出版"],
+  "Черновик сохранён": [
+    "Draft saved",
+    "Borrador salvado",
+    "Rascunho salvo",
+    "Entwurf gespeichert",
+    "Projet enregistré",
+    "草稿已保存"
+  ],
+  "Версия устарела. Скопируйте изменения перед обновлением страницы.": [
+    "This version is stale. Copy your edits before reloading.",
+    "Esta versión está estancada. Copia tus ediciones antes de recargar.",
+    "Esta versão está estagnada. Copie as suas edições antes de recarregar.",
+    "Diese Version ist veraltet. Kopieren Sie Ihre Bearbeitungen, bevor Sie sie erneut laden.",
+    "Cette version est en panne. Copiez vos modifications avant de recharger.",
+    "此版本已失效。 在重新装入前复制您的编辑 。"
+  ],
+  "Проверьте размер полей и ответ на вопрос. Для публикации у каждой задачи нужны название, условие и эталон, проходящий все тесты.": [
+    "Check field sizes and the answer. Each published exercise needs a title, instructions and a reference solution that passes all tests.",
+    "Compruebe los tamaños de campo y la respuesta. Cada ejercicio publicado necesita un título, instrucciones y una solución de referencia que pasa todas las pruebas.",
+    "Verifique os tamanhos dos campos e a resposta. Cada exercício publicado necessita de um título, instruções e uma solução de referência que passe em todos os testes.",
+    "Jede veröffentlichte Übung benötigt einen Titel, Anweisungen und eine Referenzlösung, die alle Tests besteht.",
+    "Vérifiez la taille des champs et la réponse. Chaque exercice publié nécessite un titre, des instructions et une solution de référence qui passe tous les tests.",
+    "检查字段大小和答案。每次公布的练习都需要一个标题、指令和通过所有测试的参考解决方案。"
+  ],
+  "Дополнение к уроку": [
+    "Lesson supplement",
+    "Suplemento de la lección",
+    "Complemento de aula",
+    "Unterrichtsergänzung",
+    "Supplément de leçon",
+    "课程补充"
+  ],
+  "Чтобы снять материал с публикации, опубликуйте пустую версию.": [
+    "Publish an empty version to remove this supplement.",
+    "Publique una versión vacía para eliminar este suplemento.",
+    "Publique uma versão vazia para remover este suplemento.",
+    "Veröffentlichen Sie eine leere Version, um diese Ergänzung zu entfernen.",
+    "Publier une version vide pour supprimer ce supplément.",
+    "发布空版本以删除此补编 。"
+  ],
+  "Текст": ["Text", "Texto", "Texto", "Text", "Texte", "文本"],
+  "Задача": ["Exercise", "Ejercicio", "Exercício", "Übung", "Exercice", "锻炼"],
+  "Точный ответ": [
+    "Exact answer",
+    "Respuesta exacta",
+    "Resposta exacta",
+    "Genaue Antwort",
+    "Réponse exacte",
+    "准确的回答"
+  ],
+  "Пояснение после ответа": [
+    "Explanation after answering",
+    "Explicación después de responder",
+    "Explicação após responder",
+    "Erklärung nach der Beantwortung",
+    "Explication après réponse",
+    "回答后的解释"
+  ],
+  "Сохранить черновик": [
+    "Save draft",
+    "Proyecto de resolución",
+    "Salvar rascunho",
+    "Save Draft",
+    "Enregistrer l'ébauche",
+    "保存草稿"
+  ],
+  "Опубликовать": ["Publish", "Publicar", "Publicar", "Veröffentlichen", "Publier", "发布"],
+  "Предпросмотр": ["Preview", "Vista previa", "Antevisão", "Vorschau", "Aperçu", "预览"],
+  "Исходный текст урока": [
+    "Original lesson",
+    "Lección original",
+    "Lição original",
+    "Originallektion",
+    "Leçon originale",
+    "原课"
+  ],
+  "После ответа": [
+    "After answering",
+    "Después de responder",
+    "Depois de responder",
+    "Nach der Beantwortung",
+    "Après avoir répondu",
+    "回答后"
+  ],
+  "Последние версии": [
+    "Recent versions",
+    "Versiones recientes",
+    "Versões recentes",
+    "Aktuelle Fassungen",
+    "Versions récentes",
+    "最近版本"
+  ],
+  "Публикация": [
+    "Publication",
+    "Publicación",
+    "Publicação",
+    "Veröffentlichung",
+    "Publication",
+    "出版物"
+  ],
+  "Черновик": ["Draft", "Proyecto", "Rascunho", "Entwurf", "Projet", "草案"],
+  "Взять за основу": [
+    "Use as a starting point",
+    "Usar como punto de partida",
+    "Usar como ponto de partida",
+    "Verwendung als Ausgangspunkt",
+    "Utiliser comme point de départ",
+    "用作起点"
+  ],
+  "Практика по курсу": [
+    "Course practice",
+    "Prácticas de curso",
+    "Prática do curso",
+    "Lehrgangspraxis",
+    "Cours pratique",
+    "课程实践"
+  ],
+  "— успешно": ["— passed", "- aprobado", "— aprovada", "— bestanden", "— passé", "——通过"],
+  ", ошибок": [", errors", ", errores", ", erros", ", Fehler", ", erreurs", "错误"],
+  "Не удалось загрузить дополнение к уроку.": [
+    "Could not load the lesson supplement.",
+    "No podía cargar el suplemento de la lección.",
+    "Não foi possível carregar o suplemento de aula.",
+    "Konnte die Lektionsergänzung nicht laden.",
+    "Impossible de charger le supplément de leçon.",
+    "无法装入课后补习 。"
+  ],
+  "Обновите урок и повторите попытку.": [
+    "Reload the lesson and try again.",
+    "Recarga la lección y prueba de nuevo.",
+    "Recarregue a lição e tente novamente.",
+    "Laden Sie die Lektion neu und versuchen Sie es erneut.",
+    "Rechargez la leçon et essayez encore.",
+    "重新装入课后再试一次."
+  ],
+  "Проверить ответ": [
+    "Check answer",
+    "Respuesta de verificación",
+    "Verificar resposta",
+    "Kontrollantwort",
+    "Vérifier la réponse",
+    "检查答案"
+  ],
+  "Верно. ": ["Correct. ", "Correcto. ", "Correcto. ", "Korrekt. ", "C'est exact. ", "没错 "],
+  "Попробуйте ещё раз. ": [
+    "Try again. ",
+    "Inténtalo de nuevo. ",
+    "Tenta outra vez. ",
+    "Versuchen Sie es noch einmal. ",
+    "Essaie encore. ",
+    "再试一次 "
+  ],
+  "Задачи на Go ·": [
+    "Go exercises ·",
+    "Go ejercicios ·",
+    "Go exercícios ·",
+    "Go Übungen",
+    "Go exercices ·",
+    "Go次演习"
+  ],
+  "из 6": ["of 6", "de 6", "de 6", "von 6", "de 6", "第6个"],
+  "Перед публикацией эталон запускается в песочнице на каждом тесте. Ученики видят только условие, заготовку и число проверок. Задачи не влияют на зачёт.": [
+    "The reference runs in a sandbox on every test before publication. Learners see only the instructions, starter code and test count. These exercises do not affect course credit.",
+    "La referencia se ejecuta en una caja de arena en cada prueba antes de la publicación. Los estudiantes sólo ven las instrucciones, código inicial y cuenta de pruebas. Estos ejercicios no afectan el crédito del curso.",
+    "A referência é executada em uma caixa de areia em cada teste antes da publicação. Os alunos veem apenas as instruções, o código inicial e a contagem de testes. Estes exercícios não afetam o crédito do curso.",
+    "Die Referenz läuft bei jedem Test vor der Veröffentlichung in einer Sandbox. Die Lernenden sehen nur die Anweisungen, den Startercode und die Testzahl. Diese Übungen haben keinen Einfluss auf das Kursguthaben.",
+    "La référence tourne dans un bac à sable sur chaque test avant publication. Les apprenants ne voient que les instructions, le code de démarrage et le nombre de tests. Ces exercices n'affectent pas le crédit de cours.",
+    "引用在出版前的每个测试中都会在沙盒中运行。 学习者只看到指令、 启动码和测试计数 。 这些练习不影响课程信用 。"
+  ],
+  "Новая задача": [
+    "New exercise",
+    "Nuevo ejercicio",
+    "Novo exercício",
+    "Neue Übung",
+    "Nouvel exercice",
+    "新练习"
+  ],
+  "Выше": ["Move up", "Muévanse.", "Subir", "Steigen Sie auf", "Déplacez-vous", "向上移动"],
+  "Ниже": [
+    "Move down",
+    "Muévete.",
+    "Mover para baixo",
+    "Bewegt nach unten",
+    "Baissez-vous",
+    "向下移动"
+  ],
+  "Убрать задачу из этой версии?": [
+    "Remove this exercise from this version?",
+    "¿Retirar este ejercicio de esta versión?",
+    "Remover este exercício desta versão?",
+    "Entfernen Sie diese Übung aus dieser Version?",
+    "Supprimer cet exercice de cette version?",
+    "从此版本中删除此练习 ?"
+  ],
+  "Удалить задачу": [
+    "Delete exercise",
+    "Eliminar el ejercicio",
+    "Apagar o exercício",
+    "Streichung der Übung",
+    "Supprimer l'exercice",
+    "删除练习"
+  ],
+  "Название": ["Title", "Título", "Título", "Titel", "Titre", "标题"],
+  "Условие и формат ввода": [
+    "Instructions and input format",
+    "Instrucciones y formato de entrada",
+    "Instruções e formato de entrada",
+    "Anweisungen und Eingabeformat",
+    "Instructions et format d'entrée",
+    "指令和输入格式"
+  ],
+  "Стартовый main.go": [
+    "Starter main.go",
+    "Archivo main.go inicial",
+    "Iniciador main.go",
+    "Vorlage für main.go",
+    "Démarreur main.go",
+    "起动器 main.go"
+  ],
+  "Эталонный main.go": [
+    "Reference main.go",
+    "Referencia main.go",
+    "Referência main.go",
+    "Referenz main.go",
+    "Référence main.go",
+    "参考文献main.go"
+  ],
+  "Закрытый тест": [
+    "Hidden test",
+    "Prueba oculta",
+    "Teste oculto",
+    "Versteckter Test",
+    "Essai caché",
+    "隐藏测试"
+  ],
+  "Ввод": ["Input", "Entrada", "Entrada", "Eingabe", "Entrée", "投入"],
+  "Убрать тест": [
+    "Remove test",
+    "Retirar la prueba",
+    "Remover o teste",
+    "Entfernen des Tests",
+    "Retirer le test",
+    "删除测试"
+  ],
+  "Добавить тест": [
+    "Add test",
+    "Añadir la prueba",
+    "Adicionar teste",
+    "Add-Test",
+    "Ajouter un essai",
+    "添加测试"
+  ],
+  "Добавить задачу": [
+    "Add exercise",
+    "Agregar ejercicio",
+    "Adicionar exercício",
+    "Hinzufügen von Übungen",
+    "Ajouter l'exercice",
+    "添加练习"
+  ],
+  "Проверяем…": [
+    "Checking…",
+    "Comprobando...",
+    "A verificar...",
+    "Überprüfung...",
+    "Vérification...",
+    "检查中..."
+  ],
+  "Готово": ["Done", "Hecho", "Concluído", "Geschehen", "Fait", "完成( E)"],
+  "Вывод отличается": [
+    "Output differs",
+    "Diferencia de la producción",
+    "A saída difere",
+    "Output unterscheidet sich",
+    "Produit différent",
+    "输出不同"
+  ],
+  "Код не компилируется": [
+    "Compilation failed",
+    "Comprobación fallida",
+    "A compilação falhou",
+    "Compilation fehlgeschlagen",
+    "La compilation a échoué",
+    "编译失败"
+  ],
+  "Ошибка выполнения": [
+    "Runtime error",
+    "Error del tiempo de ejecución",
+    "Erro de execução",
+    "Laufzeitfehler",
+    "Erreur d'exécution",
+    "运行时间出错"
+  ],
+  "Время вышло": [
+    "Time limit exceeded",
+    "Plazo excedido",
+    "Prazo excedido",
+    "Überschreitung der Frist",
+    "Délai dépassé",
+    "超过时限"
+  ],
+  "Слишком большой вывод": [
+    "Output too large",
+    "Producto demasiado grande",
+    "Saída muito grande",
+    "Zu großer Output",
+    "Produit trop important",
+    "输出太大"
+  ],
+  "Ошибка": ["Error", "Error", "Erro", "Fehler", "Erreur", "错误"],
+  "Проверить ·": ["Check ·", "Comprobar ·", "Verificar ·", "Kontrolle ·", "Contrôle ·", "检查 /"],
+  "Старое и новое значение": [
+    "Old and new values",
+    "Valores antiguos y nuevos",
+    "Valores antigos e novos",
+    "Alte und neue Werte",
+    "Valeurs anciennes et nouvelles",
+    "新旧价值观"
+  ],
+  "Счётчик получает начальное значение.": [
+    "Initialize the counter.",
+    "Inicia el contador.",
+    "Inicializar o contador.",
+    "Initialisieren Sie den Zähler.",
+    "Initialiser le compteur.",
+    "初始化计数器."
+  ],
+  "Проданы два места. Свободные места ещё не пересчитаны.": [
+    "Two seats have been sold. The free seat count has not changed yet.",
+    "Se han vendido dos asientos, el recuento de asientos gratuito no ha cambiado todavía.",
+    "Dois lugares foram vendidos, a contagem de lugares livres ainda não mudou.",
+    "Zwei Sitze wurden verkauft, die Anzahl der freien Sitze hat sich noch nicht geändert.",
+    "Deux sièges ont été vendus. Le nombre de sièges libres n'a pas encore changé.",
+    "两个座位已经售出,免费座席计数尚未改变."
+  ],
+  "Сначала вычисляем разность 4 − 2. Затем заменяем содержимое free.": [
+    "Calculate 4 − 2 before updating free.",
+    "Calcular 4 - 2 antes de actualizar free.",
+    "Calcular 4 - 2 antes de actualizar free.",
+    "Berechnen Sie 4 - 2 vor der Aktualisierung free.",
+    "Calculer 4 − 2 avant de mettre à jour free.",
+    "在更新free之前计算4 - 2。"
+  ],
+  "Вывод читает free. Обе переменные сохраняют значения.": [
+    "Printing reads free. Both variables keep their values.",
+    "La impresión lee free. Ambas variables mantienen sus valores.",
+    "A impressão lê free. Ambas as variáveis mantêm seus valores.",
+    "Der Druck liest free. Beide Variablen behalten ihre Werte.",
+    "L'impression lit free. Les deux variables conservent leurs valeurs.",
+    "打印读取free。两个变量都保留其值。"
+  ],
+  "Куда ведёт сравнение": [
+    "Choosing a branch",
+    "Elegir una rama",
+    "Escolher um ramo",
+    "Auswahl einer Zweigniederlassung",
+    "Choisir une branche",
+    "选择分支"
+  ],
+  "Покупатель передал 50.": [
+    "The buyer paid 50.",
+    "El comprador pagó 50.",
+    "O comprador pagou 50.",
+    "Der Käufer zahlte 50.",
+    "L'acheteur a payé 50.",
+    "买方支付了50美元。"
+  ],
+  "Суммы": ["Amounts", "Cuantía", "Montantes", "Beträge", "Montants", "数额"],
+  "Путь": ["Path", "Camino", "Localização", "Wegstrecke", "Voie", "路径"],
+  "ожидание": ["Waiting", "Esperando", "À espera", "Warten", "Attendre", "正在等待中"],
+  "Теперь обе суммы известны.": [
+    "Both amounts are known.",
+    "Ambas cantidades son conocidas.",
+    "Ambas as quantidades são conhecidas.",
+    "Beide Mengen sind bekannt.",
+    "Les deux montants sont connus.",
+    "这两个数额都已经知道。"
+  ],
+  "сравнение": ["Comparison", "Comparación", "Comparação", "Vergleich", "Comparaison", "比较"],
+  "Равенство допускается. Условие истинно.": [
+    "Equality is allowed. The condition is true.",
+    "La igualdad está permitida, la condición es verdadera.",
+    "A igualdade é permitida. A condição é verdadeira.",
+    "Gleichheit ist erlaubt. Die Bedingung ist wahr.",
+    "L'égalité est permise. La condition est vraie.",
+    "平等是允许的,条件是真实的。"
+  ],
+  "Выполняется первая ветвь. Вторая пропускается.": [
+    "Run the first branch and skip the second.",
+    "Corre la primera rama y salta la segunda.",
+    "Execute o primeiro ramo e pule o segundo.",
+    "Führen Sie den ersten Zweig aus und überspringen Sie den zweiten.",
+    "Exécutez la première branche et sautez la seconde.",
+    "运行第一分行并跳过第二分行."
+  ],
+  "Оплачено": ["Paid", "Pagado", "Pagos", "Bezahlt", "Payés", "已支付"],
+  "Как растёт выручка": [
+    "Accumulating revenue",
+    "Ingresos acumulados",
+    "Acumulação de receitas",
+    "Kumulierte Einnahmen",
+    "Cumul des recettes",
+    "累计收入"
+  ],
+  "До первого дня поступлений нет.": [
+    "No payments yet.",
+    "Todavía no hay pagos.",
+    "Ainda não há pagamentos.",
+    "Noch keine Zahlungen.",
+    "Pas encore de paiement.",
+    "还没有付款。"
+  ],
+  "День": ["Day", "Día", "Dia", "Tag", "Jour", "日数"],
+  "Взносы": ["Payments", "Pagos", "Pagamentos", "Zahlungen", "Paiements", "付款"],
+  "Итого": ["Total", "Total", "Total", "Insgesamt", "Total général", "共计"],
+  "Первый день даёт две монеты.": [
+    "Day one adds two coins.",
+    "El primer día añade dos monedas.",
+    "O primeiro dia adiciona duas moedas.",
+    "Tag eins fügt zwei Münzen hinzu.",
+    "Le premier jour ajoute deux pièces.",
+    "第一天又加了两枚硬币."
+  ],
+  "Во второй день добавляем четыре к прежним двум.": [
+    "Day two adds four to the previous two.",
+    "El segundo día añade cuatro a los dos anteriores.",
+    "O segundo dia adiciona quatro aos dois anteriores.",
+    "Tag zwei addiert vier zu den vorherigen beiden.",
+    "Le deuxième jour ajoute quatre aux deux précédents.",
+    "后二日相加前二相相相相相相相相相相相相相相相相相相相相相相相相相相."
+  ],
+  "В третий день прибавляем шесть.": [
+    "Day three adds six.",
+    "El día tres añade seis.",
+    "O terceiro dia acrescenta seis.",
+    "Tag drei fügt sechs hinzu.",
+    "Le troisième jour ajoute six.",
+    "第三会加六分."
+  ],
+  "После увеличения счётчика день 4 не проходит проверку.": [
+    "After the increment, day 4 fails the condition.",
+    "Después del aumento, el día 4 falla la condición.",
+    "Após o incremento, dia 4 falha a condição.",
+    "Nach dem Inkrement schlägt Tag 4 die Bedingung fehl.",
+    "Après l'augmentation, le jour 4 échoue à la condition.",
+    "增生后,4天不合格."
+  ],
+  "Цикл завершён. Переменная day вне области видимости.": [
+    "The loop ends. The variable day is out of scope.",
+    "El bucle termina. La variable day está fuera de alcance.",
+    "O laço termina. A variável day está fora de alcance.",
+    "Die Schleife endet. Die Variable day ist außer Reichweite.",
+    "La boucle se termine. La variable day est hors champ.",
+    "循环结束,可变的day已超出范围."
+  ],
+  "Стек вызовов": [
+    "Call stack",
+    "Llamar a la pila",
+    "Pilha de chamadas",
+    "Call Stack",
+    "Pile d'appel",
+    "调用堆栈"
+  ],
+  "В стеке только main. Переменная x хранит 3.": [
+    "Only main is on the stack. The variable x holds 3.",
+    "Sólo main está en la pila. La variable x sostiene 3.",
+    "Apenas main está na pilha. A variável x detém 3.",
+    "Nur main befindet sich auf dem Stapel, die Variable x hält 3.",
+    "Seulement main est sur la pile. La variable x tient 3.",
+    "只有main个在堆上 x的变数是3个"
+  ],
+  "Вершина": ["Top", "Cima", "Topo", "oben", "Haut", "顶级"],
+  "Вызов double создаёт новый кадр над main. В нём своя копия аргумента.": [
+    "Calling double creates a frame above main with its own copy of the argument.",
+    "Llamar a double crea un marco por encima de main con su propia copia del argumento.",
+    "Chamar double cria um quadro acima de main com sua própria cópia do argumento.",
+    "Der Aufruf von double erzeugt einen Frame über main mit einer eigenen Kopie des Arguments.",
+    "Appeler double crée un cadre au-dessus de main avec sa propre copie de l'argument.",
+    "调用double会用它自己的辩词副本创建出main以上的框架."
+  ],
+  "ждёт a": [
+    "Waiting for a",
+    "Esperando a",
+    "À espera de a",
+    "Warten auf a",
+    "Attendre a",
+    "等待a号"
+  ],
+  "После return кадр double снят. Значение 6 записано в a.": [
+    "After return, the frame disappears and a holds 6.",
+    "Después de return, el marco desaparece y a sostiene 6.",
+    "Após return, o quadro desaparece e a mantém 6.",
+    "Nach return verschwindet der Rahmen und a hält 6.",
+    "Après return, le cadre disparaît et a tient 6.",
+    "return年之后,这个框架消失了,a持有6."
+  ],
+  "Второй вызов получает значение a в новом кадре.": [
+    "The second call takes the value of a in a new frame.",
+    "La segunda llamada toma el valor de a en un nuevo marco.",
+    "A segunda chamada toma o valor de a em uma nova moldura.",
+    "Der zweite Aufruf nimmt den Wert a in einem neuen Frame an.",
+    "Le deuxième appel prend la valeur de a dans un nouveau cadre.",
+    "第二通呼叫在新框架取了a的值."
+  ],
+  "ждёт b": [
+    "Waiting for b",
+    "Esperando b",
+    "À espera de b",
+    "Warten auf b",
+    "Attendre b",
+    "等待b号"
+  ],
+  "Возврат снимает второй кадр. Теперь b равно 12.": [
+    "The second frame is removed and b holds 12.",
+    "El segundo marco se retira y b tiene 12.",
+    "O segundo quadro é removido e b detém 12.",
+    "Der zweite Rahmen wird entfernt und b hält 12.",
+    "Le second cadre est enlevé et b tient 12.",
+    "第二帧被取出 b 持有12。"
+  ],
+  "Печатаем первое и последнее значения.": [
+    "Print the first and last values.",
+    "Imprima los valores primero y último.",
+    "Imprima os primeiros e últimos valores.",
+    "Drucken Sie den ersten und letzten Wert.",
+    "Imprimer les premières et dernières valeurs.",
+    "打印第一个和最后一个值。"
+  ],
+  "Две отдельные области памяти": [
+    "Separate memory regions",
+    "Regiones separadas de la memoria",
+    "Regiões de memória separadas",
+    "Separate Speicherbereiche",
+    "Régions de mémoire séparées",
+    "单独的记忆区域"
+  ],
+  "Первый массив хранит три часа отправления.": [
+    "The first array holds three departure times.",
+    "La primera matriz tiene tres tiempos de salida.",
+    "O primeiro array tem três tempos de partida.",
+    "Das erste Array enthält drei Abfahrtszeiten.",
+    "Le premier tableau tient trois heures de départ.",
+    "第一个阵列有三个出发时间。"
+  ],
+  "Копируются все три элемента.": [
+    "All three elements are copied.",
+    "Los tres elementos son copiados.",
+    "Todos os três elementos são copiados.",
+    "Alle drei Elemente werden kopiert.",
+    "Les trois éléments sont copiés.",
+    "所有三个元素都被复制."
+  ],
+  "По индексу 1 меняется только копия.": [
+    "Only the copy changes at index 1.",
+    "Sólo la copia cambia en el índice 1.",
+    "Apenas a cópia é alterada no índice 1.",
+    "Lediglich die Kopie ändert sich bei Index 1.",
+    "Seule la copie change à l'index 1.",
+    "只有副本在索引1中更改。"
+  ],
+  "На одинаковом индексе теперь разные значения.": [
+    "The same index now holds different values.",
+    "El mismo índice ahora tiene diferentes valores.",
+    "O mesmo índice agora detém valores diferentes.",
+    "Der gleiche Index hält nun unterschiedliche Werte.",
+    "Le même indice contient maintenant des valeurs différentes.",
+    "同一指数现在持有不同的数值。"
+  ],
+  "Когда слайс меняет массив": [
+    "When a slice changes an array",
+    "Cuando una rebanada cambia un array",
+    "Quando uma fatia muda um array",
+    "Wenn ein Slice ein Array ändert",
+    "Quand une tranche change un tableau",
+    "当切片改变数组时"
+  ],
+  "У исходного массива три ячейки.": [
+    "The original array has three cells.",
+    "El array original tiene tres células.",
+    "A matriz original tem três células.",
+    "Das ursprüngliche Array hat drei Zellen.",
+    "Le tableau original a trois cellules.",
+    "原数组有三个元素。"
+  ],
+  "Массив A": ["Array A", "Array A", "Array A", "Array A", "Tableau A", "阵列 A"],
+  "Массив B": ["Array B", "Array B", "Array B", "Array B", "Tableau B", "阵列 B"],
+  "Слайс указывает на вторую ячейку A. Длина и ёмкость равны двум.": [
+    "The slice starts at the second cell of A. Length and capacity are both two.",
+    "La rebanada comienza en la segunda celda de A. La longitud y la capacidad son ambos dos.",
+    "A fatia começa na segunda célula de A. Comprimento e capacidade são dois.",
+    "Die Scheibe beginnt in der zweiten Zelle von A. Länge und Kapazität sind beide zwei.",
+    "La tranche commence à la deuxième cellule de A. La longueur et la capacité sont deux.",
+    "切片从A的第二个细胞开始,长度和容量都是两个."
+  ],
+  "длина 2": ["Length 2", "Duración 2", "Comprimento 2", "Länge 2", "Longueur 2", "长度 2"],
+  "Нулевой индекс окна соответствует индексу 1 исходного массива.": [
+    "Index zero in the slice is index 1 in the original array.",
+    "El índice cero en la rebanada es el índice 1 en el array original.",
+    "Índice zero na fatia é índice 1 no array original.",
+    "Der Index Null im Slice ist der Index 1 im ursprünglichen Array.",
+    "L'indice zéro dans la tranche est l'indice 1 dans le tableau original.",
+    "切片中的指数为原阵列中的指数1."
+  ],
+  "Свободного места нет. append копирует окно в B и дописывает 20. Показаны только занятые ячейки.": [
+    "No space remains. The function append copies the slice into B and adds 20. Only occupied cells are shown.",
+    "No queda espacio. La función append copia la rebanada en B y añade 20. Sólo se muestran las células ocupadas.",
+    "Não resta espaço. A função append copia a fatia em B e adiciona 20. Apenas células ocupadas são mostradas.",
+    "Die Funktion append kopiert die Schicht in B und addiert 20. Es werden nur besetzte Zellen gezeigt.",
+    "Il ne reste plus d'espace. La fonction append copie la tranche en B et ajoute 20. Seules les cellules occupées sont affichées.",
+    "没有空格。 函数 append 将切片复制到 B 并添加 20 。 仅显示占用的单元格 。"
+  ],
+  "длина 3": ["Length 3", "Duración 3", "Comprimento 3", "Länge 3", "Longueur 3", "长度 3"],
+  "Изменение затрагивает уже B. В исходном массиве по-прежнему 13.": [
+    "The change now affects B. The original array still holds 13.",
+    "El cambio ahora afecta a B. La matriz original todavía tiene 13.",
+    "A mudança agora afeta B. O array original ainda detém 13.",
+    "Die Änderung betrifft nun B. Das ursprüngliche Array hält noch 13.",
+    "Le changement affecte maintenant B. Le tableau original contient toujours 13.",
+    "原数组仍然持有13 。"
+  ],
+  "Ключ и признак наличия": [
+    "Key lookup",
+    "Búsqueda de llaves",
+    "Pesquisa de chaves",
+    "Key Lookup",
+    "Recherche des clés",
+    "密钥查找"
+  ],
+  "В словаре есть запись с нулевым остатком.": [
+    "The map contains an entry with zero stock.",
+    "El mapa contiene una entrada con cero stock.",
+    "O mapa contém uma entrada com zero estoque.",
+    "Die Karte enthält einen Eintrag mit Null-Stock.",
+    "La carte contient une entrée avec zéro stock.",
+    "该地图包含一个零库存的条目."
+  ],
+  "чай → 0": ["Tea → 0", "Té → 0", "Chá → 0", "Tee → 0", "Thé → 0", "茶叶 0"],
+  "Ключ найден, поэтому ok истинно.": [
+    "The key exists, so ok is true.",
+    "La clave existe, así que ok es verdad.",
+    "A chave existe, então ok é verdade.",
+    "Der Schlüssel existiert, also ist ok wahr.",
+    "La clé existe, donc ok est vrai.",
+    "密钥存在,所以ok是真实的."
+  ],
+  "Удаление меняет словарь. Ранее прочитанная пара остаётся в переменных.": [
+    "Deleting changes the map. The previously read pair stays in the variables.",
+    "Eliminar los cambios en el mapa. El par de lectura anterior se queda en las variables.",
+    "A remoção altera o mapa. O par lido anteriormente permanece nas variáveis.",
+    "Das Löschen ändert die Karte. Das vorher gelesene Paar bleibt in den Variablen.",
+    "Supprimer change la carte. La paire de lectures précédentes reste dans les variables.",
+    "删除会改变地图。 先前读对会留在变量中 。"
+  ],
+  "пусто": ["Empty", "Vacío", "Vazio", "Leer", "Vide", "空"],
+  "При повторном чтении ключ отсутствует.": [
+    "The next lookup finds no key.",
+    "La próxima búsqueda no encuentra llave.",
+    "A próxima pesquisa não encontra nenhuma chave.",
+    "Der nächste Lookup findet keinen Schlüssel.",
+    "La prochaine recherche ne trouve aucune clé.",
+    "下一次检查找不到密钥 。"
+  ],
+  "Куда указывает p": [
+    "Where does p point?",
+    "¿Dónde apunta p?",
+    "Onde é que o p aponta?",
+    "Wo ist p Punkt?",
+    "Où est le point p ?",
+    "p点在哪里?"
+  ],
+  "Созданы две независимые ячейки.": [
+    "Create two independent cells.",
+    "Cree dos células independientes.",
+    "Criar duas células independentes.",
+    "Erstellen Sie zwei unabhängige Zellen.",
+    "Créer deux cellules indépendantes.",
+    "创建两个独立的单元格。"
+  ],
+  "Значения": ["Values", "Valores", "Valores", "Werte", "Valeurs", "数值"],
+  "Адрес p": [
+    "Address in p",
+    "Dirección en p",
+    "Endereço em p",
+    "Adresse in p",
+    "Adresse dans p",
+    "地址:p"
+  ],
+  "Сохраняем адрес a.": [
+    "Store the address of a.",
+    "Guarde la dirección de a.",
+    "Armazenar o endereço de a.",
+    "Speichern Sie die Adresse von a.",
+    "Conservez l'adresse de a.",
+    "存储a地址."
+  ],
+  "Запись по адресу меняет a.": [
+    "Writing to that address changes a.",
+    "Escribir a esa dirección cambia a.",
+    "Escrever para esse endereço muda a.",
+    "Das Schreiben an diese Adresse ändert a.",
+    "Écrire à cette adresse change a.",
+    "给地址写信 a个"
+  ],
+  "Меняем адрес в p. Оба числа остаются прежними.": [
+    "Change the address in p. Both numbers stay the same.",
+    "Cambiar la dirección en p. Ambos números permanecen iguales.",
+    "Mude o endereço em p. Ambos os números permanecem os mesmos.",
+    "Ändern Sie die Adresse in p. Beide Nummern bleiben gleich.",
+    "Changez l'adresse en p. Les deux nombres restent les mêmes.",
+    "改变p的地址 两个号码都不变"
+  ],
+  "Теперь запись по тому же указателю меняет b.": [
+    "Writing through the same pointer now changes b.",
+    "Escribir a través del mismo puntero ahora cambia b.",
+    "Escrever através do mesmo ponteiro agora muda b.",
+    "Das Schreiben durch den gleichen Zeiger ändert sich nun b.",
+    "L'écriture à travers le même pointeur change maintenant b.",
+    "通过同一指针写作,现在更改了b个."
+  ],
+  "Что хранится в интерфейсе": [
+    "What an interface holds",
+    "Qué interfaz tiene",
+    "O que uma interface mantém",
+    "Was ein Interface hält",
+    "Qu'est-ce qu'une interface détient",
+    "界面持有什么"
+  ],
+  "Пустое значение Price не содержит конкретного типа. Вызов Cost здесь вызвал бы панику.": [
+    "A nil Price has no concrete type. Calling Cost here would panic.",
+    "Un nil Price no tiene ningún tipo de concreto. Llamar a Cost aquí entraría en pánico.",
+    "Um nulo Price não tem tipo concreto. Chamar Cost aqui entraria em pânico.",
+    "Eine nil Price hat keinen konkreten Typ. Cost hier anzurufen würde in Panik geraten.",
+    "Un zéro Price n'a aucun type de béton. Appeler Cost ici serait paniquer.",
+    "Price号没有混凝土型号 呼叫Cost会惊慌失措"
+  ],
+  "Тип и данные": [
+    "Type and data",
+    "Tipo y datos",
+    "Tipo e dados",
+    "Art und Daten",
+    "Type et données",
+    "类型和数据"
+  ],
+  "Стоимость": ["Cost", "Costo", "Custo", "Kosten", "Coût", "费用"],
+  "Присваиваем значение типа Ticket. Переменная по-прежнему объявлена как Price.": [
+    "Assign a Ticket value. The variable is still declared as Price.",
+    "Asignar un valor Ticket. La variable sigue declarada como Price.",
+    "Atribuir um valor de Ticket. A variável ainda é declarada como Price.",
+    "Weisen Sie einen Wert Ticket zu, die Variable wird weiterhin als Price deklariert.",
+    "Attribuer une valeur Ticket. La variable est toujours déclarée comme Price.",
+    "指定Ticket个值。该变量仍被宣布为Price 。"
+  ],
+  "Диспетчеризация выбирает метод Ticket.Cost. Сохраняем результат.": [
+    "Call the method Ticket.Cost and save its result.",
+    "Llame al método Ticket.Cost y ahorre su resultado.",
+    "Chame o método Ticket.Cost e salve seu resultado.",
+    "Rufen Sie die Methode Ticket.Cost auf und speichern Sie ihr Ergebnis.",
+    "Appelez la méthode Ticket.Cost et enregistrez son résultat.",
+    "唤作道道Ticket.Cost并省取出结果."
+  ],
+  "Внутри интерфейса теперь другой билет. Сохранённое число не меняется.": [
+    "The interface now holds another ticket. The saved number stays the same.",
+    "La interfaz ahora tiene otro ticket. El número guardado permanece igual.",
+    "A interface agora possui outro ticket. O número salvo permanece o mesmo.",
+    "Die Schnittstelle hält jetzt ein anderes Ticket. Die gespeicherte Nummer bleibt gleich.",
+    "L'interface détient maintenant un autre ticket. Le nombre enregistré reste le même.",
+    "界面现在持有另一张票。 保存的号码保持不变 。"
+  ],
+  "Второй вызов получает новое значение билета и прибавляет сбор.": [
+    "The second call takes the new ticket value and adds the fee.",
+    "La segunda llamada toma el nuevo valor del ticket y añade la cuota.",
+    "A segunda chamada pega o novo valor do ticket e adiciona a taxa.",
+    "Der zweite Anruf nimmt den neuen Ticketwert und fügt die Gebühr hinzu.",
+    "Le deuxième appel prend la nouvelle valeur du ticket et ajoute les frais.",
+    "二通电话取出新票价并加收票费."
+  ],
+  "сейчас 10": ["Now 10", "Ahora 10", "Agora 10.", "Jetzt 10", "Maintenant 10", "现在10"],
+  "Встреча двух горутин": [
+    "Two goroutines meet",
+    "Dos goroutines se reúnen",
+    "Duas gorotinas se encontram.",
+    "Zwei Goroutinen treffen sich",
+    "Deux goroutines se rencontrent",
+    "两个人见面"
+  ],
+  "Канал без буфера требует одновременной готовности отправителя и получателя.": [
+    "An unbuffered channel requires both sender and receiver to be ready.",
+    "Un canal sin amortiguar requiere tanto el remitente como el receptor para estar listo.",
+    "Um canal não-bufferado requer que tanto o remetente como o receptor estejam prontos.",
+    "Ein ungepufferter Kanal erfordert, dass sowohl Sender als auch Empfänger bereit sind.",
+    "Un canal non tamponné nécessite à la fois l'expéditeur et le récepteur d'être prêts.",
+    "一个未缓冲的信道需要发送器和接收器都准备就绪."
+  ],
+  "создаёт канал": [
+    "Creating channel",
+    "Creación de canal",
+    "Criando canal",
+    "Kanal erstellen",
+    "Création du canal",
+    "创建频道"
+  ],
+  "Работник": ["Worker", "Trabajador", "Trabalhador", "Arbeitnehmer", "Travailleur", "工 作 员"],
+  "Передача": ["Transfer", "Transferencia", "Transferência", "Übertragung", "Transfert", "转让"],
+  "Показан один из возможных порядков выполнения. Аргумент 4 копируется при запуске.": [
+    "This is one possible execution order. The argument 4 is copied at launch.",
+    "Esta es una posible orden de ejecución. El argumento 4 se copia en el lanzamiento.",
+    "Esta é uma possível ordem de execução. O argumento 4 é copiado no lançamento.",
+    "Dies ist eine mögliche Ausführungsreihenfolge, wobei das Argument 4 beim Start kopiert wird.",
+    "C'est un ordre d'exécution possible. L'argument 4 est copié au lancement.",
+    "这是一个可能的执行命令。 4 参数在启动时被复制 。"
+  ],
+  "запуск": ["Starting", "Comenzar", "Iniciando", "Beginn", "Démarrage", "开始"],
+  "В этом сценарии main успевает подготовить подпись первым.": [
+    "Here main prepares the label first.",
+    "Aquí main prepara la etiqueta primero.",
+    "Aqui main prepara o rótulo primeiro.",
+    "Hier bereitet main zuerst das Etikett vor.",
+    "Ici main prépare l'étiquette en premier.",
+    "这里main先准备标签."
+  ],
+  "Площадь": ["Area", "Zona", "Área", "Fläche", "Domaine", "区域"],
+  "вычисляет": ["Computing", "Calculando", "Computação", "Computer", "Informatique", "计算"],
+  "Получатель ждёт значение. Дальше main пока пройти не может.": [
+    "The receiver waits for a value. The function main cannot continue yet.",
+    "El receptor espera un valor. La función main no puede continuar todavía.",
+    "O receptor espera por um valor. A função main ainda não pode continuar.",
+    "Der Empfänger wartet auf einen Wert, die Funktion main kann noch nicht fortgesetzt werden.",
+    "Le récepteur attend une valeur. La fonction main ne peut pas encore continuer.",
+    "接收器等待一个值。 函数 main 尚不能继续 。"
+  ],
+  "Работник передаёт 16 напрямую ожидающей горутине.": [
+    "The worker sends 16 directly to the waiting goroutine.",
+    "El trabajador envía 16 directamente a la goroutina de espera.",
+    "O trabalhador envia 16 diretamente para a gorotina de espera.",
+    "Der Arbeiter schickt 16 direkt an die wartende Goroutine.",
+    "L'ouvrier envoie 16 directement à la goroutine d'attente.",
+    "工人直接送16去等候会"
+  ],
+  "получает": ["Receiving", "Recepción", "Recebendo", "Empfangen", "Réception", "接收"],
+  "отправляет": ["Sending", "Enviar", "Enviando", "Versendung", "Envoi", "发送"],
+  "Оба аргумента печати готовы.": [
+    "Both arguments are ready to print.",
+    "Ambos argumentos están listos para imprimir.",
+    "Ambos os argumentos estão prontos para imprimir.",
+    "Beide Argumente sind druckfertig.",
+    "Les deux arguments sont prêts à être imprimés.",
+    "这两个论点都准备发表。"
+  ],
+  "Площадь 16": ["Area 16", "Zona 16", "Área 16", "Gebiet 16", "Zone 16", "16区"],
+  "отправлено": ["Sent", "Enviado", "Enviado", "Gesendet", "Envoyé", "发送"],
+  "завершена": ["Complete", "Completa", "Completar", "Vollständig", "Complété", "完成"],
+  "Очередь в буфере": [
+    "Buffered queue",
+    "Carretera amorosa",
+    "Fila bufferada",
+    "Gepufferte Warteschlange",
+    "Une file d'attente tamponnée",
+    "缓冲队列"
+  ],
+  "Два свободных места. Черта обозначает свободную ячейку.": [
+    "Two slots are free. A dash marks an empty slot.",
+    "Dos ranuras son libres. Un dash marca una ranura vacía.",
+    "Dois slots são livres. Um traço marca um espaço vazio.",
+    "Zwei Schlitze sind frei. Ein Bindestrich markiert einen leeren Schlitz.",
+    "Deux fentes sont gratuites. Un tiret marque une fente vide.",
+    "两个空位是空的 一个破折号是空位"
+  ],
+  "Буфер": ["Buffer", "Buffer", "Buffer", "Puffer", "Buffer", "缓冲"],
+  "Канал": ["Channel", "Canal", "Canal", "Kanal", "Chaîne", "频道"],
+  "открыт": ["Open", "Abierto", "Abrir", "Offen", "Ouvrir", "打开"],
+  "Первое место занято настоящим нулём.": [
+    "The first slot contains an actual zero.",
+    "La primera ranura contiene un cero real.",
+    "O primeiro slot contém um zero real.",
+    "Der erste Slot enthält eine tatsächliche Null.",
+    "La première fente contient un zéro réel.",
+    "第一个插槽包含一个实际的零."
+  ],
+  "Очередь заполнена. Слева показано начало очереди.": [
+    "The queue is full. The front is on the left.",
+    "La cola está llena, el frente está a la izquierda.",
+    "A fila está cheia. A frente está à esquerda.",
+    "Die Warteschlange ist voll, die Vorderseite links.",
+    "La file d'attente est pleine. L'avant est à gauche.",
+    "队列已满,前排在左边."
+  ],
+  "Новых отправок не будет. Оба значения ещё доступны.": [
+    "No more values will be sent. Both values are still available.",
+    "No se enviarán más valores. Ambos valores todavía están disponibles.",
+    "Não serão enviados mais valores. Ambos os valores ainda estão disponíveis.",
+    "Es werden keine Werte mehr gesendet, beide Werte sind noch verfügbar.",
+    "Plus de valeurs ne seront envoyées. Les deux valeurs sont toujours disponibles.",
+    "不再发送值。 这两个值仍然可用 。"
+  ],
+  "закрыт": ["Closed", "Cerrado", "Fechado", "Geschlossen", "Fermé", "关闭"],
+  "Первым получаем отправленный ноль.": [
+    "Receive the zero that was sent first.",
+    "Reciba el cero que se envió primero.",
+    "Receba o zero que foi enviado primeiro.",
+    "Erhalten Sie die Null, die zuerst gesendet wurde.",
+    "Recevez le zéro qui a été envoyé en premier.",
+    "接收第一个发送的零 。"
+  ],
+  "Забираем последний элемент. Успешное чтение даёт true.": [
+    "Receive the last element. The read succeeds and returns true.",
+    "Recibir el último elemento. La lectura tiene éxito y devuelve true.",
+    "Receba o último elemento. A leitura é bem sucedida e retorna true.",
+    "Empfangen Sie das letzte Element. Der Leseerfolg ist erfolgreich und gibt true zurück.",
+    "Recevoir le dernier élément. La lecture réussit et renvoie true.",
+    "接收最后一个元素。 读取成功并返回true 。"
+  ],
+  "Чтение из пустого закрытого канала возвращает ноль и false.": [
+    "Reading an empty closed channel returns zero and false.",
+    "Leer un canal cerrado vacío devuelve cero y false.",
+    "A leitura de um canal fechado vazio devolve zero e false.",
+    "Beim Lesen eines leeren geschlossenen Kanals wird Null und false zurückgegeben.",
+    "La lecture d'un canal fermé vide renvoie zéro et false.",
+    "从已关闭且为空的通道读取时，会得到零值和 false。"
+  ],
+  "Один счётчик и два работника": [
+    "One counter and two workers",
+    "Un contador y dos trabajadores",
+    "Um balcão e dois trabalhadores",
+    "Ein Zähler und zwei Arbeiter",
+    "Un comptoir et deux travailleurs",
+    "一个柜台,两个工人"
+  ],
+  "Счётчик начинается с нуля. Показан один возможный порядок захвата.": [
+    "The counter starts at zero. This is one possible locking order.",
+    "El contador comienza a cero, es un posible orden de bloqueo.",
+    "O contador começa em zero. Esta é uma possível ordem de bloqueio.",
+    "Der Zähler beginnt bei Null. Dies ist eine mögliche Sperrreihenfolge.",
+    "Le compteur commence à zéro. C'est un ordre de verrouillage possible.",
+    "计数器从零开始 这是一次可能的锁定命令"
+  ],
+  "свободен": ["Free", "Gratis", "Livre", "frei", "Gratuit", "免费"],
+  "A и B": ["A and B", "A y B", "A e B", "A und B", "A et B", "A和B组"],
+  "Первым вошёл A. Второй работник пока не может прочитать общий счётчик.": [
+    "A enters first. The second worker cannot read the shared counter yet.",
+    "A entra primero. El segundo trabajador no puede leer el contador compartido todavía.",
+    "Um entra primeiro. O segundo trabalhador ainda não consegue ler o contador compartilhado.",
+    "Der zweite Arbeiter kann den gemeinsamen Zähler noch nicht lesen.",
+    "A entre d'abord. Le second travailleur ne peut pas encore lire le compteur partagé.",
+    "A先进入,第二名工人还不能读共享的计数器."
+  ],
+  "у A": [
+    "Held by A",
+    "Celebrada por A",
+    "Realizado por A",
+    "Geführt durch A",
+    "Tenue par A",
+    "A组举行"
+  ],
+  "A внутри": ["A inside", "Una dentro", "A dentro", "A innen", "Un intérieur", "一个内幕"],
+  "B ждёт": ["B waits", "B espera", "B espera", "B Wartezeiten", "B attends", "B 等待 时间"],
+  "A увеличивает счётчик. Без блокировки оба работника могли бы прочитать 0 и потерять одно увеличение.": [
+    "A increments the counter. Without a lock both workers could read 0 and lose an update.",
+    "Un aumento del contador. Sin un bloqueo ambos trabajadores podían leer 0 y perder una actualización.",
+    "Um incremento do contador. Sem um bloqueio ambos os trabalhadores poderiam ler 0 e perder uma atualização.",
+    "Ohne Sperre könnten beide Arbeiter 0 lesen und ein Update verlieren.",
+    "Sans verrou, les deux travailleurs pouvaient lire 0 et perdre une mise à jour.",
+    "柜台会增加,没有锁,两个工人可以读0,失去更新。"
+  ],
+  "A пишет": ["A writes", "A escribe", "A escreve", "A schreibt", "A écrit", "写作"],
+  "A освобождает мьютекс. Теперь его можно захватить повторно.": [
+    "A releases the mutex. It can now be locked again.",
+    "Una libera el mutex, ahora puede ser bloqueado de nuevo.",
+    "Um Mutex liberta. Agora pode ser bloqueado novamente.",
+    "A gibt den Mutex frei und kann nun wieder verschlossen werden.",
+    "Un mutex peut maintenant être verrouillé.",
+    "一个释放出马达克,现在可以再次被锁定了"
+  ],
+  "A вышел": ["A left", "A la izquierda", "Esquerda", "A links", "A gauche", "左边"],
+  "B готов": ["B ready", "B listo", "B pronto", "B bereit", "B prêt", "B 准备"],
+  "В критический участок входит B. Он увидит единицу, записанную A.": [
+    "B enters the critical section and sees the value written by A.",
+    "B entra en la sección crítica y ve el valor escrito por A.",
+    "B entra na seção crítica e vê o valor escrito por A.",
+    "B tritt in den kritischen Abschnitt ein und sieht den von A geschriebenen Wert.",
+    "B entre dans la section critique et voit la valeur écrite par A.",
+    "B进入了批判区并看到了由A所写的值."
+  ],
+  "у B": [
+    "Held by B",
+    "Celebrada por B",
+    "Realizado por B",
+    "gehalten von B",
+    "Détenu par B",
+    "由B举行"
+  ],
+  "B внутри": ["B inside", "B dentro", "B dentro", "B innen", "B à l'intérieur", "B 内置"],
+  "B прибавляет единицу к актуальному значению.": [
+    "B adds one to the current value.",
+    "B añade uno al valor actual.",
+    "B adiciona um ao valor atual.",
+    "B addiert eine zum aktuellen Wert.",
+    "B ajoute un à la valeur actuelle.",
+    "B 在当前值中增加了一个。"
+  ],
+  "B пишет": ["B writes", "B escribe", "B escreve", "B schreibt", "B écrit", "B写"],
+  "Второй работник освобождает мьютекс.": [
+    "The second worker releases the mutex.",
+    "El segundo trabajador libera el mutex.",
+    "O segundo trabalhador liberta o mutex.",
+    "Der zweite Arbeiter gibt den Mutex frei.",
+    "Le deuxième travailleur libère le mutex.",
+    "第二个工人释放出马达克."
+  ],
+  "B вышел": ["B left", "B salió", "B esquerda", "B links", "B gauche", "左侧B"],
+  "Wait завершается после возврата обеих функций. Теперь main может читать итог.": [
+    "Both functions have returned, so Wait completes. Now main can read the total.",
+    "Ambas funciones han regresado, por lo que Wait completa. Ahora main puede leer el total.",
+    "Ambas as funções retornaram, então Wait completa. Agora main pode ler o total.",
+    "Beide Funktionen sind zurückgekehrt, also Wait abgeschlossen. Jetzt kann main die Summe lesen.",
+    "Les deux fonctions sont retournées, donc Wait complète. Maintenant main peut lire le total.",
+    "这两个函数都已经返回,因此Wait个完成,现在main个可以读取总数."
+  ],
+  "A готово": ["A done", "A dones", "Um feito", "A erfolgt", "C'est fait", "完成一个"],
+  "B готово": ["B done", "B terminó", "B feito", "B erfolgt", "B fait", "B级完成"],
+  "Направление отмены": [
+    "Cancellation direction",
+    "Dirección de cancelación",
+    "Direcção do cancelamento",
+    "Löschrichtung",
+    "Direction de l'annulation",
+    "取消方向"
+  ],
+  "Родитель не ограничен сроком и не отменяется.": [
+    "The parent has no deadline and cannot be cancelled.",
+    "El padre no tiene fecha límite y no puede ser cancelado.",
+    "O pai não tem prazo e não pode ser cancelado.",
+    "Der Elternteil hat keine Frist und kann nicht gekündigt werden.",
+    "Le parent n'a pas de délai et ne peut être annulé.",
+    "父母没有期限, 无法取消 。"
+  ],
+  "активен": ["Active", "Activo", "Activo", "Aktiv", "En cours", "活动"],
+  "От родителя создан дочерний контекст с сигналом отмены.": [
+    "Create a child context with a cancellation signal.",
+    "Cree un contexto infantil con una señal de cancelación.",
+    "Crie um contexto infantil com um sinal de cancelamento.",
+    "Erstellen Sie einen Child-Kontext mit einem Abbruchsignal.",
+    "Créer un contexte enfant avec un signal d'annulation.",
+    "创建带有取消信号的儿童上下文 。"
+  ],
+  "Отменяем только дочернюю операцию.": [
+    "Cancel only the child operation.",
+    "Cancela sólo la operación infantil.",
+    "Cancele apenas a operação infantil.",
+    "Stornieren Sie nur die Kinderoperation.",
+    "Annulez seulement l'opération enfant.",
+    "只取消儿童操作 。"
+  ],
+  "отменён": ["Cancelled", "Cancelada", "Cancelado", "Gestorben", "Annulé", "已取消"],
+  "отмена запрошена": [
+    "Cancellation requested",
+    "Cancelación solicitada",
+    "Cancelamento solicitado",
+    "Stornierung beantragt",
+    "Annulation demandée",
+    "请求取消"
+  ],
+  "Закрытие Done снимает ожидание.": [
+    "Closing Done ends the wait.",
+    "Cierre Done termina la espera.",
+    "Fechar o Done termina a espera.",
+    "Das Schließen von Done beendet das Warten.",
+    "Fermeture Done termine l'attente.",
+    "Done号楼的关闭结束了等待"
+  ],
+  "Родитель остался без ошибки. Потомок сообщает об отмене.": [
+    "The parent has no error. The child reports cancellation.",
+    "El padre no tiene ningún error.",
+    "O pai não tem nenhum erro. O filho reporta o cancelamento.",
+    "Der Elternteil hat keinen Fehler. Das Kind meldet die Annullierung.",
+    "Le parent n'a aucune erreur. L'enfant signale l'annulation.",
+    "父母没有错误,孩子报告取消。"
+  ],
+  "В model.go создайте словарь имён и телефонов. Введите PUT имя номер, чтобы добавить или заменить телефон. Ответ OK.": [
+    "In model.go, define a map of names to phone numbers. Use PUT name number to add or replace a number. Return OK.",
+    "En model.go, crea un mapa de nombres a números de teléfono. Usa PUT name number para añadir o reemplazar un número. Devuelve OK.",
+    "Em model.go, defina um mapa de nomes para números de telefone. Use PUT name number para adicionar ou substituir um número. Retorne OK.",
+    "Lege in model.go eine Map von Namen auf Telefonnummern an. Mit PUT name number kannst du eine Nummer hinzufügen oder ersetzen. Gib OK zurück.",
+    "Dans model.go, créez une table associant chaque nom à un numéro de téléphone. Ajoutez ou remplacez un numéro avec PUT name number. Renvoyez OK.",
+    "在 model.go 中定义一个从姓名到电话号码的映射。使用 PUT name number 添加或替换号码，返回 OK。"
+  ],
+  "В logic.go разберите команды через strings.Fields. GET имя возвращает номер или NONE. DEL имя удаляет запись и возвращает OK, если она была, иначе NONE.": [
+    "In logic.go, parse commands with strings.Fields. The command GET name returns the number or NONE. The command DEL name removes the entry and returns OK if found, otherwise NONE.",
+    "En logic.go, comandos parse con strings.Fields. El comando GET name devuelve el número o NONE. El comando DEL name elimina la entrada y devuelve OK si se encuentra, de lo contrario NONE.",
+    "Em logic.go, analisa comandos com strings.Fields. O comando GET name retorna o número ou NONE. O comando DEL name remove a entrada e retorna OK se encontrado, caso contrário NONE.",
+    "In logic.go werden die Befehle mit strings.Fields analysiert. Der Befehl GET name gibt die Nummer oder NONE zurück. Der Befehl DEL name entfernt den Eintrag und gibt OK zurück, wenn er gefunden wird, ansonsten NONE.",
+    "Dans logic.go, parse commandes avec strings.Fields. La commande GET name retourne le numéro ou NONE. La commande DEL name supprime l'entrée et renvoie OK si elle est trouvée, sinon NONE.",
+    "logic.go年,以strings.Fields来解析命令. GET name命令返回编号或NONE. DEL name命令删除了条目,如果找到则返回OK,否则NONE."
+  ],
+  "При неверной команде или числе аргументов верните ERROR. Сохраняйте данные между строками одного запуска.": [
+    "Return ERROR for invalid commands or argument counts. Keep data between lines of the same run.",
+    "Retorno ERROR para comandos o argumentos inválidos. Mantenga datos entre líneas de la misma carrera.",
+    "Devolver ERROR para os comandos ou argumentos inválidos. Manter os dados entre as linhas da mesma execução.",
+    "Geben Sie ERROR für ungültige Befehle oder Argumentzählungen zurück.",
+    "Retourner ERROR pour les commandes ou les arguments invalides. Conserver les données entre les lignes de la même exécution.",
+    "返回ERROR, 以获取无效的命令或参数数。 在同一行之间保留数据 。"
+  ],
+  "Опишите Expense с полями group (строка) и amount (целое). Каждая строка ввода — отдельный JSON-массив расходов.": [
+    "Define Expense with a string field group and integer field amount. Each line contains a separate JSON array of expenses.",
+    "Definir Expense con un campo de cadena group e campo entero amount. Cada línea contiene un conjunto de gastos separado JSON.",
+    "Defina Expense com um campo de string group e campo inteiro amount. Cada linha contém uma matriz separada de JSON despesas.",
+    "Definieren Sie Expense mit einem String-Feld group und einem Ganzzahl-Feld amount, wobei jede Zeile ein separates JSON-Array von Kosten enthält.",
+    "Définissez Expense avec un champ de chaîne group et le champ entier amount. Chaque ligne contient un tableau séparé de JSON dépenses.",
+    "定义Expense,其中字符串字段group和整数字段amount。每行包含一个单独的JSON个支出项目。"
+  ],
+  "Декодируйте строку. Верните ERROR при неверном JSON, пустой категории, отрицательной сумме или null.": [
+    "Decode each line. Return ERROR for invalid JSON, empty groups, negative amounts or null.",
+    "Decodificar cada línea. Regresar ERROR para inválido JSON, grupos vacíos, cantidades negativas o null.",
+    "Descodificar cada linha. Devolver ERROR para JSON inválidos, grupos vazios, quantidades negativas ou null.",
+    "Geben Sie ERROR für ungültige JSON, leere Gruppen, negative Beträge oder null zurück.",
+    "Décoder chaque ligne. Retourner ERROR pour invalide JSON, groupes vides, montants négatifs ou null.",
+    "解码每行。 返回ERROR, 无效的JSON, 空组, 负数或null 。"
+  ],
+  "Сложите суммы по категориям и верните компактный JSON-объект через json.Marshal. Пустой массив даёт {}.": [
+    "Sum amounts by group and return a compact JSON object using json.Marshal. An empty array gives {}.",
+    "Suma cantidades por grupo y devolver un objeto compacto JSON utilizando json.Marshal. Un array vacío da {}.",
+    "Somar quantidades por grupo e devolver um objeto compacto JSON usando json.Marshal. Um array vazio dá {}.",
+    "Summenbeträge nach Gruppe und geben ein kompaktes JSON-Objekt mit json.Marshal zurück. Ein leeres Array ergibt {}.",
+    "Somme par groupe et retour d'un objet compact JSON en utilisant json.Marshal. Un tableau vide donne {}.",
+    "按组数和用json.Marshal返回一个紧凑的JSON对象。空数组给出{}个。"
+  ],
+  "Вместо сети используйте Fetch из model.go. Каждая строка содержит имена файлов через пробел. Любое имя, кроме missing, даёт строку data:имя.": [
+    "Use Fetch from model.go instead of a network. Each line contains file names separated by spaces. Every name except missing returns data:name.",
+    "Use Fetch de model.go en lugar de una red. Cada línea contiene nombres de archivos separados por espacios. Cada nombre excepto missing devuelve data:name.",
+    "Use Fetch a partir de model.go em vez de uma rede. Cada linha contém nomes de arquivos separados por espaços. Cada nome exceto missing retorna data:name.",
+    "Use Fetch from model.go instead of a network. Each line contains file names separated by spaces. Every name except missing returns data:name .",
+    "Utilisez Fetch à partir de model.go au lieu d'un réseau. Chaque ligne contient des noms de fichiers séparés par des espaces. Chaque nom sauf missing renvoie data:name.",
+    "使用model.go的Fetch而不是网络。每行包含空格分隔出的文件名。除了missing之外,每个名称都返回data:name 。"
+  ],
+  "Создайте до трёх работников. Запустите их через go, передайте индексы через канал. Сохраните исходный порядок и соедините результаты запятой.": [
+    "Start up to three workers with go. Send indices over a channel. Keep the original order and join the results with commas.",
+    "Comience hasta tres trabajadores con go. Enviar índices sobre un canal. Mantenga el orden original y únase a los resultados con comas.",
+    "Iniciar até três trabalhadores com go. Enviar índices sobre um canal. Manter a ordem original e juntar os resultados com vírgulas.",
+    "Starten Sie bis zu drei Worker mit go. Senden Sie Indizes über einen Kanal. Behalten Sie die ursprüngliche Reihenfolge bei und verbinden Sie die Ergebnisse mit Kommas.",
+    "Commencez jusqu'à trois travailleurs avec go. Envoyez des indices sur un canal. Gardez l'ordre original et rejoignez les résultats avec des virgules.",
+    "用 go 启动最多三个工作协程，通过通道发送索引。保持原始顺序，用逗号拼接结果。"
+  ],
+  "При ошибке верните ERROR без частичного ответа. Дождитесь всех работников. Для пустого ввода верните пустую строку. Реальный HTTP и отмена по контексту разбираются в labs/download.go.": [
+    "On failure return ERROR without partial results. Wait for all workers. Return an empty line for empty input. See labs/download.go for HTTP and cancellation.",
+    "Al retorno de la falla ERROR sin resultados parciales. Espera a todos los trabajadores. Devuelve una línea vacía para entrada vacía. Ver labs/download.go para HTTP y cancelación.",
+    "Ao retornar ERROR sem resultados parciais. Espere por todos os trabalhadores. Devolva uma linha vazia para entrada vazia. Veja labs/download.go para HTTP e cancelamento.",
+    "Beim Fehler gibt man ERROR ohne Teilergebnisse zurück, wartet auf alle Arbeiter, gibt eine leere Zeile für leere Eingaben zurück, siehe labs/download.go für HTTP und Stornierung.",
+    "En cas d'échec retour ERROR sans résultats partiels. Attendez tous les travailleurs. Retourner une ligne vide pour l'entrée vide. Voir labs/download.go pour HTTP et annulation.",
+    "失败时返回ERROR, 没有部分结果。 等待所有工人。 返回空行以空入。 请参看labs/download.go = HTTP 和取消 。"
+  ],
+  "Опишите хранилище названий. В каждой строке заданы метод, символ - и тело. main.go вызывает обработчик через httptest без сетевых соединений.": [
+    "Store titles. Each line contains a method, a dash and a body. The file main.go calls the handler via httptest without network access.",
+    "Los títulos de la tienda. Cada línea contiene un método, un dash y un cuerpo. El archivo main.go llama al manejador vía httptest sin acceso a la red.",
+    "Armazenar títulos. Cada linha contém um método, um traço e um corpo. O arquivo main.go chama o manipulador via httptest sem acesso à rede.",
+    "Jede Zeile enthält eine Methode, einen Dash und einen Body. Die Datei main.go ruft den Handler über httptest ohne Netzwerkzugriff auf.",
+    "Titres de stockage. Chaque ligne contient une méthode, un tiret et un corps. Le fichier main.go appelle le gestionnaire via httptest sans accès réseau.",
+    "存储标题。 每行包含一个方法、 破折号和一个正文。 文件 main.go 通过 httptest 调用操作器, 无法访问网络 。"
+  ],
+  "GET /ads возвращает JSON-массив названий по порядку добавления, изначально []. POST /ads принимает обычный текст, обрезает пробелы, добавляет название и возвращает 201 и OK.": [
+    "The request GET /ads returns titles in insertion order as a JSON array, initially []. The request POST /ads trims the text, adds the title and returns 201 OK.",
+    "La solicitud GET /ads devuelve los títulos en orden de inserción como un array JSON, inicialmente []. La solicitud POST /ads recorta el texto, añade el título y devuelve 201 OK.",
+    "A solicitação GET /ads retorna títulos em ordem de inserção como um array JSON, inicialmente []. A solicitação POST /ads apara o texto, adiciona o título e retorna 201 OK.",
+    "Die Anforderung GET /ads gibt Titel in Einfügungsreihenfolge als JSON-Array zurück, zunächst [], die Anforderung POST /ads schneidet den Text, fügt den Titel hinzu und gibt 201 OK zurück.",
+    "La requête GET /ads retourne des titres dans l'ordre d'insertion en tant que tableau JSON, initialement []. La requête POST /ads compresse le texte, ajoute le titre et renvoie 201 OK.",
+    "GET /ads 请求以JSON个数组的插入顺序返回标题, 最初为[] 。 请求POST /ads 修剪了文本, 增加了标题并返回201 OK 。"
+  ],
+  "Пустое название даёт 400 и ERROR, любой другой метод — 405 и ERROR. Для практики с PostgreSQL перейдите к labs/README.md.": [
+    "Return 400 ERROR for an empty title and 405 ERROR for any other method. See labs/README.md for PostgreSQL exercises.",
+    "Regresar 400 ERROR para un título vacío y 405 ERROR para cualquier otro método. Ver labs/README.md para ejercicios PostgreSQL.",
+    "Devolva 400 ERROR para um título vazio e 405 ERROR para qualquer outro método. Veja labs/README.md para exercícios PostgreSQL.",
+    "Geben Sie 400 ERROR für einen leeren Titel und 405 ERROR für jede andere Methode zurück, siehe labs/README.md für PostgreSQL-Übungen.",
+    "Retourner 400 ERROR pour un titre vide et 405 ERROR pour toute autre méthode. Voir labs/README.md pour les exercices PostgreSQLTM.",
+    "返回400 ERROR作为空标题,405 ERROR作为任何其他方法。请参看labs/README.md PostgreSQL 练习。"
+  ],
+  "Строка запроса содержит метод, учебный токен и текст. Все запросы идут на /ads через httptest. GET доступен всем и возвращает JSON-массив названий, изначально [].": [
+    "Each request contains a method, a practice token and text. Requests go to /ads via httptest. Public GET returns a JSON array of titles, initially [].",
+    "Cada solicitud contiene un método, un token de práctica y texto. Solicitudes ir a /ads vía httptest. Public GET devuelve una gama de títulos JSON, inicialmente [].",
+    "Cada solicitação contém um método, um token de prática e texto. Solicitações ir para /ads via httptest. Público GET retorna uma matriz de JSON títulos, inicialmente [].",
+    "Jede Anfrage enthält eine Methode, ein Übungstoken und Text. Anfragen gehen zu /ads über httptest. Public GET gibt ein JSON-Array von Titeln zurück, zunächst [].",
+    "Chaque requête contient une méthode, un jeton pratique et du texte. Les demandes vont à /ads via httptest. Public GET retourne un éventail de JSON titres, initialement [].",
+    "每个请求都包含一个方法、一个练习符号和文本。请求通过httptest到/ads。公共GET返回JSON个标题,最初是[]个。"
+  ],
+  "Остальные запросы требуют заголовок Authorization со значением demo. Иначе верните 401 и ERROR. POST добавляет непустое название без пробелов по краям и возвращает 201 и OK. Пустое название даёт 400 и ERROR.": [
+    "Other requests require Authorization set to demo. Otherwise return 401 ERROR. A POST trims and adds the title and returns 201 OK, or 400 ERROR for an empty title.",
+    "Otras solicitudes requieren Authorization conjunto a demo. De lo contrario, devuelve 401 ERROR. A POST tríos y añade el título y devuelve 201 OK, o 400 ERROR para un título vacío.",
+    "Outros pedidos exigem Authorization definido para demo. Caso contrário, retornar 401 ERROR. A POST aparas e adiciona o título e retorna 201 OK, ou 400 ERROR para um título vazio.",
+    "Andere Anforderungen erfordern Authorization, die auf demo gesetzt sind, andernfalls geben Sie 401 ERROR zurück. Ein POST schneidet und fügt den Titel hinzu und gibt 201 OK oder 400 ERROR für einen leeren Titel zurück.",
+    "D'autres demandes exigent Authorization réglé à demo. Sinon, retourner 401 ERROR. Une POST garnitures et ajoute le titre et retourne 201 OK, ou 400 ERROR pour un titre vide.",
+    "其他请求需要Authorization设为demo. 否则返回401 ERROR. A POST剪接并添加标题并返回201 OK, 或空标题为400 ERROR."
+  ],
+  "DELETE удаляет последнее объявление и возвращает 200 и OK, для пустого списка — 404 и ERROR. Неизвестный метод с токеном даёт 405 и ERROR. Затем пройдите приёмку полноценного API в labs/README.md.": [
+    "The request DELETE removes the last item and returns 200 OK, or 404 ERROR if empty. Unknown authenticated methods return 405 ERROR. Then complete the API checks in labs/README.md.",
+    "La solicitud DELETE elimina el último artículo y devuelve 200 OK, o 404 ERROR si está vacía. Métodos desconocidos autenticados devuelve 405 ERROR. Luego completa los API cheques en labs/README.md.",
+    "O pedido DELETE remove o último item e retorna 200 OK, ou 404 ERROR se vazio. Métodos autenticados desconhecidos retornar 405 ERROR. Em seguida, completar as verificações API em labs/README.md.",
+    "Die Anforderung DELETE entfernt das letzte Element und gibt 200 OK oder 404 ERROR zurück, falls leer. Unbekannte authentifizierte Methoden geben 405 ERROR zurück und schließen dann die API Prüfungen in labs/README.md ab.",
+    "La demande DELETE supprime le dernier article et renvoie 200 OK, ou 404 ERROR si vide. Méthodes authentifiées inconnues retourner 405 ERROR. Puis compléter les API vérifications en labs/README.md.",
+    "DELETE 请求删除最后一个项目, 返回200 OK, 如果是空的则返回404 ERROR 。 未知的认证方法返回405 ERROR 。 然后在labs/README.md 中完成API 检查 。"
+  ],
+  "Какое значение у var n int до присваивания?": [
+    "What is the initial value of var n int?",
+    "¿Cuál es el valor inicial de var n int?",
+    "Qual é o valor inicial de var n int ?",
+    "Was ist der Anfangswert von var n int?",
+    "Quelle est la valeur initiale de var n int ?",
+    "var n int的初始值是多少?"
+  ],
+  "Что вернёт len([]int{2, 4, 6}[1:])?": [
+    "What does len([]int{2, 4, 6}[1:]) return?",
+    "¿Qué vuelve len([]int{2, 4, 6}[1:])?",
+    "O que é que len([]int{2, 4, 6}[1:]) volta?",
+    "Was gibt len([]int{2, 4, 6}[1:]) zurück?",
+    "Que renvoie len([]int{2, 4, 6}[1:]) ?",
+    "len([]int{2, 4, 6}[1:]) 返回什么？"
+  ],
+  "Что означает ok в v, ok := m[key]?": [
+    "What does ok mean in v, ok := m[key]?",
+    "¿Qué significa ok en v, ok := m[key]?",
+    "O que significa ok em v, ok := m[key] ?",
+    "Was bedeutet ok in v, ok := m[key]?",
+    "Que signifie ok en v, ok := m[key] ?",
+    "What does ok mean in v, ok := m[key] ?"
+  ],
+  "v не равно нулю": [
+    "The value of v is nonzero",
+    "El valor de v es no cero",
+    "O valor de v não é zero",
+    "Der Wert von v ist ungleich Null",
+    "La valeur de v est non nulle",
+    "v 的值为非零"
+  ],
+  "map заполнена": [
+    "The map is full",
+    "El mapa está lleno",
+    "O mapa está cheio",
+    "Die Karte ist voll",
+    "La table est pleine",
+    "地图已经满了"
+  ],
+  "Ключ найден": [
+    "The key exists",
+    "La clave existe",
+    "A chave existe",
+    "Der Schlüssel existiert",
+    "La clé existe",
+    "密钥存在"
+  ],
+  "Как сохранить исходную ошибку в fmt.Errorf?": [
+    "How do you wrap the original error with fmt.Errorf?",
+    "¿Cómo envuelves el error original con fmt.Errorf ?",
+    "Como encapsular o erro original com fmt.Errorf?",
+    "Wie wickeln Sie den ursprünglichen Fehler mit fmt.Errorf ein?",
+    "Comment enveloppez-vous l'erreur originale avec fmt.Errorf ?",
+    "如何用fmt.Errorf来包装原始错误?"
+  ],
+  "Когда выполнится defer f()?": [
+    "When does defer f() run?",
+    "¿Cuándo corre el defer f()?",
+    "Quando é que o defer f() corre?",
+    "Wann läuft defer f()?",
+    "Quand defer f() est-il exécuté ?",
+    "defer f() 在何时执行？"
+  ],
+  "При выходе из функции": [
+    "When the function exits",
+    "Cuando la función sale",
+    "Quando a função terminar",
+    "Wenn die Funktion beendet wird",
+    "Lorsque la fonction sort",
+    "当函数退出时"
+  ],
+  "В новой горутине": [
+    "In a new goroutine",
+    "En una nueva goroutina",
+    "Em uma nova gorotina",
+    "In einer neuen Goroutine",
+    "Dans une nouvelle goroutine",
+    "在一个新的goroutine中"
+  ],
+  "До следующей строки": [
+    "Before the next line",
+    "Antes de la siguiente línea",
+    "Antes da próxima linha",
+    "Vor der nächsten Zeile",
+    "Avant la ligne suivante",
+    "在下一行之前"
+  ],
+  "Как отключить ветку с чтением из канала в select?": [
+    "How do you disable a receive case in select?",
+    "¿Cómo deshabilita un caso de recepción en select?",
+    "Como você desativa um caso de recepção em select ?",
+    "Wie deaktivieren Sie einen Empfangsfall in select?",
+    "Comment désactiver un cas de réception en select ?",
+    "select年的收件箱怎么停用?"
+  ],
+  "Закрыть канал": [
+    "Close the channel",
+    "Cerrar el canal",
+    "Fechar o canal",
+    "Schließen Sie den Kanal",
+    "Fermez le canal",
+    "关闭频道"
+  ],
+  "Прочитать всё": [
+    "Read all values",
+    "Leer todos los valores",
+    "Ler todos os valores",
+    "Lesen Sie alle Werte",
+    "Lire toutes les valeurs",
+    "读取全部值"
+  ],
+  "Присвоить каналу nil": [
+    "Set the channel to nil",
+    "Establecer el canal a nil",
+    "Mudar o canal para nil",
+    "Kanal auf nil einstellen",
+    "Régler le canal à nil",
+    "将频道设置为nil"
+  ],
+  "Что делать при ошибке внутри транзакции до Commit?": [
+    "What should you do if a transaction fails before Commit?",
+    "¿Qué debe hacer si una transacción falla antes de Commit?",
+    "O que deve fazer se uma transacção falhar antes de Commit ?",
+    "Was sollten Sie tun, wenn eine Transaktion vor Commit fehlschlägt?",
+    "Que devez-vous faire si une transaction échoue avant Commit ?",
+    "如果Commit年以前的交易失败了,你怎么办?"
+  ],
+  "Повторить Commit": [
+    "Retry Commit",
+    "Reintentar Commit",
+    "Repetir Commit",
+    "Commit erneut versuchen",
+    "Réessayer Commit",
+    "重试 Commit"
+  ],
+  "Откатить транзакцию": [
+    "Roll back the transaction",
+    "Revertir la transacción",
+    "Reverter a transação",
+    "Transaktion zurückrollen",
+    "Annuler la transaction",
+    "回滚事务"
+  ],
+  "Закрыть пул": [
+    "Close the pool",
+    "Cerrar el grupo de conexiones",
+    "Fechar o pool de conexões",
+    "Verbindungspool schließen",
+    "Fermer le pool de connexions",
+    "关闭连接池"
+  ],
+  "Завершите предыдущий этап": [
+    "Complete the previous stage",
+    "Completar la etapa anterior",
+    "Completar a fase anterior",
+    "Beenden Sie die vorherige Stufe",
+    "Achèvement de l'étape précédente",
+    "完成前一阶段的工作"
+  ],
+  "Уроки ещё не опубликованы": [
+    "This lesson is not available yet",
+    "Esta lección aún no está disponible.",
+    "Esta lição ainda não está disponível",
+    "Diese Lektion ist noch nicht verfügbar",
+    "Cette leçon n'est pas encore disponible",
+    "还没有这个教训"
+  ],
+  "Сложение": ["Addition", "Suma", "Adição", "Addition", "Addition", "加法"],
+  "Вычитание": ["Subtraction", "Resta", "Subtração", "Subtraktion", "Soustraction", "减法"],
+  "Умножение": [
+    "Multiplication",
+    "Multiplicación",
+    "Multiplicação",
+    "Multiplikation",
+    "Multiplication",
+    "乘法"
+  ],
+  "Деление": ["Division", "División", "Divisão", "Division", "Division", "除法"],
+  "Деление на ноль": [
+    "Division by zero",
+    "División por cero",
+    "Divisão por zero",
+    "Division durch null",
+    "Division par zéro",
+    "除以零"
+  ],
+  "Неверное число": [
+    "Invalid number",
+    "Número incorrecto",
+    "Número inválido",
+    "Ungültige Zahl",
+    "Nombre incorrect",
+    "无效数字"
+  ],
+  "Неполное выражение": [
+    "Incomplete expression",
+    "Expresión incompleta",
+    "Expressão incompleta",
+    "Unvollständiger Ausdruck",
+    "Expression incomplète",
+    "表达式不完整"
+  ],
+  "Неизвестный оператор": [
+    "Unknown operator",
+    "Operador desconocido",
+    "Operador desconhecido",
+    "Unbekannter Operator",
+    "Opérateur inconnu",
+    "未知运算符"
+  ],
+  "Задание изменилось. Скопируйте код и обновите урок.": [
+    "Exercise updated. Copy your code and reload the lesson.",
+    "El ejercicio cambió. Copia el código y vuelve a cargar la lección.",
+    "O exercício mudou. Copie seu código e recarregue a aula.",
+    "Aufgabe geändert. Kopiere den Code und lade die Lektion neu.",
+    "Exercice modifié. Copiez le code et rechargez la leçon.",
+    "练习已更新。请复制代码并重新加载课程。"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "study",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "local": "node scripts/local.mjs",
+    "dev:api": "cd api && go run ./cmd/server",
+    "sandbox:build": "docker build --network=none -t study-sandbox:local sandbox",
+    "sandbox:test": "cd api && STUDY_TEST_RUNNER=true go test -count=1 -p 1 -run '^TestDocker$' ./internal/runner",
+    "dev:web": "bun run --cwd web dev",
+    "format": "oxfmt . && gofmt -w api sandbox",
+    "check:api": "gofmt -l api sandbox | diff -u /dev/null - && cd api && go vet ../sandbox/main.go && go test ../sandbox/main.go && go vet ./... && go test ./...",
+    "check": "oxfmt --check . && oxlint web && node --test scripts/local.test.mjs && bun run check:api && bun run --cwd web check"
+  },
+  "devDependencies": {
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "playwright-core": "1.66.1"
+  },
+  "packageManager": "bun@1.3.6"
+}

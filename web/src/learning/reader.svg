@@ -1,0 +1,16 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="58" stroke="#00766F" stroke-width="0.5" stroke-dasharray="4 4"></circle>
+  <!-- Simplified ink style gopher -->
+  <path d="M40 80C40 60 50 50 60 50C70 50 80 60 80 80H40Z" fill="#142E30" fill-opacity="0.1"></path>
+  <path d="M60 45C50 45 42 53 42 63V85C42 88.3 44.7 91 48 91H72C75.3 91 78 88.3 78 85V63C78 53 70 45 60 45Z" stroke="#142E30" stroke-width="1.5" fill="#DDF5EF"></path>
+  <circle cx="52" cy="65" r="5" stroke="#142E30" stroke-width="1"></circle>
+  <circle cx="68" cy="65" r="5" stroke="#142E30" stroke-width="1"></circle>
+  <line x1="57" y1="65" x2="63" y2="65" stroke="#142E30" stroke-width="1"></line>
+  <path d="M58 72H62V75H58V72Z" fill="#142E30"></path>
+  <path d="M45 48C45 44 49 42 49 42" stroke="#00766F" stroke-width="1.5" stroke-linecap="round"></path>
+  <path d="M75 48C75 44 71 42 71 42" stroke="#00766F" stroke-width="1.5" stroke-linecap="round"></path>
+  <!-- Book -->
+  <path d="M50 95H70V105H50V95Z" fill="#00766F"></path>
+  <path d="M53 98H67" stroke="white" stroke-width="0.5"></path>
+  <path d="M53 100H67" stroke="white" stroke-width="0.5"></path>
+</svg>

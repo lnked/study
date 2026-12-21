@@ -1,0 +1,331 @@
+.try-code {
+  color: var(--teal);
+  margin-top: 8px;
+  font-size: 14px;
+}
+.playground {
+  width: min(1080px, 100% - 24px);
+  max-height: 92dvh;
+  border: none;
+  border-radius: 16px;
+  background: #fafaf6;
+  color: inherit;
+  padding: clamp(16px, 3vw, 30px);
+}
+.playground::backdrop {
+  background: rgb(8 32 35 / 55%);
+}
+.play-header,
+.play-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.play-header {
+  justify-content: space-between;
+}
+.play-header button {
+  justify-content: center;
+  min-width: 44px;
+}
+.playground p {
+  margin: 8px 0 18px;
+  font-size: 14px;
+}
+.playground .toolbar {
+  min-height: 44px;
+}
+.playground button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.play-output {
+  background: #0a1a20;
+  padding: 16px;
+  max-height: 200px;
+  overflow: auto;
+}
+.play-output span {
+  color: #c6e8e4;
+  font: 14px/1.6 var(--sans);
+}
+.playground .play-output pre {
+  font: 13px/1.6 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 0;
+  margin: 6px 0 0;
+}
+.play-actions {
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.play-actions .stop {
+  color: #ae3835;
+}
+.play-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 32px;
+  margin-top: 12px;
+}
+.play-task {
+  padding-top: 10px;
+}
+.playground h3 {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.play-task pre,
+.conflict pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 210px;
+  overflow: auto;
+  margin: 10px 0 0;
+  background: #eaf1ee;
+  border-radius: 8px;
+  font: 14px/1.6 var(--mono);
+  padding: 12px;
+}
+.hints {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+.hints small {
+  margin-left: auto;
+  color: var(--teal);
+}
+.hints p {
+  margin: 8px 0;
+}
+.playground button {
+  font-size: 14px;
+}
+.playground .toolbar button {
+  font-size: 12px;
+}
+.go-editor .cm-editor,
+.go-editor .cm-gutters {
+  background: #10262d;
+}
+.go-editor .cm-gutters {
+  color: #89a9ac;
+}
+.go-editor .cm-scroller {
+  font: 14px/1.7 var(--mono);
+  min-height: 235px;
+  max-height: 42dvh;
+  overflow: auto;
+}
+.go-editor .cm-content {
+  padding: 14px 0;
+}
+.go-editor .cm-line {
+  padding: 0 12px;
+}
+.go-editor .cm-focused {
+  outline: 2px solid #65e1cf;
+  outline-offset: -2px;
+}
+.play-output strong {
+  display: block;
+  color: #65e1cf;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+.play-output dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 14px;
+  margin: 10px 0 0;
+  font-size: 13px;
+}
+.play-output dt {
+  color: #9dbbbc;
+}
+.play-output dd {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.play-output button {
+  color: #65e1cf;
+}
+.draft-status {
+  font-size: 13px;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--teal);
+}
+.conflict {
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #fff2d6;
+  border-radius: 12px;
+}
+.conflict button {
+  margin-right: 12px;
+}
+.play-tabs {
+  display: none;
+}
+@media (max-width: 760px) {
+  .playground {
+    padding: 16px;
+  }
+  .play-header h2 {
+    font-size: 20px;
+  }
+  .play-grid {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 0;
+  }
+  .play-tabs {
+    display: flex;
+    gap: 4px;
+    border-bottom: 1px solid var(--line);
+    margin-top: 10px;
+  }
+  .play-tabs button {
+    flex: 1;
+    justify-content: center;
+  }
+  .play-tabs [aria-pressed="true"] {
+    color: var(--teal);
+    box-shadow: inset 0 -3px var(--teal);
+  }
+  .play-grid:not([data-tab="task"]) .play-task,
+  .play-grid[data-tab="task"] .play-work,
+  .play-grid[data-tab="code"] .play-output,
+  .play-grid[data-tab="console"] .play-code {
+    display: none;
+  }
+  .playground .toolbar {
+    padding: 0 12px;
+  }
+  .play-actions {
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .play-actions .primary {
+    padding: 0 12px;
+  }
+  .go-editor .cm-scroller {
+    font-size: 16px;
+  }
+  .play-output {
+    max-height: 45dvh;
+    min-height: 180px;
+  }
+}
+.playground .plain-notice {
+  margin: 12px;
+}
+.playground textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  color: inherit;
+  background: #10262d;
+  resize: vertical;
+  font: 16px/1.6 var(--mono);
+  outline-offset: -3px;
+}
+.editor-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  padding: 8px 14px;
+  background: #18333a;
+  color: #c5f8ee;
+}
+.editor-tools button,
+.editor-tools summary {
+  color: #81f1dc;
+  cursor: pointer;
+  font: 600 14px var(--sans);
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+.editor-tools small {
+  width: 100%;
+  font: 12px var(--sans);
+  color: #bfced0;
+}
+.editor-tools details[open] {
+  width: 100%;
+  font: 14px/1.5 var(--sans);
+}
+.editor-tools textarea {
+  display: block;
+  width: 100%;
+  color: #e9ffff;
+  background: #0a1a20;
+  border: 1px solid #769a99;
+  padding: 8px;
+  font: 14px var(--mono);
+}
+.playground.expanded-editor {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  width: 100%;
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  padding: 20px;
+  overflow: auto;
+  background: #fafaf6;
+  margin: 0;
+}
+.study-dark .expanded-editor {
+  background: #10262d;
+}
+.expanded-editor .go-editor .cm-scroller {
+  min-height: 42dvh;
+  max-height: 62dvh;
+}
+.sync-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.sync-task pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 180px;
+  overflow: auto;
+}
+.sync-task summary {
+  cursor: pointer;
+}
+.workshop .toolbar [aria-pressed="true"] {
+  color: #87f3de;
+  text-decoration: underline;
+}
+.workshop .play-work textarea {
+  background: #10262d;
+  color: #eef6fa;
+  width: 100%;
+  padding: 12px;
+  min-height: 75px;
+}
+.workshop h1 {
+  margin-top: 24px;
+}
+.workshop li {
+  margin-bottom: 10px;
+}
+.workshop .play-output {
+  color: #d8f1ed;
+}

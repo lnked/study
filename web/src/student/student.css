@@ -1,0 +1,346 @@
+.student-nav a[aria-current],
+.student article a,
+.study-mark button,
+.student button[aria-pressed="true"] {
+  color: var(--teal);
+}
+main.student {
+  display: block;
+  max-width: 1000px;
+  padding-block: 48px 80px;
+}
+.student h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 10px 0 32px;
+}
+.student h2 {
+  font-size: 23px;
+  margin-bottom: 16px;
+}
+.student-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.student article {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  margin: 16px 0;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.student section {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  margin-top: 12px;
+}
+.student-row {
+  display: flex;
+  align-items: center;
+  gap: 10px 18px;
+  flex-wrap: wrap;
+  min-height: 44px;
+}
+.student label,
+.student small {
+  color: var(--muted);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.student input,
+.student textarea,
+.student select,
+.study-mark textarea {
+  accent-color: var(--teal);
+  font: inherit;
+  color: inherit;
+  background: white;
+}
+.student :is(textarea, select, input[type="time"], input[type="search"]),
+.study-mark textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aebfbc;
+  border-radius: 8px;
+  margin: 10px 0 16px;
+}
+.study-mark {
+  grid-column: 1/-1;
+  font-size: 14px;
+}
+.student .days {
+  gap: 4px;
+  margin: 20px 0;
+}
+.student .days button {
+  justify-content: center;
+  flex: 1;
+  min-width: 30px;
+}
+.student button[aria-pressed="true"] {
+  box-shadow: inset 0 -3px var(--teal);
+}
+.student .days button[aria-pressed="true"] {
+  background: var(--teal);
+  color: white;
+  border-radius: 8px;
+}
+.student .note-text {
+  white-space: pre-wrap;
+}
+.student pre,
+.student textarea[rows] {
+  background: #10262d;
+  color: #eef8f7;
+  overflow: auto;
+  padding: 16px;
+  border-radius: 9px;
+  font: 14px/1.6 var(--mono);
+}
+.student .added {
+  color: #86eed4;
+}
+.student .removed {
+  color: #ffb6ac;
+}
+.week {
+  height: 170px;
+  display: flex;
+  align-items: end;
+  gap: 6px;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.week div {
+  display: grid;
+  gap: 6px;
+  text-align: center;
+  justify-items: center;
+  flex: 1;
+}
+.week i {
+  background: var(--teal);
+  border-radius: 5px;
+  width: min(34px, 100%);
+}
+.study-dark {
+  background: #121f20;
+  color: #e1eeec;
+  --line: #425b5a;
+  --muted: #bad0ce;
+  --teal: #70dacf;
+  color-scheme: dark;
+}
+.study-dark
+  :is(
+    header,
+    .student article,
+    .student input,
+    .student select,
+    .student textarea,
+    .study-mark textarea,
+    .modules details,
+    .counter,
+    .lesson-nav,
+    .bookmark,
+    .course-error,
+    .step-card,
+    .memory,
+    .mistake,
+    .lesson-actions,
+    .play-task,
+    .stage-summary,
+    .project-tests,
+    .project-brief
+  ) {
+  background: #1b3032;
+  color: #edf9f7;
+}
+.study-dark .primary,
+.study-dark .days button[aria-pressed="true"] {
+  background: #00766f;
+  color: white;
+}
+@media (max-width: 900px) {
+  nav.student-nav {
+    display: grid;
+    grid-template-columns: repeat(5, max-content);
+    gap: 0 12px;
+    justify-content: space-between;
+    height: auto;
+    font-size: 13px;
+    padding: 6px 0;
+  }
+  .student-nav .brand {
+    grid-column: 1/5;
+    grid-row: 1;
+  }
+  .student-nav a:last-child {
+    grid-row: 1;
+    grid-column: 5;
+    justify-self: end;
+  }
+  .student-grid {
+    display: block;
+  }
+  .student article {
+    padding: 16px;
+  }
+}
+@media (max-width: 490px) {
+  nav.student-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-size: 12px;
+    gap: 0 6px;
+    padding-block: 4px;
+  }
+  .student-nav .brand {
+    font-size: 22px;
+  }
+  .student-nav a {
+    min-height: 36px;
+  }
+  .student-nav a:last-child {
+    order: -1;
+  }
+  .student-nav :is(.brand, a:nth-child(2)) {
+    order: -2;
+  }
+  .student-nav::after {
+    content: "";
+    flex-basis: 100%;
+    order: -1;
+  }
+  .week {
+    gap: 2px;
+  }
+  .week small {
+    font-size: 10px;
+  }
+}
+.student fieldset,
+.study-mark fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.study-dark :is(.available, .completed) h3 {
+  color: #eef8f7;
+}
+.study-dark
+  :is(
+    .memory dl div,
+    .task-list a > span,
+    .lesson-link:hover,
+    .lesson-link[aria-current],
+    .number,
+    .marker
+  ) {
+  background: #24514d;
+  color: #dcfffa;
+}
+.study-dark
+  :is(
+    .task-list,
+    .stage-result,
+    .old-solution,
+    dialog.playground,
+    .play-output,
+    .practice,
+    .hints,
+    .project-tests,
+    .project-task,
+    .project-results
+  ) {
+  background: #1b3032;
+  color: #edf9f7;
+}
+.study-dark :is(.play-task pre, .memory dd, .play-output pre, .old-solution pre) {
+  background: #10262d;
+  color: #c6f4ee;
+}
+.student input:not([type="radio"], [type="checkbox"]),
+.edition textarea {
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+}
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin: 20px 0;
+}
+.calendar span {
+  background: var(--line);
+  color: #163d3c;
+  text-align: center;
+  padding: 6px 0;
+  border-radius: 4px;
+  font-size: 13px;
+}
+.calendar [data-active="true"] {
+  background: #00756a;
+  color: white;
+}
+.student fieldset {
+  margin-block: 20px;
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.student fieldset label {
+  display: block;
+  padding-block: 6px;
+}
+.edition {
+  grid-column: 1/-1;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  padding-block: 20px;
+}
+@media print {
+  body:has(.certificate) :is(header, .student > :not(.certificate), .certificate button) {
+    display: none;
+  }
+  .student .certificate {
+    padding: 3cm 1cm;
+    text-align: center;
+    color: #111;
+    background: white;
+  }
+}
+.studio-tasks details,
+.extra-task {
+  border-top: 1px solid var(--line);
+  margin-block: 16px;
+  padding-top: 16px;
+}
+.studio-tasks summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--teal);
+  margin-bottom: 16px;
+}
+.studio-tasks textarea[spellcheck="false"],
+.extra-task .cm-scroller {
+  font: 14px/1.6 var(--mono);
+}
+.extra-task .go-editor {
+  margin-block: 16px;
+  background: #10292e;
+  border-radius: 12px;
+  overflow: hidden;
+  white-space: normal;
+}
+.extra-task .cm-scroller {
+  max-height: 420px;
+  overflow: auto;
+}

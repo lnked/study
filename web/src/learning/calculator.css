@@ -1,0 +1,243 @@
+.calculator {
+  grid-column: 1/-1;
+  min-width: 0;
+}
+.project-heading,
+.project-status,
+.project-toolbar,
+.file-strip,
+.project-tabs,
+.project-tests > div,
+.project-tests strong {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.project-heading {
+  flex-wrap: wrap;
+  margin: 12px 0 24px;
+}
+.project-heading h1 {
+  margin: 4px 0 0;
+  font-size: clamp(26px, 4vw, 36px);
+}
+.project-status {
+  margin-left: auto;
+  color: var(--teal);
+  font-size: 13px;
+}
+.calculator button:disabled {
+  opacity: 0.52;
+}
+.project-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 0.9fr);
+  gap: 22px;
+  align-items: start;
+}
+.project-brief,
+.project-tests {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: white;
+  padding: 20px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+.calculator h2 {
+  font-size: 19px;
+  line-height: 1.35;
+}
+.calculator p {
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 10px 0;
+}
+.project-brief ol {
+  padding: 0;
+  counter-reset: step;
+}
+.project-brief li {
+  display: block;
+  position: relative;
+  padding-left: 28px;
+  margin: 18px 0;
+}
+.project-brief li:before {
+  content: counter(step);
+  counter-increment: step;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: var(--teal);
+  background: #def1eb;
+  font: 12px var(--mono);
+}
+.calculator code {
+  font: 13px var(--mono);
+  color: var(--teal);
+}
+.project-code {
+  min-width: 0;
+}
+.file-strip {
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.file-strip button {
+  display: inline-flex;
+  gap: 5px;
+  font: 12px var(--mono);
+  padding: 0 8px;
+  min-height: 40px;
+  border-radius: 8px;
+}
+.file-strip [aria-pressed="true"] {
+  color: var(--teal);
+  background: #def1eb;
+}
+.project-code .toolbar {
+  min-height: 38px;
+}
+.project-code .cm-scroller {
+  min-height: 280px;
+}
+.project-stdin {
+  background: #1a343b;
+  padding: 10px 16px;
+}
+.project-stdin label {
+  color: #8ad9cd;
+  font-size: 12px;
+}
+.calculator textarea {
+  display: block;
+  resize: vertical;
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #416067;
+  color: white;
+  background: #10262d;
+  font: 14px/1.6 var(--mono);
+}
+.calculator .play-output pre,
+.calculator .conflict pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 200px;
+  overflow: auto;
+  font: 13px/1.6 var(--mono);
+}
+.project-tests {
+  display: grid;
+  gap: 14px;
+}
+.project-tests svg {
+  flex-shrink: 0;
+  color: var(--teal);
+}
+.project-tests strong {
+  color: var(--teal);
+}
+.project-tests p {
+  margin: 0;
+  color: var(--muted);
+}
+.project-tests progress {
+  width: 100%;
+  accent-color: var(--teal);
+}
+.project-toolbar {
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.project-tabs,
+.project-toolbar .mobile-tests {
+  display: none;
+}
+@media (max-width: 1050px) {
+  .project-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .project-code {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .project-tests {
+    grid-column: 1;
+  }
+}
+@media (max-width: 760px) {
+  .project-heading {
+    margin: 6px 0 12px;
+    justify-content: space-between;
+  }
+  .project-heading > div:first-child {
+    width: 100%;
+  }
+  .project-heading .primary {
+    padding: 0 12px;
+  }
+  .project-status {
+    margin-left: 0;
+    max-width: 48%;
+    flex-wrap: wrap;
+  }
+  .project-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 14px;
+  }
+  .project-toolbar .mobile-tests {
+    display: flex;
+  }
+  .project-tabs button {
+    flex: 1;
+    justify-content: center;
+  }
+  .project-tabs [aria-pressed="true"] {
+    color: var(--teal);
+    box-shadow: inset 0 -3px var(--teal);
+  }
+  .project-layout {
+    display: block;
+  }
+  .project-layout:not([data-tab="brief"]) .project-brief,
+  .project-layout:not([data-tab="code"]) .project-code,
+  .project-layout:not([data-tab="tests"]) .project-tests {
+    display: none;
+  }
+  .file-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .calculator textarea {
+    font-size: 16px;
+  }
+  .project-code .cm-scroller {
+    min-height: 205px;
+  }
+}
+.project-guide summary {
+  color: var(--teal);
+  font-weight: 700;
+  min-height: 44px;
+  cursor: pointer;
+}
+.project-guide pre {
+  font: 13px/1.6 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 10px;
+  border-radius: 8px;
+  background: #eef5f2;
+}
+.project-brief code {
+  white-space: normal;
+}

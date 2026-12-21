@@ -1,0 +1,6 @@
+*
+!go.mod
+!main.go
+!ads.go
+!memory.go
+!offline.go
