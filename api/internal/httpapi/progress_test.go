@@ -163,6 +163,18 @@ func TestProgress(t *testing.T) {
 	}
 	mux = New(catalog, login)
 	send(alice, "POST", run, source, origin, 503)
+	login.ProductionRunner = true
+	login.AdminEmail = "alice@example.test"
+	mux = New(catalog, login)
+	send(nil, "POST", run, source, origin, 401)
+	send(alice, "POST", run, source, "https://other.test", 403)
+	send(alice, "POST", "student/workspace", `{"action":"studio","email":"alice@example.test"}`, origin, 403)
+	send(alice, "POST", run, source, origin, 200)
+	if calls != 1 {
+		t.Fatal("unexpected production runner calls")
+	}
+	calls = 0
+	login.ProductionRunner = false
 	login.Dev = true
 	// The same server-side session is now addressed by the local cookie name.
 	mux = New(catalog, login)

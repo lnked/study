@@ -174,7 +174,7 @@ func (l Login) work(ctx, request context.Context, token string, account int64, i
 		if len(logic) > runner.MaxSource || strings.TrimSpace(logic) == "" || len(in.Input) > runner.MaxInput {
 			return out, progress.ErrAttempt
 		}
-		if !l.Dev || l.RunJob == nil {
+		if !l.runnerEnabled() || l.RunJob == nil {
 			return out, errors.New("runner unavailable")
 		}
 		got, err := l.RunJob(request, runner.Job{Source: logic, Input: in.Input})
@@ -195,7 +195,7 @@ func (l Login) work(ctx, request context.Context, token string, account int64, i
 	if !project || k.Task != "" || (in.Action == "run" && len(in.Input) > runner.MaxInput) || len(logic)+len(model)+len(p.Main) > runner.MaxSource || strings.TrimSpace(logic) == "" {
 		return out, progress.ErrAttempt
 	}
-	if !l.Dev || l.RunJob == nil {
+	if !l.runnerEnabled() || l.RunJob == nil {
 		return out, errors.New("runner unavailable")
 	}
 	job := runner.Job{Source: p.Main, Model: model, Logic: logic, Input: in.Input}

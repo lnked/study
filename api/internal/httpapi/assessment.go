@@ -122,7 +122,7 @@ func (l Login) handleAssessment(w http.ResponseWriter, r *http.Request) {
 			writeProgress(w, nil, err)
 			return
 		}
-		if !l.Dev || l.Run == nil {
+		if !l.runnerEnabled() || l.Run == nil {
 			w.WriteHeader(503)
 			return
 		}

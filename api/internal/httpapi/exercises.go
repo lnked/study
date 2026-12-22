@@ -16,7 +16,7 @@ type resultSummary struct {
 
 func (l Login) gradeExercise(ctx context.Context, source string, x progress.Exercise) (resultSummary, error) {
 	out := resultSummary{Status: "ok", Total: len(x.Cases)}
-	if !l.Dev || l.RunJob == nil {
+	if !l.runnerEnabled() || l.RunJob == nil {
 		return out, errors.New("runner unavailable")
 	}
 	if len(source) > runner.MaxSource || strings.TrimSpace(source) == "" || len(x.Cases) == 0 {

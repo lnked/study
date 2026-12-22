@@ -15,6 +15,8 @@ import (
 )
 
 type Login struct {
+	ProductionRunner bool
+
 	TelegramID    int64
 	TelegramBot   string
 	RunJob        func(context.Context, runner.Job) (runner.Result, error)
@@ -26,6 +28,8 @@ type Login struct {
 	Origin        string
 	Dev           bool
 }
+
+func (l Login) runnerEnabled() bool { return l.Dev || l.ProductionRunner }
 
 func (l Login) cookie(token string) *http.Cookie {
 	name := "__Host-study"

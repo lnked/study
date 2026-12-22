@@ -5,7 +5,9 @@ import (
 	"errors"
 	"net/url"
 	"os"
+	"regexp"
 	"strconv"
+	"strings"
 	"time"
 
 	"github.com/jackc/pgx/v5/pgxpool"
@@ -17,8 +19,7 @@ import (
 )
 
 func configureLogin(catalog course.Course) (httpapi.Login, error) {
-	login := httpapi.Login{TelegramBot: os.Getenv("STUDY_TELEGRAM_BOT"), AdminEmail: os.Getenv("STUDY_ADMIN_EMAIL"), Origin: os.Getenv("STUDY_ORIGIN"), Dev: os.Getenv("STUDY_DEV") == "true"}
-	login.TelegramID, _ = strconv.ParseInt(os.Getenv("STUDY_TELEGRAM_BOT_ID"), 10, 64)
+	login := httpapi.Login{Origin: os.Getenv("STUDY_ORIGIN"), Dev: os.Getenv("STUDY_DEV") == "true"}
 	dsn := os.Getenv("STUDY_DATABASE_URL")
 	if dsn == "" {
 		if login.Origin == "" {
@@ -26,25 +27,9 @@ func configureLogin(catalog course.Course) (httpapi.Login, error) {
 		}
 		return login, nil
 	}
-	if !localOrigin(login.Origin) || !login.Dev {
-		return login, errors.New("local authentication requires STUDY_DEV=true and loopback STUDY_ORIGIN")
-	}
-	var err error
-	var sender auth.Sender
-	if login.Dev {
-		if socket := os.Getenv("STUDY_RUNNER_SOCKET"); socket != "" {
-			client, err := runnerclient.New(socket)
-			if err != nil {
-				return login, err
-			}
-			login.RunJob = client.RunJob
-			login.Run = client.Run
-			login.RunCalculator = client.RunCalculator
-		}
-		sender, err = auth.LocalMail(os.Getenv("STUDY_SMTP_ADDR"))
-		if err != nil {
-			return login, err
-		}
+	sender, err := configureTransport(&login)
+	if err != nil {
+		return login, err
 	}
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
@@ -73,4 +58,45 @@ func localOrigin(raw string) bool {
 		return true
 	}
 	return false
+}
+
+var dnsName = regexp.MustCompile(`^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$`)
+
+func configureTransport(login *httpapi.Login) (auth.Sender, error) {
+	var sender auth.Sender
+	var err error
+	socket := os.Getenv("STUDY_RUNNER_SOCKET")
+	if login.Dev {
+		if !localOrigin(login.Origin) {
+			return nil, errors.New("local authentication requires loopback STUDY_ORIGIN")
+		}
+		login.AdminEmail = os.Getenv("STUDY_ADMIN_EMAIL")
+		login.TelegramBot = os.Getenv("STUDY_TELEGRAM_BOT")
+		login.TelegramID, _ = strconv.ParseInt(os.Getenv("STUDY_TELEGRAM_BOT_ID"), 10, 64)
+		sender, err = auth.LocalMail(os.Getenv("STUDY_SMTP_ADDR"))
+	} else {
+		host, https := strings.CutPrefix(login.Origin, "https://")
+		if os.Getenv("STUDY_DEV") != "false" || !https || !dnsName.MatchString(host) || strings.HasSuffix(host, ".localhost") {
+			return nil, errors.New("production authentication requires STUDY_DEV=false and an HTTPS DNS origin")
+		}
+		from := os.Getenv("STUDY_MAIL_FROM")
+		if from != "login@"+host {
+			return nil, errors.New("STUDY_MAIL_FROM must be login at the STUDY_ORIGIN host")
+		}
+		sender, err = auth.PostfixMail(from)
+		login.ProductionRunner = os.Getenv("STUDY_PRODUCTION_RUNNER") == "true"
+	}
+	if err != nil {
+		return nil, err
+	}
+	if login.ProductionRunner || (login.Dev && socket != "") {
+		client, err := runnerclient.New(socket)
+		if err != nil {
+			return nil, errors.New("runner requires an absolute STUDY_RUNNER_SOCKET path")
+		}
+		login.RunJob = client.RunJob
+		login.Run = client.Run
+		login.RunCalculator = client.RunCalculator
+	}
+	return sender, nil
 }

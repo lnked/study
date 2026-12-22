@@ -134,7 +134,7 @@ func (l Login) handleProgress(w http.ResponseWriter, r *http.Request) {
 				w.WriteHeader(400)
 				return
 			}
-			if !l.Dev || l.Run == nil {
+			if !l.runnerEnabled() || l.Run == nil {
 				w.WriteHeader(503)
 				return
 			}

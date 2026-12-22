@@ -110,7 +110,7 @@ func (l Login) handleCalculator(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	files, err := p.Files()
-	if err != nil || !l.Dev || l.RunCalculator == nil {
+	if err != nil || !l.runnerEnabled() || l.RunCalculator == nil {
 		w.WriteHeader(503)
 		return
 	}
