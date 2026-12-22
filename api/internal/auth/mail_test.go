@@ -3,7 +3,9 @@ package auth
 import (
 	"context"
 	"errors"
+	"io"
 	"mime"
+	"mime/multipart"
 	"net"
 	"net/mail"
 	"net/textproto"
@@ -12,22 +14,66 @@ import (
 	"time"
 )
 
+func verifyLoginMail(t *testing.T, raw []byte, from, locale string) {
+	t.Helper()
+	msg, err := mail.ReadMessage(strings.NewReader(string(raw)))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, err := msg.Header.Date(); err != nil {
+		t.Fatal(err)
+	}
+	sender, err := mail.ParseAddress(msg.Header.Get("From"))
+	if err != nil || sender.Address != from || sender.Name != "study" || msg.Header.Get("To") != "alice@example.test" || msg.Header.Get("Bcc") != "" {
+		t.Fatal("bad envelope headers")
+	}
+	subject, err := new(mime.WordDecoder).DecodeHeader(msg.Header.Get("Subject"))
+	copy := translations[locale]
+	if err != nil || subject == "" || subject != copy.Title || strings.Contains(subject, "001234") {
+		t.Fatal("bad subject")
+	}
+	typ, params, err := mime.ParseMediaType(msg.Header.Get("Content-Type"))
+	if err != nil || typ != "multipart/alternative" || msg.Header.Get("MIME-Version") != "1.0" {
+		t.Fatal("missing alternative")
+	}
+	parts := multipart.NewReader(msg.Body, params["boundary"])
+	for _, kind := range []string{"text/plain", "text/html"} {
+		part, err := parts.NextPart()
+		if err != nil {
+			t.Fatal(err)
+		}
+		mt, p, err := mime.ParseMediaType(part.Header.Get("Content-Type"))
+		if err != nil || mt != kind || p["charset"] != "utf-8" {
+			t.Fatal("incorrect MIME part")
+		}
+		data, err := io.ReadAll(part)
+		body := string(data)
+		if err != nil || strings.Count(body, "001234") != 1 || !strings.Contains(body, copy.Title) || !strings.Contains(body, copy.Safety) || !strings.Contains(body, copy.Expiry) || !strings.Contains(body, "10") {
+			t.Fatalf("incorrect %s body for %s", kind, locale)
+		}
+		if kind == "text/html" && (!strings.Contains(body, `lang="`+locale+`"`) || strings.Contains(body, "<script") || strings.Contains(body, "<img")) {
+			t.Fatal("unsafe or unlocalized HTML")
+		}
+	}
+	if _, err := parts.NextPart(); err != io.EOF {
+		t.Fatal("unclosed or extra part")
+	}
+}
+
 func TestMailTranslations(t *testing.T) {
-	for _, locale := range []string{"ru", "en", "es", "pt-BR", "de", "fr", "zh-CN", "malformed\r\nBcc: spam@example.test"} {
-		ctx := WithMailLocale(t.Context(), locale)
-		raw := loginMessage(ctx, "study@localhost", "alice@example.test", "001234")
-		head, body, ok := strings.Cut(raw, "\r\n\r\n")
-		if !ok || body != "001234\r\n" || strings.Count(head, "\r\n") != 3 {
-			t.Fatal("unexpected OTP format")
+	for _, locale := range []string{"ru", "en", "es", "pt-BR", "de", "fr", "zh-CN", "malformed\r\nBcc: spam@example.test", ""} {
+		ctx := t.Context()
+		if locale != "" {
+			ctx = WithMailLocale(ctx, locale)
 		}
-		subject, err := new(mime.WordDecoder).DecodeHeader(mailSubject(ctx))
-		want := subjects[locale]
-		if strings.Contains(locale, "\r") {
-			want = "study login"
+		raw, err := loginMessage(ctx, "study@localhost", "alice@example.test", "001234")
+		if err != nil {
+			t.Fatal(err)
 		}
-		if err != nil || subject == "" || subject != want || strings.Contains(raw, "Bcc:") {
-			t.Fatalf("invalid subject for %q", locale)
+		if locale == "" || strings.Contains(locale, "\r") {
+			locale = "ru"
 		}
+		verifyLoginMail(t, raw, "study@localhost", locale)
 	}
 }
 
@@ -125,17 +171,7 @@ func TestMailSMTP(t *testing.T) {
 			if err := <-done; (err != nil) != tc.wantErr {
 				t.Fatalf("unexpected delivery result: %v", err)
 			}
-			msg, err := mail.ReadMessage(strings.NewReader(string(raw)))
-			if err != nil {
-				t.Fatal(err)
-			}
-			if _, err := msg.Header.Date(); err != nil {
-				t.Fatal(err)
-			}
-			if msg.Header.Get("From") != tc.from || msg.Header.Get("To") != "alice@example.test" ||
-				msg.Header.Get("Subject") != mailSubject(ctx) || !strings.HasSuffix(string(raw), "\n\n001234\n") {
-				t.Fatal("incorrect login message")
-			}
+			verifyLoginMail(t, raw, tc.from, "es")
 		})
 	}
 }

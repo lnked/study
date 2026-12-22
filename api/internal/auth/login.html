@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="{{.Locale}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{.Title}}</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      background: #f2f7f7;
+      color: #172c33;
+      font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Arial, sans-serif;
+    "
+  >
+    <div style="display: none; max-height: 0; overflow: hidden">{{.Expiry}}</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr>
+        <td align="center" style="padding: 32px 12px">
+          <table
+            role="presentation"
+            width="100%"
+            cellpadding="0"
+            cellspacing="0"
+            style="
+              max-width: 480px;
+              background: #ffffff;
+              border: 1px solid #dfe9e8;
+              border-radius: 18px;
+            "
+          >
+            <tr>
+              <td
+                style="
+                  padding: 26px 24px 0;
+                  font-size: 23px;
+                  font-weight: 700;
+                  letter-spacing: -1px;
+                "
+              >
+                study<span style="color: #008477">.</span>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 26px 24px 10px">
+                <h1 style="font-size: 23px; line-height: 1.3; margin: 0 0 12px">{{.Title}}</h1>
+                <p style="font-size: 16px; line-height: 1.5; margin: 0">{{.Instruction}}</p>
+                <div
+                  dir="ltr"
+                  style="
+                    margin: 20px 0 12px;
+                    padding: 17px 0 17px 6px;
+                    background: #e3f7f3;
+                    border-radius: 12px;
+                    text-align: center;
+                    color: #075e56;
+                    font:
+                      700 32px/1.3 Menlo,
+                      Consolas,
+                      monospace;
+                    letter-spacing: 6px;
+                  "
+                >
+                  {{.Code}}
+                </div>
+                <p style="text-align: center; font-size: 14px; color: #496168; margin: 0 0 16px">
+                  {{.Expiry}}
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td
+                style="
+                  padding: 20px 24px;
+                  border-top: 1px solid #e1ecea;
+                  font-size: 14px;
+                  line-height: 1.55;
+                  color: #496168;
+                "
+              >
+                {{.Safety}}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
