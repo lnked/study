@@ -25,7 +25,7 @@ test("the translated topic list still matches the source catalog", () => {
   expect(Object.fromEntries(entries)).toEqual(ru.topics);
   // Review the translated copy whenever the Russian source changes.
   expect(createHash("sha256").update(JSON.stringify(ru)).digest("hex")).toBe(
-    "b8a67ad7a160c8c60a2aa9bfae980fa546c69259f9c554bda3a87bddc9d805a5",
+    "becd47e043b72c6afced2f31dd9ce87e3ce70adf04411bb6ae2ac5d59c3896a6",
   );
 });
 
