@@ -37,6 +37,9 @@ func TestBrowserCourse(t *testing.T) {
 	must(service.Request(ctx, email))
 	_, token, err := service.Verify(ctx, email, code)
 	must(err)
+	must(service.Request(ctx, "new-student@example.test"))
+	_, beginner, err := service.Verify(ctx, "new-student@example.test", code)
+	must(err)
 	account, err := service.Session(ctx, token)
 	must(err)
 	user := account.ID
@@ -64,10 +67,11 @@ func TestBrowserCourse(t *testing.T) {
 		client, err := runnerclient.New(socket)
 		must(err)
 		login.RunJob = client.RunJob
+		login.Run = client.Run
 	}
 	server := httptest.NewServer(New(c, login))
 	defer server.Close()
-	data, err := json.Marshal(map[string]any{"api": server.URL, "token": token, "ids": ids, "runner": login.RunJob != nil})
+	data, err := json.Marshal(map[string]any{"api": server.URL, "token": token, "beginner": beginner, "ids": ids, "runner": login.RunJob != nil})
 	must(err)
 	cmd := exec.CommandContext(ctx, "node", "scripts/browser.mjs")
 	cmd.Dir = "../../.."

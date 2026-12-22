@@ -156,7 +156,7 @@ func TestAllReferenceProgramsMeetStructureRules(t *testing.T) {
 			}
 			for _, v := range []int{1, 2} {
 				for _, q := range course.Challenges(stage.ID, v) {
-					if _, hint := program(stage.ID, q.ID, q.Solution, q.Cases); hint != "" {
+					if _, hint := privateProgram(stage.ID, q.ID, q.Solution, q.Cases, v, course.Probe(stage.ID, q.ID, v, q.Cases)); hint != "" {
 						t.Errorf("%s/%s: %s", stage.ID, q.ID, hint)
 					}
 				}

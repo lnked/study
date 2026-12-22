@@ -34,7 +34,7 @@ main.login {
   font-size: 26px;
   margin: 0 0 12px;
 }
-.login label {
+.login-card label {
   display: block;
   text-align: left;
   font-weight: 700;

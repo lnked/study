@@ -18,7 +18,7 @@ func TestPublicOutline(t *testing.T) {
 	if w.Code != 200 || w.Header().Get("Content-Type") != "application/json; charset=utf-8" {
 		t.Fatalf("unexpected response: %v", w)
 	}
-	const expected = `{"version":"1.8.0","modules":[{"id":"basics","title":"Основы","stages":[{"id":"intro","title":"Знакомство с Go"},{"id":"types","title":"Переменные и типы данных"}]}]}`
+	const expected = `{"version":"1.9.0","modules":[{"id":"basics","title":"Основы","stages":[{"id":"intro","title":"Знакомство с Go"},{"id":"types","title":"Переменные и типы данных"}]}]}`
 	var got, want any
 	if err := json.Unmarshal(w.Body.Bytes(), &got); err != nil {
 		t.Fatal(err)

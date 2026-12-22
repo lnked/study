@@ -30,14 +30,19 @@ func TestAssessmentCatalog(t *testing.T) {
 				t.Fatalf("%s needs assessment material", stage.ID)
 			}
 			ids := map[string]bool{}
+			hintSets := map[[3]string]bool{}
 			for i, q := range first {
 				if !validID.MatchString(q.ID) || ids[q.ID] || q.Control != (i == want-1) || !nonempty(q.Hints[:]) || !nonempty([]string{q.Kind, q.Feedback, q.Starter, q.Title, q.Prompt, q.Expected, q.Solution}) {
 					t.Fatalf("invalid task %s/%s", stage.ID, q.ID)
 				}
 				ids[q.ID] = true
+				hintSets[q.Hints] = true
 				if want == 8 && ((i == 0 && q.ID != "repair") || (i == 1 && q.ID != "extend") || (i == 7 && q.ID != "final")) {
 					t.Fatalf("workshop ID changed for %s", stage.ID)
 				}
+			}
+			if len(hintSets) < 2 {
+				t.Fatalf("%s repeats the same hints for every challenge", stage.ID)
 			}
 			targets := map[string]bool{}
 			var previous [][]Challenge

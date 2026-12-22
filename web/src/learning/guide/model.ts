@@ -12,7 +12,16 @@ type Translation = {
   explanation: string;
   summary: string;
 };
+type ExperimentText = { why: string; how: string; experiment: string };
+type Experiment = {
+  answer: number;
+  correct: number;
+  example: string;
+  outputs: string[];
+  text: Record<string, ExperimentText>;
+};
 export type Guide = {
+  experiment?: Experiment;
   traceText?: Record<string, { steps: string[]; mistake: string }>;
   translations?: Record<string, Translation>;
   id: string;
@@ -74,6 +83,24 @@ export function isGuide(g: unknown): g is Guide {
           Array.isArray(v.steps) &&
           v.steps.length > 0 &&
           v.steps.every(text),
+      ))
+  )
+    return false;
+  const e = g.experiment;
+  if (
+    e !== undefined &&
+    (!record(e) ||
+      !text(e.example) ||
+      !Array.isArray(e.outputs) ||
+      e.outputs.length !== 2 ||
+      !e.outputs.every(text) ||
+      e.outputs[0] === e.outputs[1] ||
+      (e.correct !== 0 && e.correct !== 1) ||
+      (e.answer !== 0 && e.answer !== 1) ||
+      !record(e.text) ||
+      !record(e.text.ru) ||
+      !Object.values(e.text).every(
+        (t) => record(t) && text(t.why) && text(t.how) && text(t.experiment),
       ))
   )
     return false;

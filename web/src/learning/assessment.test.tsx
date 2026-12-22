@@ -182,3 +182,28 @@ it("sends the chosen locale for assessment reads and actions", async () => {
   await attempt("intro", "a", item, { kind: "help", level: 1 }, signal);
   for (const [, init] of api.mock.calls) expect(init.headers["X-Study-Locale"]).toBe("fr");
 });
+
+it("keeps the language of in-flight reads and submissions when the header changes", async () => {
+  let language = "ru";
+  vi.stubGlobal("localStorage", { getItem: () => language });
+  let release!: () => void;
+  const gate = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  vi.stubGlobal("fetch", async (_url: string, init: RequestInit) => {
+    await gate;
+    return Response.json(
+      init.method === "POST"
+        ? { assessment: report, status: "compile_error", output: "err" }
+        : report,
+    );
+  });
+  const signal = new AbortController().signal;
+  const initial = fetchAssessment("intro", signal);
+  const pending = attempt("intro", "a", item, { kind: "submit", source: "src" }, signal);
+  language = "en";
+  release();
+  expect((await initial).locale).toBe("ru");
+  expect((await pending).assessment.locale).toBe("ru");
+  expect((await fetchAssessment("intro", signal)).locale).toBe("en");
+});

@@ -8,6 +8,15 @@ export function pageURL(locale: Locale, lesson: boolean) {
   return (locale === "ru" ? "" : "/" + locale) + (lesson ? "/lesson/" : "/");
 }
 
+// Only local previews have separate HTML routes for each translation.
+declare const __STUDY_PREVIEW__: boolean;
+export function navigationURL(locale: Locale, lesson: boolean) {
+  return pageURL(
+    typeof __STUDY_PREVIEW__ !== "undefined" && !__STUDY_PREVIEW__ ? "ru" : locale,
+    lesson,
+  );
+}
+
 export function localeOf(path: string): Locale {
   return (
     locales.find(

@@ -3,12 +3,9 @@ import { ui } from "../i18n/study";
 import { LessonMark } from "../student/Student";
 import { useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, RotateCcw, Terminal, Braces } from "lucide-react";
-import hljs from "highlight.js/lib/core";
-import go from "highlight.js/lib/languages/go";
+import { highlightGo } from "./highlight";
 import { sessionMarker } from "../useSession";
 import { describeStep, type Walkthrough } from "./walkthrough";
-
-hljs.registerLanguage("go", go);
 
 export function Trace({
   data,
@@ -31,14 +28,7 @@ export function Trace({
       ? saved.index
       : 0;
   });
-  const lines = useMemo(
-    () =>
-      data.code
-        .trimEnd()
-        .split("\n")
-        .map((line) => hljs.highlight(line, { language: "go" }).value),
-    [data.code],
-  );
+  const lines = useMemo(() => highlightGo(data.code), [data.code]);
   const step = data.steps[index];
   const explanation = data.guide?.traceText?.[locale]?.steps[index];
   const last = data.steps.length - 1;

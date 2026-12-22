@@ -3,14 +3,14 @@ import { ui, lessonTitle } from "../i18n/study";
 import { ready, pendingStage } from "./assessment";
 import { ArrowRight, Check, ChevronDown, LockKeyhole, Play } from "lucide-react";
 import { count, topic } from "../i18n";
-import { ReadingLanguage, useReadingLocale } from "../i18n/ReadingLanguage";
+import { useReadingLocale } from "../i18n/ReadingLanguage";
 import { overview, type Progress } from "./progress";
 import reader from "./reader.svg";
 
 type Props = { progress: Progress; open: (id: string) => void; busy: boolean };
 
 export function CourseMap({ progress, open, busy }: Props) {
-  const [locale, choose] = useReadingLocale();
+  const [locale] = useReadingLocale();
   const { done, total, suggested, last } = overview(progress);
   const project = progress.modules
     .flatMap((m) => m.stages)
@@ -24,11 +24,6 @@ export function CourseMap({ progress, open, busy }: Props) {
       <div className="map-title">
         <div className="eyebrow">{panelText("Программа курса")}</div>
         <h1>{locale === "ru" ? "Программирование на Go" : ui(locale).course + " · Go"}</h1>
-        <ReadingLanguage
-          label={locale === "ru" ? "Язык названий тем" : ui(locale).language}
-          locale={locale}
-          choose={choose}
-        />
       </div>
       <aside className="course-aside">
         <section className="counter">

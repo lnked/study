@@ -16,6 +16,9 @@ func AssessmentText(locale, original string) string {
 	if text := assessmentTranslations[original][i]; text != "" {
 		return text
 	}
+	if text := coachingTranslations[original][i]; text != "" {
+		return text
+	}
 	return original
 }
 
@@ -25,6 +28,9 @@ const (
 )
 
 func AssessmentHint(locale, original string) string {
+	if suffix, ok := strings.CutPrefix(original, traceInstruction); ok {
+		return AssessmentText(locale, traceInstruction) + suffix
+	}
 	if inner, ok := strings.CutPrefix(original, parityStart); ok && strings.HasSuffix(inner, parityEnd) {
 		return AssessmentText(locale, strings.TrimSpace(parityStart)) + " " + AssessmentText(locale, strings.TrimSuffix(inner, parityEnd)) + " " + AssessmentText(locale, strings.TrimSpace(parityEnd))
 	}

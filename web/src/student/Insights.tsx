@@ -11,8 +11,10 @@ type Stats = {
   target: number;
   graduated: string | null;
   projects: string[];
+  requiredProjects: string[];
   admin: boolean;
 };
+type ReviewTopic = { lesson: string; skill: string };
 type Question = { prompt: string; choices: string[] };
 const names: Record<string, string> = {
   calculator: "Калькулятор",
@@ -36,6 +38,8 @@ export function Insights({
   const [stats, set] = useState<Stats>();
   const [message, say] = useState("");
   const [busy, wait] = useState(false);
+  const [review, setReview] = useState<ReviewTopic[]>([]);
+  const [attempt, setAttempt] = useState(0);
   const [exam, show] = useState<Question[]>();
   useEffect(() => {
     const c = new AbortController();
@@ -48,6 +52,7 @@ export function Insights({
   }, [email]);
   async function send(action: string, body: object = {}) {
     wait(true);
+    setReview([]);
     say("");
     try {
       if (action === "exam") show(await work<Question[]>(email, action));
@@ -57,6 +62,14 @@ export function Insights({
         say(action === "goal" ? panelText("Цель сохранена") : panelText("Экзамен сдан"));
       }
     } catch (e) {
+      if (action === "certificate" && e instanceof CourseError && e.status === 422) {
+        const body = await e.response?.json().catch(() => null);
+        if (Array.isArray(body?.review)) setReview(body.review);
+        if (Array.isArray(body?.next) && body.next.length === exam?.length) {
+          show(body.next);
+          setAttempt((n) => n + 1);
+        }
+      }
       say(
         e instanceof CourseError && e.status === 422
           ? panelText("Есть ошибки. Проверьте ответы.")
@@ -76,7 +89,8 @@ export function Insights({
   const eligible =
     stages.length > 0 &&
     stages.every((s) => s.status === "completed") &&
-    stats.projects.length === 5;
+    stats.requiredProjects?.length > 0 &&
+    stats.requiredProjects.every((id) => stats.projects.includes(id));
   return (
     <>
       <p role="status">{message}</p>
@@ -144,23 +158,60 @@ export function Insights({
                 </button>
               ) : (
                 <form
+                  key={attempt}
                   onSubmit={(e) => {
                     e.preventDefault();
                     const data = new FormData(e.currentTarget);
                     void send("certificate", {
+                      alternate: attempt % 2 === 1,
                       answers: exam.map((_, i) => Number(data.get(String(i)))),
                     });
                   }}
                 >
+                  {review.length > 0 && (
+                    <div role="alert">
+                      <h3>{panelText("Повторите перед следующей попыткой")}</h3>
+                      <ul>
+                        {review.map((item) => (
+                          <li key={item.lesson}>
+                            <a target="_blank" rel="noopener" href={"#read/" + item.lesson}>
+                              {panelText(item.skill)}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                   {exam.map((q, i) => (
                     <fieldset key={q.prompt}>
-                      <legend>{panelText(q.prompt)}</legend>
-                      {q.choices.map((v, j) => (
-                        <label key={v}>
-                          <input type="radio" name={String(i)} value={j} required />
-                          {panelText(v)}
-                        </label>
-                      ))}
+                      <legend>
+                        {q.prompt.includes("\n") ? (
+                          <>
+                            {panelText("Предскажите вывод")}
+                            <code
+                              style={{
+                                whiteSpace: "pre-wrap",
+                                display: "block",
+                                overflowWrap: "anywhere",
+                              }}
+                            >
+                              {q.prompt}
+                            </code>
+                          </>
+                        ) : (
+                          panelText(q.prompt)
+                        )}
+                      </legend>
+                      {q.choices.map((_, position) => {
+                        const j = (position + attempt * (1 + (i % 2))) % q.choices.length;
+                        const v = q.choices[j];
+                        return (
+                          <label key={v}>
+                            <input type="radio" name={String(i)} value={j} required />
+                            {panelText(v)}
+                          </label>
+                        );
+                      })}
                     </fieldset>
                   ))}
                   <button className="primary" disabled={busy}>

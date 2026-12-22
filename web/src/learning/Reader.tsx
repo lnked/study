@@ -1,6 +1,6 @@
 import { ui, lessonTitle } from "../i18n/study";
 import { topic } from "../i18n";
-import { ReadingLanguage, useReadingLocale } from "../i18n/ReadingLanguage";
+import { useReadingLocale } from "../i18n/ReadingLanguage";
 
 import { ready } from "./assessment";
 import { Playground } from "./Playground";
@@ -28,7 +28,7 @@ export function Reader({
   open: (id: string) => void;
   busy: boolean;
 }) {
-  const [locale, choose] = useReadingLocale();
+  const [locale] = useReadingLocale();
   const t = ui(locale);
   const title = lessonTitle(locale, lesson);
   const text = locale === "ru" ? undefined : lesson.walkthrough.readingNotes?.[locale];
@@ -46,11 +46,6 @@ export function Reader({
         </a>
         <div className="eyebrow">{stage && topic(locale, stage)}</div>
         <h1>{title}</h1>
-        <ReadingLanguage
-          label={locale === "ru" ? "Язык объяснения" : t.language}
-          locale={locale}
-          choose={choose}
-        />
         <p className="intro" lang={text ? locale : "ru"}>
           {text ?? lesson.text}
         </p>

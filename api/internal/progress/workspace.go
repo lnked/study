@@ -16,6 +16,8 @@ type WorkKey struct {
 	Task    string `json:"task"`
 	Variant int    `json:"variant"`
 }
+
+// Passed records earned project credit across draft revisions. Checks describe the current run.
 type Document struct {
 	Model    string `json:"model"`
 	Logic    string `json:"logic"`
@@ -71,7 +73,7 @@ func (s *Service) StoreWorkspace(ctx context.Context, user int64, k WorkKey, d D
 	query := `INSERT INTO study_workspace(account_id,stage_id,task_id,variant,model,logic,passed) VALUES ($1,$2,$3,$4,$5,$6,$7) ON CONFLICT DO NOTHING`
 	if d.Revision > 0 {
 		args = append(args, d.Revision)
-		query = `UPDATE study_workspace SET model=$5,logic=$6,passed=$7 OR (passed AND model=$5 AND logic=$6),revision=revision+1 WHERE account_id=$1 AND stage_id=$2 AND task_id=$3 AND variant=$4 AND revision=$8`
+		query = `UPDATE study_workspace SET model=$5,logic=$6,passed=$7 OR passed,revision=revision+1 WHERE account_id=$1 AND stage_id=$2 AND task_id=$3 AND variant=$4 AND revision=$8`
 	}
 	err := s.db.QueryRow(ctx, query+" RETURNING revision,passed", args...).Scan(&d.Revision, &d.Passed)
 	if errors.Is(err, pgx.ErrNoRows) {
@@ -87,6 +89,7 @@ type Score struct {
 	Correct  int    `json:"correct"`
 }
 type Insights struct {
+	Required  []string   `json:"requiredProjects"`
 	Admin     bool       `json:"admin"`
 	Target    int        `json:"target"`
 	Graduated *time.Time `json:"graduated"`
@@ -95,7 +98,7 @@ type Insights struct {
 }
 
 func (s *Service) Insights(ctx context.Context, user int64) (Insights, error) {
-	var out Insights
+	out := Insights{Required: workbench.RequiredProjects()}
 	err := s.db.QueryRow(ctx, "SELECT target,graduated_at FROM study_goals WHERE account_id=$1", user).Scan(&out.Target, &out.Graduated)
 	if errors.Is(err, pgx.ErrNoRows) {
 		out.Target = 3
@@ -136,8 +139,8 @@ func (s *Service) Graduate(ctx context.Context, user int64) error {
 		}
 	}
 	tag, err := s.db.Exec(ctx, `INSERT INTO study_goals(account_id,graduated_at)
- SELECT $1,now() WHERE (SELECT count(*) FROM study_workspace WHERE account_id=$1 AND passed AND task_id='' AND stage_id IN ('contacts','expenses','downloader','rest','backend'))=5
- ON CONFLICT(account_id) DO UPDATE SET graduated_at=coalesce(study_goals.graduated_at,now())`, user)
+ SELECT $1,now() WHERE (SELECT count(DISTINCT stage_id) FROM study_workspace WHERE account_id=$1 AND passed AND task_id='' AND stage_id=ANY($2::text[]))=cardinality($2::text[])
+ ON CONFLICT(account_id) DO UPDATE SET graduated_at=coalesce(study_goals.graduated_at,now())`, user, workbench.RequiredProjects())
 	if err == nil && tag.RowsAffected() == 0 {
 		return ErrLocked
 	}

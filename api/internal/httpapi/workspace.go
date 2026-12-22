@@ -2,6 +2,7 @@ package httpapi
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"go/format"
 	"net/http"
@@ -10,6 +11,7 @@ import (
 	"time"
 
 	"github.com/lnked/study/api/internal/auth"
+	"github.com/lnked/study/api/internal/course"
 	"github.com/lnked/study/api/internal/progress"
 	"github.com/lnked/study/api/internal/runner"
 	"github.com/lnked/study/api/internal/workbench"
@@ -18,11 +20,12 @@ import (
 const workRoute = studentPrefix + "workspace"
 
 type workRequest struct {
-	Index   *int              `json:"index"`
-	Lesson  string            `json:"lesson"`
-	Locale  string            `json:"locale"`
-	Edition *progress.Edition `json:"edition"`
-	Answers []*int            `json:"answers"`
+	Alternate bool              `json:"alternate"`
+	Index     *int              `json:"index"`
+	Lesson    string            `json:"lesson"`
+	Locale    string            `json:"locale"`
+	Edition   *progress.Edition `json:"edition"`
+	Answers   []*int            `json:"answers"`
 
 	owner
 	progress.WorkKey
@@ -82,7 +85,7 @@ func (l Login) handleWork(w http.ResponseWriter, r *http.Request) {
 	case "supplement":
 		out, err = l.Progress.Supplement(ctx, account, in.Lesson, in.Locale, in.Input, in.Revision)
 	case "exam":
-		out = exam
+		out = course.Exam(in.Alternate)
 	case "stats":
 		data, e := l.Progress.Insights(ctx, account)
 		data.Admin = admin
@@ -90,8 +93,10 @@ func (l Login) handleWork(w http.ResponseWriter, r *http.Request) {
 	case "goal":
 		err = l.Progress.SetGoal(ctx, account, in.Target)
 	case "certificate":
-		if !passed(in.Answers) {
-			w.WriteHeader(422)
+		if review, ok := course.ReviewExam(in.Answers, in.Alternate); !ok {
+			w.Header().Set("Content-Type", "application/json")
+			w.WriteHeader(http.StatusUnprocessableEntity)
+			json.NewEncoder(w).Encode(map[string]any{"review": review, "next": course.Exam(!in.Alternate)})
 			return
 		}
 		err = l.Progress.Graduate(ctx, account)
@@ -193,13 +198,17 @@ func (l Login) work(ctx, request context.Context, token string, account int64, i
 	if !l.Dev || l.RunJob == nil {
 		return out, errors.New("runner unavailable")
 	}
+	job := runner.Job{Source: p.Main, Model: model, Logic: logic, Input: in.Input}
 	if in.Action == "check" {
 		if current.Revision != d.Revision {
 			return out, progress.ErrConflict
 		}
-		in.Input, _ = p.Cases()
+		job = p.CheckJob(k.Stage, model, logic)
+		if len(job.Source)+len(job.Model)+len(job.Logic) > runner.MaxSource {
+			return out, progress.ErrAttempt
+		}
 	}
-	got, err := l.RunJob(request, runner.Job{Source: p.Main, Model: model, Logic: logic, Input: in.Input})
+	got, err := l.RunJob(request, job)
 	if err != nil {
 		return out, err
 	}

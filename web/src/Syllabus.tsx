@@ -1,7 +1,7 @@
 import { ChevronDown, LockKeyhole, RefreshCw, ArrowUpRight } from "lucide-react";
 import type { CourseState } from "./course";
 import { copy, count, topic } from "./i18n";
-import { pageURL, type Locale } from "./routes";
+import { navigationURL, type Locale } from "./routes";
 
 export function Syllabus({
   state,
@@ -50,7 +50,7 @@ export function Syllabus({
                   {unit.stages.map((stage) => (
                     <li key={stage.id}>
                       {stage.id === "intro" ? (
-                        <a href={pageURL(locale, true)}>
+                        <a href={navigationURL(locale, true)}>
                           {topic(locale, stage)}
                           <ArrowUpRight size={16} />
                         </a>

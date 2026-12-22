@@ -87,11 +87,11 @@ test("development and unconfigured production are never indexed", () => {
   }
 });
 
-test("the sample and quiz cannot be edited before hydration", () => {
+test("the header, sample and quiz are disabled before hydration", () => {
   for (const page of ["/", "/lesson/"] as const) {
     const html = site.render(template(page), page);
-    const controls = html.match(/<(?:input|button)\b[^>]*>/g) ?? [];
-    expect(controls).toHaveLength(page === "/" ? 3 : 6);
+    const controls = html.match(/<(?:input|button|select)\b[^>]*>/g) ?? [];
+    expect(controls).toHaveLength(page === "/" ? 5 : 8);
     for (const control of controls) expect(control).toContain('disabled=""');
   }
 });

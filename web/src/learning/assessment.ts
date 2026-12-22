@@ -1,3 +1,5 @@
+import { readingLocale } from "../i18n/ReadingLanguage";
+import type { Locale } from "../routes";
 import { named } from "../course";
 import {
   CourseError,
@@ -14,6 +16,7 @@ export type Task = {
   feedback: string;
   id: string;
   title: string;
+  requirement?: string;
   prompt: string;
   expected: string;
   control: boolean;
@@ -23,6 +26,7 @@ export type Task = {
   variant: number;
 };
 export type Assessment = {
+  locale?: Locale;
   passed: boolean;
   legacy: boolean;
   solved: number;
@@ -73,6 +77,7 @@ function task(v: unknown): v is Task {
   return (
     record(v) &&
     (v.testCount === undefined || (count(v.testCount) && v.testCount > 1 && v.testCount <= 32)) &&
+    (v.requirement === undefined || typeof v.requirement === "string") &&
     typeof v.prompt === "string" &&
     ["kind", "starter", "feedback"].every((k) => typeof v[k] === "string" && v[k].length > 0) &&
     typeof v.expected === "string" &&
@@ -104,9 +109,10 @@ function path(stage: string) {
   return "stages/" + stage + "/assessment";
 }
 export async function fetchAssessment(stage: string, signal: AbortSignal) {
-  const data: unknown = await (await request(path(stage), signal)).json();
+  const locale = readingLocale();
+  const data: unknown = await (await request(path(stage), signal, undefined, locale)).json();
   if (!valid(data)) throw new CourseError(502);
-  return data;
+  return { ...data, locale };
 }
 export async function attempt(
   stage: string,
@@ -115,14 +121,20 @@ export async function attempt(
   action: Action,
   signal: AbortSignal,
 ): Promise<Reply> {
+  const locale = readingLocale();
   const { kind, ...payload } = action;
   const data: unknown = await (
-    await request(path(stage) + "/" + kind, signal, {
-      email,
-      taskId: item.id,
-      variant: item.variant,
-      ...payload,
-    })
+    await request(
+      path(stage) + "/" + kind,
+      signal,
+      {
+        email,
+        taskId: item.id,
+        variant: item.variant,
+        ...payload,
+      },
+      locale,
+    )
   ).json();
   if (
     !record(data) ||
@@ -130,7 +142,8 @@ export async function attempt(
     !data.assessment.tasks.some((t) => t.id === item.id)
   )
     throw new CourseError(502);
-  const { assessment, text, status, output, correct } = data;
+  const { text, status, output, correct } = data;
+  const assessment = { ...data.assessment, locale };
   if (kind === "retry") return { assessment };
   if (kind === "help" && typeof text === "string") return { assessment, text };
   if (kind === "submit" && typeof output === "string") {

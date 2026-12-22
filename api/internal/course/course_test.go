@@ -53,10 +53,6 @@ func TestInvalidCatalog(t *testing.T) {
 		"wrong kind":        func(s []Stage) { s[1].Requires = s[0].Lessons[0].ID },
 		"cycle":             func(s []Stage) { s[0].Requires = s[1].ID },
 		"empty walkthrough": func(s []Stage) { s[0].Lessons[0].Walkthrough.Steps = nil },
-		"no variants":       func(s []Stage) { s[0].Lessons[0].Tasks[0].Variants = nil },
-		"duplicate variant": func(s []Stage) { v := s[0].Lessons[0].Tasks[0].Variants; v[1].ID = v[0].ID },
-		"missing answer":    func(s []Stage) { s[0].Lessons[0].Tasks[0].Variants[0].Answer = " " },
-		"missing tests":     func(s []Stage) { s[0].Lessons[0].Tasks[0].Variants[0].HiddenTests = nil },
 	} {
 		t.Run(name, func(t *testing.T) {
 			c := Catalog()
@@ -84,5 +80,23 @@ func TestReadingNotes(t *testing.T) {
 	}
 	if len(seen) != 36 || len(seen) != len(readingNotes) {
 		t.Fatal("unmatched reading notes")
+	}
+}
+
+func TestChallengeValidation(t *testing.T) {
+	for name, change := range map[string]func([]Challenge){
+		"duplicate":         func(q []Challenge) { q[1].ID = q[0].ID },
+		"missing solution":  func(q []Challenge) { q[0].Solution = " " },
+		"missing hint":      func(q []Challenge) { q[0].Hints[2] = "" },
+		"missing control":   func(q []Challenge) { q[len(q)-1].Control = false },
+		"multiple controls": func(q []Challenge) { q[0].Control = true },
+	} {
+		t.Run(name, func(t *testing.T) {
+			q := Challenges("intro", 1)
+			change(q)
+			if validateChallenges(q) == nil {
+				t.Fatal("accepted invalid challenge set")
+			}
+		})
 	}
 }

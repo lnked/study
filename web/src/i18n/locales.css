@@ -1,21 +1,3 @@
-.public-language {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-}
-.public-language select {
-  max-width: 9.5em;
-  min-height: 44px;
-  color: inherit;
-  background: transparent;
-  border: 0;
-  font: inherit;
-  cursor: pointer;
-}
-.public-language a {
-  color: var(--teal);
-}
 .preview-note {
   padding: 10px 0;
   color: var(--muted);
@@ -29,20 +11,6 @@ html:not(:lang(ru)) main.wrap {
 }
 html:not(:lang(ru)) .features > div {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-@media (max-width: 810px) {
-  nav.wrap:has(.public-language) {
-    flex-wrap: wrap;
-    min-height: 64px;
-    height: auto;
-    gap: 0 12px;
-  }
-  nav.wrap:has(.public-language) .primary {
-    display: none;
-  }
-  .public-language select {
-    max-width: 7em;
-  }
 }
 @media (max-width: 480px) {
   html:not(:lang(ru)) .features > div {

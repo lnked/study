@@ -74,7 +74,7 @@ func (w workshop) challenges(stage string, v int) []Challenge {
 	specs := []numericTask{base(0, "repair"), base(1, "extend")}
 	specs = append(specs, extra.tasks[:]...)
 	specs = append(specs, base(2, "final"))
-	setup := strings.ReplaceAll(w.setup, "{return}", "{return 0}") + "\n"
+	setup := WorkshopSetup(stage) + "\n"
 	out := make([]Challenge, 0, len(specs))
 	for i, s := range specs {
 		s = numericVariant(s, v)
@@ -95,9 +95,9 @@ func (w workshop) challenges(stage string, v int) []Challenge {
 			starter = "_ = " + extra.local + " // Уберите эту строку, когда используете переменную.\n" + starter
 		}
 		q.Feedback = w.pitfall
-		q.Hints = [3]string{w.intro, extra.tip, "Подставьте два небольших положительных n и вручную проследите, как меняются данные перед return."}
+		q.Hints = [3]string{extra.tip, traceHint(q.Cases, s.answer), w.pitfall}
 		q.retryHint(v)
-		q.programs(w.header(), setup+starter, setup+s.body, "int")
+		q.programs(w.header(), setup+"// Решение\n"+starter, setup+s.body, "int")
 		out = append(out, q)
 	}
 	return out
@@ -127,4 +127,21 @@ func workshopInputs(stage, id string, v int) []int {
 		}
 	}
 	return []int{1, 2, 3, 9, 10, 31}
+}
+
+const traceInstruction = "Проследите вычисления вручную. Сравните результат с примерами ниже."
+
+// Give two new examples without disclosing any grading input.
+func traceHint(cases []Case, answer func(int) int) string {
+	used := map[int]bool{}
+	for _, c := range cases {
+		used[c.Input] = true
+	}
+	examples := []string{traceInstruction}
+	for n := 1; len(examples) < 3; n++ {
+		if !used[n] {
+			examples = append(examples, fmt.Sprintf("Solve(%d) → %d", n, answer(n)))
+		}
+	}
+	return strings.Join(examples, " · ")
 }

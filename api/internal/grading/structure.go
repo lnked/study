@@ -6,7 +6,7 @@ import "go/ast"
 // construct. This is a syntactic check, not a proof of data flow.
 func structureHint(stage, id string, body *ast.BlockStmt) string {
 	var loop, branch, ranged bool
-	var launches int
+
 	var visit func(ast.Node) bool
 	visit = func(node ast.Node) bool {
 		switch n := node.(type) {
@@ -17,8 +17,7 @@ func structureHint(stage, id string, body *ast.BlockStmt) string {
 			if f, ok := n.Fun.(*ast.FuncLit); ok {
 				ast.Inspect(f.Body, visit)
 			}
-		case *ast.GoStmt:
-			launches++
+
 		case *ast.ForStmt:
 			loop = true
 		case *ast.RangeStmt:
@@ -36,10 +35,6 @@ func structureHint(stage, id string, body *ast.BlockStmt) string {
 	case "channels/final", "slices/sum", "maps/new-key":
 		if !ranged {
 			return "Внутри Solve переберите значения циклом for с range."
-		}
-	case "goroutines/final", "goroutines/double", "goroutines/second", "goroutines/pipeline":
-		if launches < 2 {
-			return "Сохраните запуск первой горутины и добавьте в Solve ещё один вызов с go."
 		}
 	case "arrays/total", "interfaces/list":
 		if !loop && !ranged {

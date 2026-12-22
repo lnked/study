@@ -22,15 +22,16 @@ type Assessment struct {
 }
 
 type Task struct {
-	Kind      string `json:"kind"`
-	Starter   string `json:"starter"`
-	Feedback  string `json:"feedback"`
-	ID        string `json:"id"`
-	Title     string `json:"title"`
-	Prompt    string `json:"prompt"`
-	Expected  string `json:"expected"`
-	TestCount int    `json:"testCount,omitempty"`
-	Control   bool   `json:"control"`
+	Requirement string `json:"requirement,omitempty"`
+	Kind        string `json:"kind"`
+	Starter     string `json:"starter"`
+	Feedback    string `json:"feedback"`
+	ID          string `json:"id"`
+	Title       string `json:"title"`
+	Prompt      string `json:"prompt"`
+	Expected    string `json:"expected"`
+	TestCount   int    `json:"testCount,omitempty"`
+	Control     bool   `json:"control"`
 	Credit
 }
 
@@ -51,14 +52,14 @@ type assessmentState struct {
 	credits        map[string]Credit
 }
 
-func (state assessmentState) project(challenges []course.Challenge) Assessment {
+func (state assessmentState) project(stage string, challenges []course.Challenge) Assessment {
 	a := Assessment{Passed: state.passed, Legacy: state.legacy, Required: (4*len(challenges) + 4) / 5}
 	for _, c := range challenges {
 		credit := state.credits[c.ID]
 		if credit.Variant == 0 {
 			credit.Variant = 1
 		}
-		a.Tasks = append(a.Tasks, Task{TestCount: len(c.Cases), ID: c.ID, Title: c.Title, Prompt: c.Prompt, Expected: c.Expected, Control: c.Control, Credit: credit, Kind: c.Kind, Starter: c.Starter, Feedback: c.Feedback})
+		a.Tasks = append(a.Tasks, Task{Requirement: course.SkillRequirement(stage, c.ID), TestCount: len(c.Cases), ID: c.ID, Title: c.Title, Prompt: c.Prompt, Expected: c.Expected, Control: c.Control, Credit: credit, Kind: c.Kind, Starter: c.Starter, Feedback: c.Feedback})
 		if credit.Solved {
 			a.Solved++
 			if c.Control {
@@ -149,7 +150,7 @@ func (s *Service) Assessment(ctx context.Context, user int64, stage string) (Ass
 	if err != nil {
 		return Assessment{}, err
 	}
-	return state.project(challenges), nil
+	return state.project(stage, challenges), nil
 }
 
 type change func(pgx.Tx, course.Challenge, *Credit) error
@@ -172,7 +173,7 @@ func (s *Service) updateAssessment(ctx context.Context, user int64, stage string
 		if err != nil {
 			return err
 		}
-		current := state.project(challenges)
+		current := state.project(stage, challenges)
 		if err := current.CheckAttempt(ref); err != nil {
 			return err
 		}
@@ -192,7 +193,7 @@ func (s *Service) updateAssessment(ctx context.Context, user int64, stage string
 		if err != nil {
 			return err
 		}
-		result = state.project(challenges)
+		result = state.project(stage, challenges)
 		result.Passed = result.Passed || result.meetsRequirements()
 		_, err = tx.Exec(ctx, `UPDATE study_assessments SET tasks=$3,passed=$4 WHERE account_id=$1 AND stage_id=$2`, user, stage, state.credits, result.Passed)
 		if err == nil && result.Passed && !state.passed {
@@ -260,6 +261,7 @@ func (a Assessment) Localize(locale string) {
 		t.Kind = course.AssessmentText(locale, t.Kind)
 		t.Title = course.AssessmentText(locale, t.Title)
 		t.Feedback = course.AssessmentText(locale, t.Feedback)
+		t.Requirement = course.AssessmentText(locale, t.Requirement)
 		t.Prompt = course.AssessmentPrompt(locale, t.Prompt)
 	}
 }

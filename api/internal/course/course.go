@@ -24,17 +24,6 @@ type Stage struct {
 type Lesson struct {
 	ID, Title, Text string
 	Walkthrough     Walkthrough
-	Tasks           []Task
-}
-
-type Task struct {
-	ID, Title string
-	Variants  []Variant
-}
-
-type Variant struct {
-	ID, Prompt, Answer string
-	HiddenTests        []string
 }
 
 var validID = regexp.MustCompile("^[a-z][a-z0-9-]*$")
@@ -57,6 +46,11 @@ func (c Course) Validate() error {
 				return err
 			}
 			dependencies[s.ID] = s.Requires
+			if len(s.Lessons) > 0 {
+				if err := validateChallenges(Challenges(s.ID, 1)); err != nil {
+					return fmt.Errorf("stage %s: %w", s.ID, err)
+				}
+			}
 			for _, lesson := range s.Lessons {
 				if err := ids.checkLesson(lesson); err != nil {
 					return err
@@ -117,21 +111,25 @@ func (ids idSet) checkLesson(lesson Lesson) error {
 	if err := lesson.Walkthrough.validate(); err != nil {
 		return fmt.Errorf("lesson %q: %w", lesson.ID, err)
 	}
-	for _, task := range lesson.Tasks {
-		if err := ids.claim(task.ID, task.Title); err != nil {
+	return nil
+}
+
+func validateChallenges(tasks []Challenge) error {
+	ids := make(idSet)
+	controls := 0
+	for _, q := range tasks {
+		if err := ids.claim(q.ID, q.Title); err != nil {
 			return err
 		}
-		if len(task.Variants) == 0 {
-			return fmt.Errorf("missing variants for %q", task.ID)
+		if !nonempty([]string{q.Prompt, q.Starter, q.Expected, q.Solution, q.Feedback}) || !nonempty(q.Hints[:]) {
+			return fmt.Errorf("incomplete challenge %q", q.ID)
 		}
-		for _, v := range task.Variants {
-			if err := ids.claim(v.ID, v.Prompt); err != nil {
-				return err
-			}
-			if strings.TrimSpace(v.Answer) == "" || !nonempty(v.HiddenTests) {
-				return fmt.Errorf("incomplete variant %q", v.ID)
-			}
+		if q.Control {
+			controls++
 		}
+	}
+	if controls != 1 {
+		return fmt.Errorf("expected one control challenge, got %d", controls)
 	}
 	return nil
 }

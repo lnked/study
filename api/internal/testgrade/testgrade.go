@@ -20,6 +20,7 @@ func Reference(t testing.TB, stage string, task course.Challenge) grading.Result
 			for _, c := range task.Cases {
 				b.WriteString(c.Expected)
 			}
+			b.WriteString(course.Probe(stage, task.ID, 1, task.Cases).Expected)
 			output = b.String()
 		}
 		return runner.Result{Status: "ok", Output: output}, nil

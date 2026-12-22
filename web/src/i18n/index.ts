@@ -8,14 +8,8 @@ import { de } from "./de";
 import { fr } from "./fr";
 import { zhCN } from "./zh-CN";
 
-// The config loader also renders the dev templates outside Vite's client bundle.
-declare const __STUDY_PREVIEW__: boolean;
-const preview =
-  typeof __STUDY_PREVIEW__ !== "undefined" && !__STUDY_PREVIEW__
-    ? undefined
-    : { ru, en, es, "pt-BR": ptBR, de, fr, "zh-CN": zhCN };
 export function copy(locale: Locale) {
-  return preview?.[locale] ?? ru;
+  return { ru, en, es, "pt-BR": ptBR, de, fr, "zh-CN": zhCN }[locale];
 }
 
 export function topic(locale: Locale, item: Stage) {

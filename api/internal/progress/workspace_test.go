@@ -87,6 +87,11 @@ func TestWorkspace(t *testing.T) {
 		_, err = s.StoreWorkspace(ctx, user, WorkKey{Stage: id}, Document{Logic: "tested"}, true)
 		must(err)
 	}
+	draft, err := s.StoreWorkspace(ctx, user, WorkKey{Stage: "contacts"}, Document{Revision: 1, Logic: "new draft"}, false)
+	must(err)
+	if !draft.Passed {
+		t.Fatal("draft lost earned credit")
+	}
 	must(s.Graduate(ctx, user))
 	info, err := s.Insights(ctx, user)
 	must(err)

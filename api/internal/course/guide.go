@@ -9,6 +9,7 @@ import (
 // Section IDs are local to the guide. Text and translations can change without
 // moving existing trace bookmarks or assessment credit.
 type Guide struct {
+	Experiment   Experiment           `json:"experiment"`
 	TraceText    map[string]TraceText `json:"traceText,omitempty"`
 	Translations map[string]GuideText `json:"translations,omitempty"`
 	ID           string               `json:"id"`
@@ -43,10 +44,13 @@ type Row struct {
 }
 
 func guide(id, title, concept, practice, action, example, question, a, b, explanation, summary string) Guide {
-	return Guide{nil, translationsFor(id), id, []Section{{"concept", title, concept}, {"practice", practice, action}}, example, question, []string{a, b}, explanation, summary, diagrams[id]}
+	return Guide{experiments[id], nil, translationsFor(id), id, []Section{{"concept", title, concept}, {"practice", practice, action}}, example, question, []string{a, b}, explanation, summary, diagrams[id]}
 }
 
 func (g Guide) validate() error {
+	if err := g.Experiment.validate(g.Choices); err != nil {
+		return err
+	}
 	if !validID.MatchString(g.ID) || len(g.Sections) < 2 || !nonempty([]string{g.Example, g.Question, g.Explanation, g.Summary}) || len(g.Choices) != 2 || !nonempty(g.Choices) || g.Choices[0] == g.Choices[1] {
 		return errors.New("incomplete guide")
 	}

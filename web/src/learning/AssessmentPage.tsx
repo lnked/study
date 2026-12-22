@@ -1,10 +1,11 @@
 import { panelText } from "../i18n/panel";
+import { lessonTitle } from "../i18n/study";
 import { topic } from "../i18n";
-import { readingLocale } from "../i18n/ReadingLanguage";
+import { readingLocale, useReadingLocale } from "../i18n/ReadingLanguage";
 import { SyncTask, projects } from "./Workshop";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, Circle, Lightbulb, Trophy } from "lucide-react";
-import { attempt, type Action, type Assessment, type Task } from "./assessment";
+import { attempt, fetchAssessment, type Action, type Assessment, type Task } from "./assessment";
 import { CourseError, execute, type RunResult, type CourseStage } from "./progress";
 import { CodePanel, EditorTabs, labels, failure } from "./CodePanel";
 import { recovery, tooLarge } from "./drafts";
@@ -37,6 +38,43 @@ export function AssessmentPage({
   busy,
 }: Props) {
   const [report, setReport] = useState(initial);
+  const [locale] = useReadingLocale();
+  const reportLocale = report.locale ?? locale;
+  const variants = report.tasks.map((task) => task.id + ":" + task.variant).join(",");
+  const [translationError, setTranslationError] = useState<string>();
+  useEffect(() => {
+    if (locale === reportLocale) return;
+    const controller = new AbortController();
+    fetchAssessment(stage.id, controller.signal)
+      .then(({ tasks }) => {
+        if (controller.signal.aborted) return;
+        if (tasks.map((task) => task.id + ":" + task.variant).join(",") !== variants) {
+          setTranslationError(locale);
+          return;
+        }
+        // Switching languages must not replace a draft, variant or a recent grade.
+        setReport((current) => ({
+          ...current,
+          locale,
+          tasks: current.tasks.map((item) => {
+            const text = tasks.find((t) => t.id === item.id && t.variant === item.variant);
+            if (!text) return item;
+            const { title, kind, feedback, prompt, requirement } = text;
+            return { ...item, title, kind, feedback, prompt, requirement };
+          }),
+        }));
+        setTranslationError(undefined);
+      })
+      .catch((error) => {
+        if (controller.signal.aborted) return;
+        if (error instanceof CourseError && error.status === 401) refresh();
+        else setTranslationError(locale);
+      });
+    return () => controller.abort();
+  }, [locale, reportLocale, stage.id, refresh, variants]);
+  const warning = translationError === locale && reportLocale !== locale && (
+    <p role="alert">{panelText("Не удалось загрузить курс.")}</p>
+  );
   const [example, setExample] = useState<{ variant: number; text: string }>();
   const path = "#stage/" + stage.id;
   const previousCredit = report.legacy || (report.passed && report.solved < report.required);
@@ -44,6 +82,7 @@ export function AssessmentPage({
   if (task)
     return (
       <section className="assessment playground">
+        {warning}
         <a href={path} className="link">
           {panelText("← Все задачи этапа")}
         </a>
@@ -74,6 +113,7 @@ export function AssessmentPage({
     );
   return (
     <section className="assessment">
+      {warning}
       <a href="#home" className="link">
         {panelText("← К карте курса")}
       </a>
@@ -82,7 +122,7 @@ export function AssessmentPage({
           <div className="eyebrow">
             {report.passed ? panelText("Итоги этапа") : panelText("Практика")}
           </div>
-          <h1>{topic(readingLocale(), stage)}</h1>
+          <h1>{topic(locale, stage)}</h1>
         </div>
         {report.passed && (
           <strong>
@@ -330,6 +370,15 @@ function TaskEditor({
             {task.kind} {panelText("· Вариант")} {task.variant}
           </div>
           <p>{task.prompt}</p>
+          <details>
+            <summary>{panelText("Вернуться к объяснению")}</summary>
+            {stage.lessons.map((l) => (
+              <p key={l.id}>
+                <a href={"#read/" + l.id}>{lessonTitle(readingLocale(), l)}</a>
+              </p>
+            ))}
+          </details>
+          {task.requirement && <p>{richText(task.requirement)}</p>}
           <h3>{panelText("Ожидаемый вывод")}</h3>
           <pre>{task.expected}</pre>
           {task.testCount ? (
@@ -371,7 +420,7 @@ function TaskEditor({
                     "Попробуйте поменять аргумент в `main` и нажать «Запустить». Перед проверкой верните исходный аргумент.",
                   )}
                 </p>
-                {stage.id === "types" && task.variant > 1 && (
+                {stage.id === "types" && (
                   <p>
                     {richText(
                       "Остаток от деления на два помогает проверить чётность. Для положительного нечётного числа выражение `n % 2` равно 1, для чётного — 0.",

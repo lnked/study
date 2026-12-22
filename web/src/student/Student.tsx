@@ -1,6 +1,7 @@
+import { HeaderTools } from "../HeaderTools";
 import { panelText } from "../i18n/panel";
 import { Telegram } from "./Telegram";
-import { ReadingLanguage, useReadingLocale } from "../i18n/ReadingLanguage";
+import { useReadingLocale } from "../i18n/ReadingLanguage";
 import { ui, lessonTitle } from "../i18n/study";
 import { Insights, Privacy } from "./Insights";
 import { Studio } from "./Studio";
@@ -42,12 +43,13 @@ export function Student({
     "#settings": t.settings,
     "#studio": panelText("Редактор курса"),
   };
-  const active = Object.hasOwn(routes, route) ? routes[route as keyof typeof routes] : undefined;
+  const inProfile = Object.hasOwn(routes, route);
+  const active = inProfile ? routes[route as keyof typeof routes] : undefined;
   useEffect(() => {
     const c = new AbortController();
     Promise.all([
       student<Profile>(email, "read", {}, c.signal),
-      active ? fetchProgress(c.signal) : undefined,
+      inProfile ? fetchProgress(c.signal) : undefined,
     ])
       .then(([data, course]) => {
         if (!c.signal.aborted) {
@@ -65,24 +67,7 @@ export function Student({
       pending.current?.abort();
       pending.current = null;
     };
-  }, [email, refresh, attempt, active, route]);
-  useEffect(() => {
-    if (!profile) return;
-    const media = window.matchMedia("(prefers-color-scheme: dark)");
-    const theme = profile.settings.theme;
-    function apply() {
-      document.documentElement.classList.toggle(
-        "study-dark",
-        theme === "dark" || (theme === "system" && media.matches),
-      );
-    }
-    apply();
-    media.addEventListener("change", apply);
-    return () => {
-      media.removeEventListener("change", apply);
-      document.documentElement.classList.remove("study-dark");
-    };
-  }, [profile]);
+  }, [email, refresh, attempt, inProfile, route]);
   const save: Save = async (action, body) => {
     if (pending.current) return false;
     const c = new AbortController();
@@ -120,15 +105,17 @@ export function Student({
           <a className="brand" href="#home">
             study<span>.</span>
           </a>
-          <a href="#home">{t.home}</a>
-          {Object.entries(routes)
-            .filter(([hash]) => hash !== "#studio")
-            .map(([hash, name]) => (
-              <a key={hash} href={hash} aria-current={route === hash ? "page" : undefined}>
-                {name}
-              </a>
-            ))}
-          <a href="/login/">{t.account}</a>
+          <div className="student-links">
+            <a href="#home">{t.home}</a>
+            {Object.entries(routes)
+              .filter(([hash]) => hash !== "#studio")
+              .map(([hash, name]) => (
+                <a key={hash} href={hash} aria-current={route === hash ? "page" : undefined}>
+                  {name}
+                </a>
+              ))}
+          </div>
+          <HeaderTools locale={locale} choose={choose} account={t.account} />
         </nav>
       </header>
       {error && (
@@ -178,11 +165,6 @@ export function Student({
               <History email={email} title={title} />
             ) : (
               <>
-                {import.meta.env.DEV && (
-                  <div className="student-row">
-                    <ReadingLanguage label={t.language} locale={locale} choose={choose} />
-                  </div>
-                )}
                 <Preferences initial={profile.settings} email={email} save={save} />
                 <Telegram email={email} />
                 <Privacy email={email} />

@@ -1,0 +1,1550 @@
+{
+  "print-line": {
+    "answer": 0,
+    "example": "fmt.Println(\"Go\", 2)",
+    "outputs": ["Go 2", "Go2"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Билет на экране начинается с простой операции — вывести текст. Программа на Go состоит из пакетов. Строка `package main` обозначает исполняемый пакет, а `func main()` указывает, с какой функции начать работу. Фигурные скобки ограничивают её тело. Код примера уже собран, меняйте сначала только строку внутри скобок.",
+        "how": "Через `import \"fmt\"` подключаем пакет для работы с текстом. В `fmt.Println(\"Зал\", 3)` точка выбирает функцию, а запятая отделяет два аргумента. Слова пишутся в двойных кавычках, число можно записать без них. Самих кавычек в выводе не будет. Между аргументами появится один пробел.",
+        "experiment": "Замените два аргумента одной строкой `\"Go2\"`. Теперь пробелу неоткуда взяться. Сравните результаты, затем напечатайте название зала и номер своего места двумя способами."
+      },
+      "en": {
+        "why": "To display a ticket on the screen, start by outputting some text. A Go program consists of packages. The line `package main` designates the executable package, and `func main()` specifies which function to start with. Curly braces delimit its body. The example code is already written; for now, change only the line inside the braces.",
+        "how": "We use `import \"fmt\"` to import the package for working with text. In `fmt.Println(\"Hall\", 3)`, the period specifies the function, and the comma separates the two arguments. Words are enclosed in double quotes, while numbers can be written without them. The quotes themselves will not appear in the output. A single space will appear between the arguments.",
+        "experiment": "Replace the two arguments with a single string, `\"Go2\"`. Now there's no way for a space to appear. Compare the results, then print the name of the hall and your seat number using both methods."
+      },
+      "es": {
+        "why": "Para mostrar el ticket en pantalla, empieza por mostrar el texto. Un programa en Go se compone de paquetes. La línea `package main` indica el paquete ejecutable, mientras que `func main()` especifica con qué función debe comenzar el programa. Las llaves delimitan el cuerpo de la función. El código de ejemplo ya está escrito; por ahora, modifica únicamente la línea que hay dentro de las llaves.",
+        "how": "Con `import \"fmt\"` importamos el paquete para trabajar con texto. En `fmt.Println(\"Hall\", 3)`, el punto indica la función y la coma separa los dos argumentos. Las palabras se escriben entre comillas dobles, mientras que el número se puede escribir sin ellas. Las comillas no aparecerán en la salida. Entre los argumentos aparecerá un espacio.",
+        "experiment": "Sustituye los dos argumentos por una sola cadena: `\"Go2\"`. Ahora ya no puede haber ningún espacio. Compara los resultados y, a continuación, escribe el nombre de la sala y el número de tu asiento de dos formas diferentes."
+      },
+      "pt-BR": {
+        "why": "Para exibir o bilhete na tela, comece exibindo o texto. Um programa em Go é composto por pacotes. A linha `package main` indica o pacote executável, enquanto `func main()` especifica a função pela qual o programa deve iniciar. As chaves delimitam o corpo da função. O código de exemplo já está escrito; altere, inicialmente, apenas a linha dentro das chaves.",
+        "how": "Com `import \"fmt\"`, importamos o pacote para trabalhar com texto. Em `fmt.Println(\"Hall\", 3)`, o ponto indica a função, e a vírgula separa os dois argumentos. As palavras são escritas entre aspas duplas; o número pode ser escrito sem elas. As próprias aspas não aparecerão na saída. Haverá um espaço entre os argumentos.",
+        "experiment": "Substitua os dois argumentos por uma única string `\"Go2\"`. Agora, não há mais espaço em branco. Compare os resultados e, em seguida, imprima o nome da sala e o número do seu assento de duas maneiras diferentes."
+      },
+      "de": {
+        "why": "Um das Ticket auf dem Bildschirm anzuzeigen, beginnen Sie mit der Ausgabe von Text. Ein Go-Programm besteht aus Paketen. Die Zeile `package main` kennzeichnet das ausführbare Paket, während `func main()` angibt, mit welcher Funktion das Programm gestartet werden soll. Die geschweiften Klammern begrenzen den Funktionskörper. Der Beispielcode ist bereits geschrieben; ändern Sie zunächst nur die Zeile innerhalb der Klammern.",
+        "how": "Mit `import \"fmt\"` binden wir das Paket für die Textverarbeitung ein. In `fmt.Println(\"Hall\", 3)` kennzeichnet der Punkt die Funktion, während das Komma die beiden Argumente voneinander trennt. Wörter werden in doppelte Anführungszeichen gesetzt, Zahlen können ohne diese angegeben werden. Die Anführungszeichen selbst erscheinen in der Ausgabe nicht. Zwischen den Argumenten erscheint ein Leerzeichen.",
+        "experiment": "Ersetze die beiden Argumente durch eine einzige Zeichenkette `\"Go2\"`. Jetzt kann das Leerzeichen gar nicht mehr vorkommen. Vergleiche die Ergebnisse und gib anschließend den Namen des Saals und deine Sitzplatznummer auf zwei verschiedene Arten aus."
+      },
+      "fr": {
+        "why": "Pour afficher un message à l'écran, commencez par afficher du texte. Un programme en Go est constitué de paquets. La ligne `package main` désigne le paquet exécutable, tandis que `func main()` indique par quelle fonction commencer l'exécution. Les accolades délimitent le corps de cette fonction. Le code d'exemple est déjà écrit ; pour l'instant, ne modifiez que la ligne située entre les accolades.",
+        "how": "Avec `import \"fmt\"`, on importe le module permettant de manipuler du texte. Dans `fmt.Println(\"Hall\", 3)`, le point désigne la fonction et la virgule sépare les deux arguments. Les mots sont placés entre guillemets doubles, tandis que le nombre peut être écrit sans guillemets. Les guillemets eux-mêmes n'apparaîtront pas dans le résultat. Un espace apparaîtra entre les arguments.",
+        "experiment": "Remplacez les deux arguments par une seule chaîne `\"Go2\"`. Il n'y a désormais plus d'espace. Comparez les résultats, puis affichez le nom de la salle et le numéro de votre place de deux manières différentes."
+      },
+      "zh-CN": {
+        "why": "要将票据显示在屏幕上，请先输出文本。Go语言程序由包组成。`package main` 表示可执行包，而 `func main()` 指定了从哪个函数开始运行。大括号界定了该函数的函数体。示例代码已经编写好了，起初只需修改大括号内的那行代码即可。",
+        "how": "通过 `import \"fmt\"` 导入用于处理文本的包。在 `fmt.Println(\"Hall\", 3)` 中，句点用于调用函数，逗号则用于分隔两个参数。单词需用双引号括起，而数字可以不加引号。输出时不会显示引号本身。参数之间会自动插入一个空格。",
+        "experiment": "将两个参数替换为一行字符串 `\"Go2\"`。现在就不可能出现空格了。比较结果，然后用两种方法打印出礼堂名称和你的座位号。"
+      }
+    }
+  },
+  "print-order": {
+    "answer": 1,
+    "example": "fmt.Print(\"A\")\nfmt.Println(\"B\")",
+    "outputs": ["A B", "AB"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Представьте курсор, который после каждой буквы смещается вправо. Вызов `Print` оставляет его на той же строке. Вызов `Println` после текста передвигает курсор на начало следующей. Между двумя отдельными вызовами пробел не добавляется. Вызов `fmt.Println()` без аргументов просто завершает текущую строку.",
+        "how": "Кавычки отмечают границы строки. Чтобы вывести саму кавычку, внутри строки напишите `\\\"`. Для одной обратной косой черты нужны две — `\\\\`. Например, `fmt.Println(\"A\\\\B\")` выводит путь с одной чертой. Последовательность `\\n` означает переход на новую строку. Считайте строки результата, а не строки кода.",
+        "experiment": "Поменяйте первый вызов на `Println`. Затем добавьте пустой вызов между двумя строками. Вы должны увидеть две буквы, разделённые ровно одной пустой строкой."
+      },
+      "en": {
+        "why": "Imagine a cursor that moves to the right after each letter. Calling `Print` leaves the cursor on the same line. Calling `Println` after the text moves the cursor to the beginning of the next line. No space is added between two separate calls. Calling `fmt.Println()` without arguments simply ends the current line.",
+        "how": "Double quotes delimit a string literal in Go. To print a quote character itself, write `\\\"` inside the string literal. To escape a single backslash, you need two backslashes—`\\\\`. For example, `fmt.Println(\"A\\\\B\")` prints a path with a single backslash. The sequence `\\n` indicates a newline. Count the lines in the output, not the lines of code.",
+        "experiment": "Replace the first call with `Println`. Then add an empty call between the two lines. You should see two letters separated by exactly one blank line."
+      },
+      "es": {
+        "why": "Imagina un cursor que, tras cada letra, se desplaza hacia la derecha. La llamada a `Print` lo mantiene en la misma línea. La llamada a `Println` tras el texto desplaza el cursor al principio de la siguiente línea. No se añade ningún espacio entre dos llamadas separadas. La llamada a `fmt.Println()` sin argumentos simplemente finaliza la línea actual.",
+        "how": "Las comillas dobles delimitan un literal de cadena en Go. Para mostrar la propia comilla, escribe `\\\"` dentro del literal de cadena. Para escribir una barra invertida, se necesitan dos: `\\\\`. Por ejemplo, `fmt.Println(\"A\\\\B\")` muestra una ruta con una sola barra. La secuencia `\\n` significa un salto a una nueva línea. Ten en cuenta las líneas del resultado, no las del código.",
+        "experiment": "Cambia la primera llamada por `Println`. A continuación, añade una llamada vacía entre las dos líneas. Deberías ver dos letras separadas exactamente por una línea en blanco."
+      },
+      "pt-BR": {
+        "why": "Imagine um cursor que se desloca para a direita após cada letra. A chamada `Print` mantém o cursor na mesma linha. A chamada `Println`, após o texto, move o cursor para o início da próxima linha. Não é adicionado espaço entre duas chamadas separadas. A chamada `fmt.Println()` sem argumentos simplesmente encerra a linha atual.",
+        "how": "As aspas duplas delimitam um literal de string no Go. Para exibir a própria aspa, escreva `\\\"` dentro do literal de string. Para representar uma barra invertida, são necessárias duas barras invertidas — `\\\\`. Por exemplo, `fmt.Println(\"A\\\\B\")` exibe um caminho com uma barra invertida. A sequência `\\n` significa que a saída passa para uma nova linha. Considere as linhas do resultado, e não as linhas do código.",
+        "experiment": "Substitua a primeira chamada por `Println`. Em seguida, insira uma chamada vazia entre as duas linhas. Você deverá ver duas letras, separadas exatamente por uma linha vazia."
+      },
+      "de": {
+        "why": "Stellen Sie sich einen Cursor vor, der sich nach jedem Buchstaben nach rechts verschiebt. Der Aufruf von `Print` belässt ihn in derselben Zeile. Der Aufruf von `Println` verschiebt den Cursor nach dem Text an den Anfang der nächsten Zeile. Zwischen zwei einzelnen Aufrufen wird kein Leerzeichen eingefügt. Der Aufruf von `fmt.Println()` ohne Argumente beendet lediglich die aktuelle Zeile.",
+        "how": "Doppelte Anführungszeichen begrenzen ein String-Literal in Go. Um das Anführungszeichen selbst auszugeben, schreiben Sie innerhalb des String-Literals `\\\"`. Für einen einzelnen Backslash sind zwei erforderlich – `\\\\`. Beispielsweise gibt `fmt.Println(\"A\\\\B\")` einen Pfad mit einem Backslash aus. Die Zeichenfolge `\\n` bedeutet einen Zeilenumbruch. Zählen Sie die Zeilen der Ausgabe, nicht die Zeilen des Codes.",
+        "experiment": "Ersetzen Sie den ersten Aufruf durch `Println`. Fügen Sie anschließend einen leeren Aufruf zwischen den beiden Zeilen ein. Sie sollten nun zwei Buchstaben sehen, die durch genau eine leere Zeile voneinander getrennt sind."
+      },
+      "fr": {
+        "why": "Imaginez un curseur qui se déplace vers la droite après chaque lettre. L'appel à `Print` le laisse sur la même ligne. L'appel à `Println` après le texte déplace le curseur au début de la ligne suivante. Aucun espace n'est ajouté entre deux appels distincts. L'appel à `fmt.Println()` sans argument termine simplement la ligne en cours.",
+        "how": "Les guillemets doubles délimitent une chaîne littérale en Go. Pour afficher le guillemet lui-même, écrivez `\\\"` à l'intérieur de la chaîne littérale. Pour obtenir une barre oblique inversée, il faut en écrire deux : `\\\\`. Par exemple, `fmt.Println(\"A\\\\B\")` affiche un chemin contenant une barre oblique. La séquence `\\n` signifie un saut de ligne. Comptez les lignes du résultat, et non celles du code.",
+        "experiment": "Remplacez le premier appel par `Println`. Ajoutez ensuite un appel vide entre les deux lignes. Vous devriez voir deux lettres séparées par exactement une ligne vide."
+      },
+      "zh-CN": {
+        "why": "设想一个光标，它在输入每个字母后都会向右移动。调用 `Print` 会使光标停留在同一行。在文本后调用 `Println` 会将光标移至下一行的开头。两个独立的调用之间不会添加空格。不带参数的 `fmt.Println()` 调用仅用于结束当前行。",
+        "how": "在 Go 语言中，双引号用于限定字符串字面量。若要输出引号本身，请在字符串字面量内部写入 `\\\"`。要输出单个反斜杠，需要使用两个反斜杠——`\\\\`。例如，`fmt.Println(\"A\\\\B\")` 会输出包含一个反斜杠的路径。字符序列 `\\n` 表示换行。请以结果中的行数为准，而非代码中的行数。",
+        "experiment": "将第一个调用替换为 `Println`。然后在两行之间添加一个空调用。你应该会看到两个字母，它们之间正好隔着一行空行。"
+      }
+    }
+  },
+  "declare": {
+    "answer": 0,
+    "example": "cards := 17\nsize := 5\nfmt.Println(cards/size, cards%size)",
+    "outputs": ["3 3", "3 2"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "В кассе меняется число свободных мест. Хранить его удобно в переменной. Запись `var free int` создаёт целое число с начальным значением 0. Запись `free := 12` сразу создаёт переменную со значением 12. Выберите один способ. Позже пишите `free = free - 1` — сначала читается старое значение, затем записывается новое.",
+        "how": "Разложим 17 открыток по 5 в конверт. Целочисленное деление `17 / 5` даёт 3 полных конверта, дробная часть отбрасывается к нулю. Остаток `17 % 5` равен 2. Проверка — `3*5 + 2 == 17`. Делить на ноль нельзя. Умножение, деление и остаток выполняются раньше сложения. В выражении `(a+b)/2` скобки нужны, чтобы сначала сложить оба числа.",
+        "experiment": "Проверьте 4, 5 и 6 открыток. Вы получите `0 4`, `1 0` и `1 1`. Теперь переведите 125 минут в часы и минуты. В заданиях число приходит в `Solve(n int) int` как параметр `n`. Вместо печати внутри функции верните вычисленное число через `return` — напечатает его готовая функция `main`."
+      },
+      "en": {
+        "why": "The number of available seats at the ticket counter changes. It’s convenient to store this value in a variable. The statement `var free int` creates an integer with an initial value of 0. The statement `free := 12` immediately creates a variable with a value of 12. Choose one method. Later, write `free = free - 1`—first, the old value is read, then the new value is written.",
+        "how": "Let’s put 17 postcards into envelopes, 5 per envelope. The integer division `17 / 5` yields 3 full envelopes; the fractional part is rounded down to zero. The remainder `17 % 5` is 2. Verification: `3*5 + 2 == 17`. You cannot divide by zero. Multiplication, division, and the remainder are performed before addition. In the expression `(a+b)/2`, parentheses are needed to add the two numbers first.",
+        "experiment": "Check postcards 4, 5, and 6. You’ll get `0 4`, `1 0`, and `1 1`. Now convert 125 minutes to hours and minutes. In the exercises, the number is passed to `Solve(n int) int` as the parameter `n`. Instead of printing inside the function, return the calculated number using `return`—the `main` function will print it for you."
+      },
+      "es": {
+        "why": "En la caja registradora cambia el número de plazas libres. Es conveniente guardarlo en una variable. La instrucción `var free int` crea un número entero con el valor inicial 0. La instrucción `free := 12` crea directamente una variable con el valor 12. Elige una de las dos formas. Más adelante, escribe `free = free - 1`: primero se lee el valor anterior y, a continuación, se escribe el nuevo.",
+        "how": "Repartamos las 17 postales de 5 en cada sobre. La división entera `17 / 5` da como resultado 3 sobres completos; la parte fraccionaria se redondea a cero. El resto `17 % 5` es igual a 2. Comprobación: `3*5 + 2 == 17`. No se puede dividir entre cero. La multiplicación, la división y el resto se realizan antes que la suma. En la expresión `(a+b)/2`, los paréntesis son necesarios para sumar primero ambos números.",
+        "experiment": "Comprueba las tarjetas 4, 5 y 6. Obtendrás `0 4`, `1 0` y `1 1`. Ahora convierte 125 minutos en horas y minutos. En los ejercicios, el número se pasa a `Solve(n int) int` como parámetro `n`. En lugar de imprimirlo dentro de la función, devuelve el número calculado mediante `return`: la función `main`, ya preparada, se encargará de imprimirlo."
+      },
+      "pt-BR": {
+        "why": "No caixa, o número de vagas disponíveis muda. É prático armazená-lo em uma variável. A instrução `var free int` cria um número inteiro com o valor inicial 0. A instrução `free := 12` cria imediatamente uma variável com o valor 12. Escolha uma das formas. Mais tarde, escreva `free = free - 1` — primeiro é lido o valor antigo e, em seguida, é gravado o novo.",
+        "how": "Vamos distribuir 17 cartões postais em grupos de 5 por envelope. A divisão inteira `17 / 5` resulta em 3 envelopes inteiros; a fração é desconsiderada e considerada zero. O resto `17 % 5` é igual a 2. Verificação — `3*5 + 2 == 17`. Não é permitido dividir por zero. A multiplicação, a divisão e o resto são realizados antes da soma. Na expressão `(a+b)/2`, os parênteses são necessários para somar primeiro os dois números.",
+        "experiment": "Verifique os cartões 4, 5 e 6. Você obterá `0 4`, `1 0` e `1 1`. Agora, converta 125 minutos em horas e minutos. Nas tarefas, o número é passado para `Solve(n int) int` como o parâmetro `n`. Em vez de imprimir dentro da função, retorne o número calculado usando `return` — a função `main` já pronta irá imprimi-lo."
+      },
+      "de": {
+        "why": "An der Kasse ändert sich die Anzahl der freien Plätze. Es ist praktisch, diesen Wert in einer Variablen zu speichern. Die Anweisung `var free int` erstellt eine Ganzzahl mit dem Anfangswert 0. Die Anweisung `free := 12` erstellt sofort eine Variable mit dem Wert 12. Wählen Sie eine der beiden Methoden aus. Schreiben Sie später `free = free - 1` – dabei wird zunächst der alte Wert gelesen und anschließend der neue Wert geschrieben.",
+        "how": "Verteilen wir die 17 Postkarten zu je 5 Stück auf die Umschläge. Die ganzzahlige Division `17 / 5` ergibt 3 volle Umschläge, der Bruchteil wird auf Null abgerundet. Der Rest `17 % 5` beträgt 2. Überprüfung: `3*5 + 2 == 17`. Durch 0 darf nicht geteilt werden. Multiplikation, Division und Restberechnung werden vor der Addition durchgeführt. Im Ausdruck `(a+b)/2` sind Klammern erforderlich, um zunächst beide Zahlen zu addieren.",
+        "experiment": "Überprüfen Sie die Postkarten 4, 5 und 6. Sie erhalten `0 4`, `1 0` und `1 1`. Rechnen Sie nun 125 Minuten in Stunden und Minuten um. In den Aufgaben wird die Zahl als Parameter `n` an `Solve(n int) int` übergeben. Anstatt innerhalb der Funktion auszugeben, geben Sie die berechnete Zahl über `return` zurück – die fertige Funktion `main` gibt sie dann aus."
+      },
+      "fr": {
+        "why": "Le nombre de places disponibles change à la caisse. Il est pratique de le stocker dans une variable. L'instruction `var free int` crée un entier dont la valeur initiale est 0. L'instruction `free := 12` crée directement une variable dont la valeur est 12. Choisissez l'une des deux méthodes. Plus tard, écrivez `free = free - 1` : l'ancienne valeur est d'abord lue, puis la nouvelle est écrite.",
+        "how": "Répartissons les 17 cartes postales par 5 dans chaque enveloppe. La division entière `17 / 5` donne 3 enveloppes entières, la fraction est négligée et considérée comme nulle. Le reste `17 % 5` est égal à 2. Vérification : `3*5 + 2 == 17`. On ne peut pas diviser par zéro. La multiplication, la division et le reste s'effectuent avant l'addition. Dans l'expression `(a+b)/2`, les parenthèses sont nécessaires pour additionner d'abord les deux nombres.",
+        "experiment": "Vérifiez les cartes 4, 5 et 6. Vous obtiendrez `0 4`, `1 0` et `1 1`. Convertissez maintenant 125 minutes en heures et minutes. Dans les exercices, le nombre est transmis à `Solve(n int) int` en tant que paramètre `n`. Au lieu d'afficher le résultat à l'intérieur de la fonction, renvoyez le nombre calculé via `return` : la fonction `main` s'en chargera de l'afficher."
+      },
+      "zh-CN": {
+        "why": "售票处中空余座位的数量会发生变化。将其保存在变量中比较方便。语句 `var free int` 会创建一个初始值为 0 的整数。语句 `free := 12` 则会直接创建一个值为 12 的变量。请选择其中一种方式。后续编写 `free = free - 1` 时，系统会先读取旧值，然后写入新值。",
+        "how": "将17张明信片每5张装进一个信封。整数除法 `17 / 5` 结果为3个完整的信封，小数部分舍去为零。余数 `17 % 5` 等于 2。验证——`3*5 + 2 == 17`。不能除以零。乘法、除法和余数运算优先于加法。在表达式 `(a+b)/2` 中，需要使用括号，以便先将两个数相加。",
+        "experiment": "请检查第4、5和6张明信片。你会得到 `0 4`、`1 0` 和 `1 1`。现在将 125 分钟转换为小时和分钟。在习题中，数字作为参数 `n` 传递给 `Solve(n int) int` 函数。不要在函数内部输出结果，而是通过 `return` 返回计算出的数值——现成的 `main` 函数会自动将其打印出来。"
+      }
+    }
+  },
+  "compare": {
+    "answer": 1,
+    "example": "age := 12\nfmt.Println(age >= 12 && age < 18)",
+    "outputs": ["true", "false"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Для детского тарифа важны сразу две границы. Сравнение даёт значение типа `bool`. Знаки `==` и `!=` означают равенство и неравенство. Один знак `=` записывает значение. Условие `age >= 12` включает день двенадцатилетия, а `age > 12` исключает его.",
+        "how": "Два требования соединяет `&&`, когда нужны оба сразу. Знак `||` допускает хотя бы одно. Для возраста за пределами тарифа подходит `age < 12 || age >= 18`. Проверка чётности — `n % 2 == 0`. Условие после `if` пишут перед открывающей скобкой, а `else` — на той же строке, что и закрывающая скобка предыдущей ветви.",
+        "experiment": "Составьте таблицу для возрастов 11, 12, 17 и 18. Отметьте результат каждого сравнения отдельно. Если функция возвращает строку, предусмотрите `return` для любого пути. Для объединения текста и числа используйте `fmt.Sprint(\"A\", n)`."
+      },
+      "en": {
+        "why": "For the children's rate, two age limits are important. The comparison returns a `bool` value. The operators `==` and `!=` denote equality and inequality, respectively. A single `=` operator assigns a value. The condition `age >= 12` includes the day a child turns 12, while `age > 12` excludes it.",
+        "how": "The `&&` operator combines two conditions when both must be true. The `||` operator allows for at least one of the conditions to be true. For ages outside the rate range, use `age < 12 || age >= 18`. To check for even numbers, use `n % 2 == 0`. The condition following `if` is written before the opening curly brace, and `else` is written on the same line as the closing curly brace of the previous branch.",
+        "experiment": "Create a table for the ages 11, 12, 17, and 18. Record the result of each comparison separately. If the function returns a string, include a `return` statement for each branch. To concatenate text and a number, use `fmt.Sprint(\"A\", n)`."
+      },
+      "es": {
+        "why": "En el caso de la tarifa infantil, hay dos límites que hay que tener en cuenta. La comparación devuelve un valor de tipo `bool`. Los operadores `==` y `!=` significan igualdad y desigualdad, respectivamente. Un solo signo `=` indica un valor. La condición `age >= 12` incluye el día en que se cumplen los doce años, mientras que `age > 12` lo excluye.",
+        "how": "El operador `&&` une dos condiciones cuando se requieren ambas a la vez. El operador `||` permite que se cumpla al menos una de las condiciones. Para las edades fuera de la tarifa, se utiliza `age < 12 || age >= 18`. La comprobación de paridad es `n % 2 == 0`. La condición tras `if` se escribe antes de la llave de apertura, y `else`, en la misma línea que la llave de cierre de la rama anterior.",
+        "experiment": "Elabora una tabla para las edades 11, 12, 17 y 18. Indica el resultado de cada comparación por separado. Si la función devuelve una cadena, incluye un `return` para cada caso. Para concatenar texto y un número, utiliza `fmt.Sprint(\"A\", n)`."
+      },
+      "pt-BR": {
+        "why": "Para a tarifa infantil, há dois limites importantes. A comparação retorna um valor do tipo `bool`. Os operadores `==` e `!=` significam igualdade e desigualdade, respectivamente. Um único operador `=` atribui um valor. A condição `age >= 12` inclui o dia em que se completam 12 anos, enquanto `age > 12` o exclui.",
+        "how": "O operador `&&` une duas condições quando ambas precisam ser satisfeitas simultaneamente. O operador `||` permite que pelo menos uma das condições seja verdadeira. Para idades fora da faixa da tarifa, usa-se `age < 12 || age >= 18`. A verificação de paridade é feita com `n % 2 == 0`. A condição após `if` é escrita antes da chave de abertura, e `else` — na mesma linha que a chave de fechamento do ramo anterior.",
+        "experiment": "Elabore uma tabela para as idades 11, 12, 17 e 18. Indique o resultado de cada comparação separadamente. Se a função retornar uma string, inclua um `return` para qualquer caso. Para concatenar texto e números, use `fmt.Sprint(\"A\", n)`."
+      },
+      "de": {
+        "why": "Für den Kindertarif sind gleich zwei Grenzwerte von Bedeutung. Der Vergleich liefert einen Wert vom Typ `bool`. Die Zeichen `==` und `!=` stehen für Gleichheit bzw. Ungleichheit. Ein einzelnes `=` dient zur Zuweisung eines Werts. Die Bedingung `age >= 12` schließt den Tag des zwölften Geburtstags ein, während `age > 12` ihn ausschließt.",
+        "how": "Zwei Bedingungen werden mit `&&` verknüpft, wenn beide gleichzeitig erfüllt sein müssen. Das Zeichen `||` lässt mindestens eine Bedingung zu. Für ein Alter außerhalb des Tarifbereichs eignet sich `age < 12 || age >= 18`. Die Überprüfung auf Geradheit lautet `n % 2 == 0`. Die Bedingung nach `if` wird vor der öffnenden geschweiften Klammer geschrieben, während `else` in derselben Zeile steht wie die schließende geschweifte Klammer des vorherigen Zweigs.",
+        "experiment": "Erstellen Sie eine Tabelle für die Altersstufen 11, 12, 17 und 18. Geben Sie das Ergebnis jedes Vergleichs separat an. Wenn die Funktion eine Zeichenkette zurückgibt, sehen Sie für jeden Fall ein `return` vor. Verwenden Sie zum Verknüpfen von Text und Zahlen `fmt.Sprint(\"A\", n)`."
+      },
+      "fr": {
+        "why": "Pour le tarif enfant, deux limites sont à prendre en compte. La comparaison renvoie une valeur de type `bool`. Les opérateurs `==` et `!=` signifient respectivement « égal à » et « différent de ». Un seul opérateur `=` permet d'attribuer une valeur. La condition `age >= 12` inclut le jour du douzième anniversaire, tandis que `age > 12` l'exclut.",
+        "how": "Le signe `&&` relie deux conditions lorsque les deux doivent être remplies simultanément. L'opérateur `||` permet qu'au moins l'une des deux conditions soit remplie. Pour un âge hors tarif, on utilise `age < 12 || age >= 18`. La vérification du caractère pair d'un nombre se fait avec `n % 2 == 0`. La condition après `if` s'écrit avant l'accolade ouvrante, et `else` sur la même ligne que l'accolade fermante de la branche précédente.",
+        "experiment": "Créez un tableau pour les âges 11, 12, 17 et 18. Indiquez le résultat de chaque comparaison séparément. Si la fonction renvoie une chaîne de caractères, prévoyez un `return` pour chaque cas. Pour concaténer du texte et un nombre, utilisez `fmt.Sprint(\"A\", n)`."
+      },
+      "zh-CN": {
+        "why": "对于儿童资费，有两个年龄界限都至关重要。比较运算的结果为 `bool` 类型。符号 `==` 和 `!=` 分别表示相等和不相等。单个 `=` 符号表示赋值。条件 `age >= 12` 包含年满12周岁的当天，而 `age > 12` 则不包含该天。",
+        "how": "当两个条件都需要同时满足时，使用 `&&` 进行连接。符号 `||` 表示至少满足其中一个条件。对于超出资费范围的年龄，可以使用 `age < 12 || age >= 18`。奇偶性检查为 `n % 2 == 0`。`if` 语句后的条件应写在左花括号之前，而 `else` 则应与前一分支的右花括号位于同一行。",
+        "experiment": "请制作一张包含11、12、17和18岁年龄的表格。请分别标注每次比较的结果。如果函数返回字符串，请为所有情况都添加`return`语句。要将文本和数字拼接在一起，请使用`fmt.Sprint(\"A\", n)`。"
+      }
+    }
+  },
+  "loop-sum": {
+    "answer": 0,
+    "example": "s := 0\nfor i := 1; i <= 3; i++ { s += i }\nfmt.Println(s)",
+    "outputs": ["3", "6"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Если сумма платежа зависит от номера дня, один и тот же расчёт удобно повторять. У цикла три части. Сначала `i := 1` создаёт счётчик. Перед каждым повтором проверяется `i <= n`. После тела `i++` увеличивает счётчик на один. При ложном первом условии тело не исполнится ни разу.",
+        "how": "Храните промежуточный ответ до начала цикла. Сумма начинается с нуля, произведение с единицы. Внутри `s += i` означает `s = s + i`. Для выборочного сложения поместите внутрь цикла `if`. Если уже есть коллекция, `for i, v := range values` выдаёт индекс и элемент. Замените ненужный индекс на `_`.",
+        "experiment": "Выпишите накопитель после каждого дня — 1, 3, 6. Замените `<=` на `<`. Исчезнет последний платёж. Затем поставьте верхнюю границу 0 и проверьте, почему возвращать ответ нужно после цикла."
+      },
+      "en": {
+        "why": "If the payment amount depends on the day of the month, it is convenient to repeat the same calculation. The loop has three parts. First, `i := 1` creates a counter. Before each iteration, `i <= n` is checked. After the body, `i++` increments the counter by one. If the first condition is false, the body will not be executed at all.",
+        "how": "Store the intermediate result until the loop begins. The sum starts at zero, and the product starts at one. Inside the loop, `s += i` means `s = s + i`. For selective addition, place the operation inside an `if` statement. If a collection already exists, `for i, v := range values` returns the index and the element. Replace the unnecessary index with `_`.",
+        "experiment": "Withdraw funds from the account after each day—1, 3, 6. Replace `<=` with `<`. The last payment will disappear. Then set the upper bound to 0 and check why the result must be returned after the loop."
+      },
+      "es": {
+        "why": "Si el importe del pago depende del número del día, resulta conveniente repetir el mismo cálculo. El ciclo consta de tres partes. En primer lugar, `i := 1` crea un contador. Antes de cada repetición, se comprueba que `i <= n`. Tras el cuerpo, `i++` incrementa el contador en uno. Si la primera condición es falsa, el cuerpo no se ejecutará ni una sola vez.",
+        "how": "Guarda el resultado provisional hasta el inicio del bucle. La suma empieza desde cero y el producto desde uno. Dentro de `s += i` significa `s = s + i`. Para realizar sumas selectivas, coloca un `if` dentro del bucle. Si ya existe una colección, `for i, v := range values` devuelve el índice y el elemento. Sustituye el índice que no necesites por `_`.",
+        "experiment": "Retira el importe de la cuenta cada día: 1, 3 y 6. Sustituye `<=` por `<`. Desaparecerá el último pago. A continuación, establece el límite superior en 0 y comprueba por qué hay que devolver la respuesta después del bucle."
+      },
+      "pt-BR": {
+        "why": "Se o valor do pagamento depender do número do dia, é conveniente repetir o mesmo cálculo. O ciclo tem três partes. Primeiro, `i := 1` cria um contador. Antes de cada repetição, verifica-se se `i <= n`. Após o corpo do ciclo, `i++` aumenta o contador em um. Se a primeira condição for falsa, o corpo do ciclo não será executado nenhuma vez.",
+        "how": "Guarde o resultado intermediário até o início do ciclo. A soma começa em zero, e o produto, em um. Dentro do ciclo, `s += i` significa `s = s + i`. Para realizar somas seletivas, coloque um `if` dentro do ciclo. Se já houver uma coleção, `for i, v := range values` retorna o índice e o elemento. Substitua o índice desnecessário por `_`.",
+        "experiment": "Extrava o saldo da conta após cada dia — 1, 3, 6. Substitua `<=` por `<`. O último pagamento desaparecerá. Em seguida, defina o limite superior como 0 e verifique por que é necessário retornar a resposta após o ciclo."
+      },
+      "de": {
+        "why": "Wenn der Zahlungsbetrag vom Tag der Zahlung abhängt, ist es praktisch, dieselbe Berechnung zu wiederholen. Der Zyklus besteht aus drei Teilen. Zunächst wird mit `i := 1` ein Zähler angelegt. Vor jeder Wiederholung wird geprüft, ob `i <= n` gilt. Nach dem Hauptteil erhöht `i++` den Zähler um eins. Ist die erste Bedingung falsch, wird der Hauptteil kein einziges Mal ausgeführt.",
+        "how": "Speichern Sie das Zwischenergebnis bis zum Beginn der Schleife. Die Summe beginnt bei Null, das Produkt bei Eins. Innerhalb von `s += i` bedeutet dies `s = s + i`. Für eine selektive Addition fügen Sie innerhalb der Schleife ein `if` ein. Wenn bereits eine Sammlung vorhanden ist, gibt `for i, v := range values` den Index und das Element aus. Ersetzen Sie den nicht benötigten Index durch `_`.",
+        "experiment": "Schreiben Sie das Speichermedium nach jedem Tag aus – 1, 3, 6. Ersetzen Sie `<=` durch `<`. Die letzte Zahlung verschwindet. Legen Sie anschließend die Obergrenze auf 0 fest und prüfen Sie, warum die Antwort erst nach der Schleife zurückgegeben werden muss."
+      },
+      "fr": {
+        "why": "Si le montant du paiement dépend du numéro du jour, il est pratique de répéter le même calcul. Le cycle comporte trois parties. Tout d'abord, `i := 1` crée un compteur. Avant chaque itération, on vérifie que `i <= n`. Après le corps, `i++` incrémente le compteur d'une unité. Si la première condition est fausse, le corps ne sera exécuté aucune fois.",
+        "how": "Conservez la réponse intermédiaire jusqu'au début de la boucle. La somme commence à zéro, le produit à un. À l'intérieur de `s += i`, cela signifie `s = s + i`. Pour effectuer une addition sélective, placez-la à l'intérieur d'une boucle `if`. S'il existe déjà une collection, `for i, v := range values` renvoie l'index et l'élément. Remplacez l'index inutile par `_`.",
+        "experiment": "Retirez le montant du compte après chaque jour — 1, 3, 6. Remplacez `<=` par `<`. Le dernier paiement disparaîtra. Fixez ensuite la limite supérieure à 0 et vérifiez pourquoi il faut renvoyer la réponse après la boucle."
+      },
+      "zh-CN": {
+        "why": "如果支付金额取决于当天序号，那么重复执行相同的计算会比较方便。该循环包含三个部分。首先，`i := 1` 创建了一个计数器。每次循环开始前都会检查 `i <= n`。循环体执行完毕后，`i++` 将计数器加一。如果第一个条件为假，则循环体将不会被执行任何一次。",
+        "how": "在循环开始前保存中间结果。求和从零开始，求积从一开始。在循环内部，`s += i` 表示 `s = s + i`。若需进行选择性加法，请在循环内部添加 `if` 语句。如果已有集合，`for i, v := range values` 会返回索引和元素。将不需要的索引替换为 `_`。",
+        "experiment": "在第1、3、6天分别提取存储器中的数据。将`<=`替换为`<`。最后一次支付将消失。然后将上限设为0，并检查为何需要在循环结束后返回结果。"
+      }
+    }
+  },
+  "double-value": {
+    "answer": 1,
+    "example": "twice := func(v int) int { return v * 2 }\nx := 4\ny := twice(x)\nfmt.Println(x, y)",
+    "outputs": ["4 8", "8 8"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Представьте функцию как отдельную операцию в чеке. Объявление `func twice(v int) int` задаёт имя, параметр и тип результата. Разместите функцию рядом с `main`, за пределами её скобок. В вызове `twice(x)` значение аргумента копируется в локальный параметр `v`. Внутри функции можно менять параметр без изменения исходного числа.",
+        "how": "Команда `return` завершает текущий вызов и отдаёт значение тому, кто вызвал функцию. Печать только показывает текст. В выражении `twice(twice(3))` сначала вычисляется внутренний вызов, затем его результат 6 передаётся наружу. Каждый вызов имеет собственный набор локальных переменных.",
+        "experiment": "Поменяйте присваивание на `x = twice(x)` и сравните с вариантом, где результат сохраняется в новой переменной."
+      },
+      "en": {
+        "why": "Think of a function as a separate operation in a calculation. The declaration `func twice(v int) int` specifies the name, the parameter, and the return type. Place the function next to `main`, outside its body. In the call `twice(x)`, the value of the argument is copied into the local parameter `v`. Inside the function, you can modify the parameter without changing the original number.",
+        "how": "The `return` statement terminates the current call and returns a value to the caller. Printing simply displays the text. In the expression `twice(twice(3))`, the inner call is evaluated first, and then its result, 6, is returned. Each call has its own set of local variables.",
+        "experiment": "Change the assignment to `x = twice(x)` and compare it to the version where the result is stored in a new variable."
+      },
+      "es": {
+        "why": "Imagina la función como una operación independiente en el cálculo de una compra. La declaración `func twice(v int) int` especifica el nombre, el parámetro y el tipo del resultado. Coloca la función junto a `main`, fuera de su cuerpo. En la llamada `twice(x)`, el valor del argumento se copia en el parámetro local `v`. Dentro de la función, puedes modificar el parámetro sin alterar el número original.",
+        "how": "El comando `return` finaliza la llamada actual y devuelve un valor a quien ha llamado a la función. La impresión solo muestra el texto. En la expresión `twice(twice(3))`, primero se evalúa la llamada interna y, a continuación, su resultado (6) se devuelve al exterior. Cada llamada tiene su propio conjunto de variables locales.",
+        "experiment": "Cambia la asignación a `x = twice(x)` y compárala con la variante en la que el resultado se almacena en una nueva variable."
+      },
+      "pt-BR": {
+        "why": "Pense na função como uma operação separada no cálculo de uma compra. A declaração `func twice(v int) int` define o nome, o parâmetro e o tipo do resultado. Coloque a função ao lado de `main`, fora do corpo dela. Na chamada `twice(x)`, o valor do argumento é copiado para o parâmetro local `v`. Dentro da função, é possível alterar o parâmetro sem modificar o número original.",
+        "how": "O comando `return` encerra a chamada atual e retorna um valor para quem chamou a função. A impressão apenas exibe o texto. Na expressão `twice(twice(3))`, primeiro é calculada a chamada interna e, em seguida, seu resultado, 6, é retornado. Cada chamada possui seu próprio conjunto de variáveis locais.",
+        "experiment": "Altere a atribuição para `x = twice(x)` e compare com a versão em que o resultado é armazenado em uma nova variável."
+      },
+      "de": {
+        "why": "Stellen Sie sich eine Funktion als einen eigenständigen Schritt bei der Berechnung eines Kaufs vor. Die Deklaration `func twice(v int) int` legt den Namen, den Parameter und den Typ des Ergebnisses fest. Platzieren Sie die Funktion neben `main`, jedoch außerhalb des main-Körpers. Beim Aufruf von `twice(x)` wird der Wert des Arguments in den lokalen Parameter `v` kopiert. Innerhalb der Funktion können Sie den Parameter ändern, ohne die ursprüngliche Zahl zu verändern.",
+        "how": "Der Befehl `return` beendet den aktuellen Aufruf und gibt einen Wert an den Aufrufer der Funktion zurück. Die Ausgabe zeigt lediglich den Text an. Im Ausdruck `twice(twice(3))` wird zunächst der innere Aufruf ausgewertet, anschließend wird dessen Ergebnis 6 nach außen übergeben. Jeder Aufruf verfügt über einen eigenen Satz lokaler Variablen.",
+        "experiment": "Ändern Sie die Zuweisung in `x = twice(x)` und vergleichen Sie das Ergebnis mit der Variante, bei der das Ergebnis in einer neuen Variablen gespeichert wird."
+      },
+      "fr": {
+        "why": "Considérez une fonction comme une opération distincte lors du calcul d'un achat. La déclaration `func twice(v int) int` définit le nom, le paramètre et le type du résultat. Placez la fonction à côté de `main`, en dehors de son corps. Dans l'appel `twice(x)`, la valeur de l'argument est copiée dans le paramètre local `v`. À l'intérieur de la fonction, vous pouvez modifier le paramètre sans changer le nombre d'origine.",
+        "how": "La commande `return` met fin à l'appel en cours et renvoie une valeur à celui qui a appelé la fonction. L'impression ne fait qu'afficher le texte. Dans l'expression `twice(twice(3))`, l'appel interne est d'abord évalué, puis son résultat, 6, est renvoyé vers l'extérieur. Chaque appel dispose de son propre ensemble de variables locales.",
+        "experiment": "Remplacez l'affectation par `x = twice(x)` et comparez avec la variante où le résultat est stocké dans une nouvelle variable."
+      },
+      "zh-CN": {
+        "why": "请将函数视为计算购买金额时的一项独立操作。声明 `func twice(v int) int` 指定了函数名、参数和返回类型。将该函数置于 `main` 函数附近，但不要放在其主体内。在调用 `twice(x)` 时，参数的值会被复制到局部参数 `v` 中。在函数内部，可以修改该参数，而不会改变原始数值。",
+        "how": "`return` 语句会结束当前的调用，并将值返回给调用该函数的一方。打印操作仅显示文本。在表达式 `twice(twice(3))` 中，首先计算内部调用，然后将其结果 6 传递到外部。每次调用都有自己的一组局部变量。",
+        "experiment": "将赋值改为 `x = twice(x)`，并将其与将结果存储到新变量中的情况进行比较。"
+      }
+    }
+  },
+  "safe-division": {
+    "answer": 0,
+    "example": "v, err := strconv.Atoi(\"4x\")\nfmt.Println(v, err != nil)",
+    "outputs": ["0 true", "4 false"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "У кассы можно получить сумму или сообщение о неверном вводе. В Go принято возвращать полезное значение и ошибку последним результатом. В записи `v, err := strconv.Atoi(text)` число и ошибка получают отдельные имена. Импортируйте `strconv`. Значение `nil` для ошибки означает успешную операцию.",
+        "how": "Сначала проверьте `if err != nil`, сообщите причину и завершите неудачную операцию. Ноль сам по себе допустим. Для калькулятора `strings.Fields(\"8 / 2\")` создаёт три части. Прежде чем читать индекс 2, проверьте длину. Вызов `strconv.ParseFloat(parts[0], 64)` возвращает число и ошибку. Делитель проверяйте после разбора числа.",
+        "experiment": "Сравните строки `\"0\"`, `\"4x\"` и `\"12\"`. Затем пройдите путь выражения `8 / 0`. Разбор обоих чисел успешен. Причина отказа относится к операции деления."
+      },
+      "en": {
+        "why": "At the cash register, you may receive either the amount or a message indicating an incorrect entry. In Go, it is customary to return the value first and the error last. In the statement `v, err := strconv.Atoi(text)`, the number and the error are assigned separate names. Import `strconv`. A `nil` value for the error indicates a successful operation.",
+        "how": "First, check `if err != nil`, report the reason, and terminate the failed operation. Zero is acceptable on its own. For the calculator, `strings.Fields(\"8 / 2\")` creates three parts. Before reading index 2, check the length. Calling `strconv.ParseFloat(parts[0], 64)` returns a number and an error. Check the divisor after parsing the number.",
+        "experiment": "Compare the strings `\"0\"`, `\"4x\"`, and `\"12\"`. Then evaluate the expression `8 / 0`. Both numbers were parsed successfully. The reason for the failure relates to the division operation."
+      },
+      "es": {
+        "why": "En la caja registradora se puede obtener una cantidad o un mensaje indicando que la entrada es incorrecta. En Go, lo habitual es devolver el valor útil y el error como último resultado. En la línea `v, err := strconv.Atoi(text)`, el número y el error reciben nombres distintos. Importa `strconv`. El valor `nil` para el error significa que la operación se ha realizado correctamente.",
+        "how": "Primero comprueba `if err != nil`, indica el motivo y finaliza la operación fallida. El cero en sí mismo es válido. Para la calculadora, `strings.Fields(\"8 / 2\")` crea tres partes. Antes de leer el índice 2, comprueba la longitud. La llamada a `strconv.ParseFloat(parts[0], 64)` devuelve un número y un error. Comprueba el divisor después de analizar el número.",
+        "experiment": "Compara las cadenas `\"0\"`, `\"4x\"` y `\"12\"`. A continuación, analiza la expresión `8 / 0`. El análisis de ambos números se ha realizado correctamente. El motivo del error está relacionado con la operación de división."
+      },
+      "pt-BR": {
+        "why": "Na caixa registradora, é possível obter o valor ou uma mensagem informando que a entrada está incorreta. No Go, é comum retornar o valor útil e o erro como o último resultado. Na linha de código `v, err := strconv.Atoi(text)`, o número e o erro recebem nomes distintos. Importe `strconv`. O valor `nil` para o erro significa que a operação foi bem-sucedida.",
+        "how": "Primeiro, verifique `if err != nil`, informe o motivo e encerre a operação com falha. O valor zero, por si só, é válido. Para a calculadora, `strings.Fields(\"8 / 2\")` cria três partes. Antes de ler o índice 2, verifique o comprimento. A chamada `strconv.ParseFloat(parts[0], 64)` retorna um número e um erro. Verifique o divisor após a análise do número.",
+        "experiment": "Compare as sequências `\"0\"`, `\"4x\"` e `\"12\"`. Em seguida, analise a expressão `8 / 0`. A análise de ambos os números foi bem-sucedida. O motivo da falha está relacionado à operação de divisão."
+      },
+      "de": {
+        "why": "An der Kasse erhält man entweder den Betrag oder eine Fehlermeldung wegen einer falschen Eingabe. In Go ist es üblich, den Wert und den Fehler als letztes Ergebnis zurückzugeben. In der Anweisung `v, err := strconv.Atoi(text)` erhalten die Zahl und der Fehler jeweils eigene Namen. Importieren Sie `strconv`. Der Wert `nil` für den Fehler bedeutet, dass die Operation erfolgreich war.",
+        "how": "Überprüfen Sie zunächst `if err != nil`, geben Sie den Grund an und brechen Sie den fehlgeschlagenen Vorgang ab. Der Wert Null ist an sich zulässig. Für den Rechner erzeugt `strings.Fields(\"8 / 2\")` drei Teile. Bevor Sie den Index 2 auslesen, überprüfen Sie die Länge. Der Aufruf `strconv.ParseFloat(parts[0], 64)` gibt eine Zahl und einen Fehler zurück. Überprüfen Sie den Divisor erst nach der Analyse der Zahl.",
+        "experiment": "Vergleichen Sie die Zeichenfolgen `\"0\"`, `\"4x\"` und `\"12\"`. Gehen Sie anschließend den Ausdruck `8 / 0` durch. Die Auswertung beider Zahlen ist erfolgreich. Der Grund für den Fehler liegt in der Division."
+      },
+      "fr": {
+        "why": "À la caisse, vous pouvez obtenir un montant ou un message indiquant une saisie incorrecte. En Go, il est d'usage de renvoyer la valeur utile, puis l'erreur en dernier. Dans l'instruction `v, err := strconv.Atoi(text)`, le nombre et l'erreur reçoivent des noms distincts. Importez `strconv`. Une valeur `nil` pour l'erreur signifie que l'opération a réussi.",
+        "how": "Commencez par vérifier `if err != nil`, indiquez la raison et mettez fin à l'opération qui a échoué. Le zéro est acceptable en soi. Pour la calculatrice, `strings.Fields(\"8 / 2\")` crée trois parties. Avant de lire l'index 2, vérifiez la longueur. L'appel `strconv.ParseFloat(parts[0], 64)` renvoie un nombre et une erreur. Vérifiez le diviseur après avoir analysé le nombre.",
+        "experiment": "Comparez les chaînes `\"0\"`, `\"4x\"` et `\"12\"`. Ensuite, suivez le chemin de l'expression `8 / 0`. L'analyse des deux nombres a réussi. La cause de l'échec est liée à l'opération de division."
+      },
+      "zh-CN": {
+        "why": "在收银台，可能会得到金额，也可能收到输入错误的提示。在 Go 语言中，通常会先返回有效值，最后返回错误。在 `v, err := strconv.Atoi(text)` 这行代码中，数字和错误被赋予了各自的变量名。请导入 `strconv` 包。错误值为 `nil` 表示操作成功。",
+        "how": "首先检查 `if err != nil`，报告原因并终止失败的操作。零本身是允许的。对于计算器而言，`strings.Fields(\"8 / 2\")` 会生成三个部分。在读取索引 2 之前，请先检查长度。调用 `strconv.ParseFloat(parts[0], 64)` 会返回一个数字和一个错误。请在解析数字之后再检查除数。",
+        "experiment": "比较字符串 `\"0\"`、`\"4x\"` 和 `\"12\"`。然后解析表达式 `8 / 0`。这两个数字的解析均成功。失败的原因与除法运算有关。"
+      }
+    }
+  },
+  "arrays-lab": {
+    "answer": 1,
+    "example": "a := [3]int{4, 8}\nb := a\nb[0]++\nfmt.Println(a[0], b[2])",
+    "outputs": ["5 0", "4 0"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "В `[3]int` длина входит в тип. Первая ячейка имеет индекс 0, последняя — 2. Незаданные числа равны нулю.",
+        "how": "Присваивание копирует массив. При обходе `for i, v := range a` переменная `v` тоже получает копию. Меняйте `a[i]`, чтобы записать результат.",
+        "experiment": "Поменяйте последнюю ячейку копии. Выведите оба массива целиком и найдите две отличающиеся позиции."
+      },
+      "en": {
+        "why": "In `[3]int`, the length is part of the type. The first element has an index of 0, and the last has an index of 2. Unspecified numbers are zero.",
+        "how": "Assignment copies the array. In the `for i, v := range a` loop, the variable `v` also receives a copy. Modify `a[i]` to store the result.",
+        "experiment": "Change the last cell in the copy. Print out both arrays in their entirety and find the two positions that differ."
+      },
+      "es": {
+        "why": "En `[3]int`, la longitud está implícita en el tipo. La primera celda tiene el índice 0 y la última, el 2. Los números no especificados son iguales a cero.",
+        "how": "La asignación copia el array. En el bucle `for i, v := range a`, la variable `v` también recibe una copia. Modifica `a[i]` para guardar el resultado.",
+        "experiment": "Cambia la última celda de la copia. Imprime ambos matrices completos y busca las dos posiciones que difieren."
+      },
+      "pt-BR": {
+        "why": "Em `[3]int`, o comprimento está implícito no tipo. A primeira célula tem índice 0, e a última, 2. Os números não especificados são iguais a zero.",
+        "how": "A atribuição copia o array. Ao percorrer `for i, v := range a`, a variável `v` também recebe uma cópia. Altere `a[i]` para gravar o resultado.",
+        "experiment": "Troque o último elemento da cópia. Exiba os dois arranjos na íntegra e identifique as duas posições diferentes."
+      },
+      "de": {
+        "why": "Bei `[3]int` ist die Länge im Typ enthalten. Das erste Element hat den Index 0, das letzte den Index 2. Nicht angegebene Zahlen sind gleich Null.",
+        "how": "Durch die Zuweisung wird das Array kopiert. Bei der Schleife `for i, v := range a` erhält die Variable `v` ebenfalls eine Kopie. Ändern Sie `a[i]`, um das Ergebnis zu speichern.",
+        "experiment": "Ändern Sie das letzte Element der Kopie. Geben Sie beide Arrays vollständig aus und suchen Sie die beiden Stellen, an denen sie sich unterscheiden."
+      },
+      "fr": {
+        "why": "Dans `[3]int`, la longueur est incluse dans le type. Le premier élément a l'indice 0, le dernier, 2. Les nombres non spécifiés sont égaux à zéro.",
+        "how": "L'affectation copie le tableau. Dans la boucle `for i, v := range a`, la variable `v` reçoit également une copie. Modifiez `a[i]` pour enregistrer le résultat.",
+        "experiment": "Modifiez la dernière cellule de la copie. Affichez les deux tableaux dans leur intégralité et identifiez les deux positions qui diffèrent."
+      },
+      "zh-CN": {
+        "why": "在 `[3]int` 中，长度包含在类型中。第一个单元格的索引为 0，最后一个为 2。未指定的数值均为零。",
+        "how": "赋值会复制数组。在执行 `for i, v := range a` 时，变量 `v` 也会获得一份副本。修改 `a[i]` 以保存结果。",
+        "experiment": "请交换副本中的最后一个单元格。将两个数组完整地输出，并找出两个不同的位置。"
+      }
+    }
+  },
+  "slices-lab": {
+    "answer": 0,
+    "example": "a := []int{2, 4, 6}\nb := a[1:2]\nb[0] = 9\nfmt.Println(a[1], len(b))",
+    "outputs": ["9 1", "4 2"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Запись `a[1:2]` берёт элемент с индексом 1. Правая граница исключена. У среза своя длина, но ячейки пока общие.",
+        "how": "Функция `append` возвращает новый срез. Сохраните его. Если ёмкости `cap(b)` мало, Go скопирует элементы в другой массив.",
+        "experiment": "Сравните `b := a[1:2:2]` и исходный вариант. Добавьте число через `b = append(b, 7)`. В каком случае изменится `a[2]`?"
+      },
+      "en": {
+        "why": "The expression `a[1:2]` selects the element at index 1. The right boundary is excluded. The slice has its own length, but the cells are still shared for now.",
+        "how": "The `append` function returns a new slice. Save it. If `cap(b)` is too small, Go will copy the elements to another array.",
+        "experiment": "Compare `b := a[1:2:2]` with the original version. Add a number using `b = append(b, 7)`. In which case will `a[2]` change?"
+      },
+      "es": {
+        "why": "La expresión `a[1:2]` toma el elemento con índice 1. Se excluye el límite derecho. El subconjunto tiene su propia longitud, pero las celdas siguen siendo las mismas por ahora.",
+        "how": "La función `append` devuelve una nueva parte del array. Guárdala. Si la capacidad `cap(b)` no es suficiente, Go copiará los elementos a otro array.",
+        "experiment": "Compara `b := a[1:2:2]` con la versión original. Añade un número mediante `b = append(b, 7)`. ¿En qué caso cambiará el valor de `a[2]`?"
+      },
+      "pt-BR": {
+        "why": "A expressão `a[1:2]` seleciona o elemento com índice 1. O limite direito é excluído. O trecho tem seu próprio comprimento, mas as células ainda são as mesmas.",
+        "how": "A função `append` retorna uma nova fatia. Salve-a. Se a capacidade de `cap(b)` for insuficiente, o Go copiará os elementos para outro array.",
+        "experiment": "Compare `b := a[1:2:2]` com a versão original. Adicione um número usando `b = append(b, 7)`. Em qual dos casos `a[2]` será alterado?"
+      },
+      "de": {
+        "why": "Die Schreibweise `a[1:2]` greift auf das Element mit dem Index 1 zu. Die rechte Grenze wird nicht berücksichtigt. Der Ausschnitt hat eine eigene Länge, aber die Zellen sind vorerst noch dieselben.",
+        "how": "Die Funktion `append` gibt einen neuen Ausschnitt zurück. Speichern Sie diesen. Wenn die Kapazität von `cap(b)` nicht ausreicht, kopiert Go die Elemente in ein anderes Array.",
+        "experiment": "Vergleichen Sie `b := a[1:2:2]` mit der ursprünglichen Variante. Fügen Sie mit `b = append(b, 7)` eine Zahl hinzu. In welchem Fall ändert sich `a[2]`?"
+      },
+      "fr": {
+        "why": "L'expression `a[1:2]` récupère l'élément à l'indice 1. La limite droite est exclue. La tranche a sa propre longueur, mais les cellules sont pour l'instant communes.",
+        "how": "La fonction `append` renvoie un nouveau segment. Enregistrez-le. Si la capacité `cap(b)` est insuffisante, Go copiera les éléments dans un autre tableau.",
+        "experiment": "Comparez `b := a[1:2:2]` et la version d'origine. Ajoutez un nombre à l'aide de `b = append(b, 7)`. Dans quel cas la valeur de `a[2]` changera-t-elle ?"
+      },
+      "zh-CN": {
+        "why": "表达式 `a[1:2]` 获取索引为 1 的元素。右边界不包含在内。该子序列有自己的长度，但单元格目前仍是共用的。",
+        "how": "`append` 函数会返回一个新的切片。请将其保存下来。如果 `cap(b)` 的容量不足，Go 会将元素复制到另一个数组中。",
+        "experiment": "比较 `b := a[1:2:2]` 与原始版本。通过 `b = append(b, 7)` 添加一个数字。在什么情况下 `a[2]` 会发生变化？"
+      }
+    }
+  },
+  "maps-lab": {
+    "answer": 1,
+    "example": "m := map[string]int{\"x\": 0}\nv, ok := m[\"y\"]\nfmt.Println(v, ok)",
+    "outputs": ["0 false", "0 true"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Словарь связывает ключ со значением. У отсутствующего ключа чтение даёт нулевое значение типа. Второй результат отличает пропуск от записанного нуля.",
+        "how": "Создайте словарь через `make(map[string]int)` перед первой записью. Счётчик `m[k]++` начнёт с нуля, если ключ новый.",
+        "experiment": "Прочитайте ключ `\"x\"` до и после `delete(m, \"x\")`. Какой из двух результатов изменился?"
+      },
+      "en": {
+        "why": "In Go, the map data structure associates a key with a value. If the key does not exist, the result of the read operation is the default value for the corresponding type—for example, 0 for integers. The second result indicates whether the key itself exists, even if its value is 0.",
+        "how": "Create a dictionary using `make(map[string]int)` before the first write. The counter `m[k]++` will start at zero if the key is new.",
+        "experiment": "Read the key `\"x\"` before and after `delete(m, \"x\")`. Which of the two results has changed?"
+      },
+      "es": {
+        "why": "En Go, la estructura de datos «map» asocia una clave con un valor. Si no existe la clave, el resultado de la lectura es igual al valor inicial del tipo correspondiente, por ejemplo, 0 para los números enteros. El segundo resultado indica si existe la clave, incluso si su valor es 0.",
+        "how": "Crea un diccionario mediante `make(map[string]int)` antes de la primera entrada. El contador `m[k]++` comenzará desde cero si la clave es nueva.",
+        "experiment": "Lee la clave `\"x\"` antes y después de `delete(m, \"x\")`. ¿Cuál de los dos resultados ha cambiado?"
+      },
+      "pt-BR": {
+        "why": "No Go, a estrutura de dados map associa uma chave a um valor. Se a chave não existir, o resultado da leitura será igual ao valor inicial do tipo correspondente, por exemplo, 0 para números inteiros. O segundo resultado indica se a própria chave existe, mesmo que seu valor seja 0.",
+        "how": "Crie um dicionário usando `make(map[string]int)` antes da primeira gravação. O contador `m[k]++` começará do zero se a chave for nova.",
+        "experiment": "Leia a chave `\"x\"` antes e depois de `delete(m, \"x\")`. Qual dos dois resultados mudou?"
+      },
+      "de": {
+        "why": "In Go verknüpft die Datenstruktur „map“ einen Schlüssel mit einem Wert. Ist kein Schlüssel vorhanden, entspricht das Leseergebnis dem Anfangswert des entsprechenden Typs, beispielsweise 0 bei Ganzzahlen. Das zweite Ergebnis gibt an, ob der Schlüssel selbst vorhanden ist, auch wenn sein Wert 0 ist.",
+        "how": "Erstellen Sie vor dem ersten Eintrag ein Wörterbuch mit `make(map[string]int)`. Der Zähler `m[k]++` beginnt bei Null, wenn der Schlüssel neu ist.",
+        "experiment": "Lesen Sie den Schlüssel `\"x\"` vor und nach `delete(m, \"x\")`. Welches der beiden Ergebnisse hat sich geändert?"
+      },
+      "fr": {
+        "why": "En Go, la structure de données « map » associe une clé à une valeur. Si la clé n'existe pas, le résultat de la lecture est égal à la valeur par défaut du type correspondant, par exemple 0 pour les entiers. Le deuxième résultat indique si la clé elle-même existe, même si sa valeur est égale à 0.",
+        "how": "Créez un dictionnaire à l'aide de `make(map[string]int)` avant la première insertion. Le compteur `m[k]++` commencera à zéro si la clé est nouvelle.",
+        "experiment": "Lisez la clé `\"x\"` avant et après `delete(m, \"x\")`. Lequel des deux résultats a changé ?"
+      },
+      "zh-CN": {
+        "why": "在 Go 语言中，map 数据结构将键与值关联起来。如果不存在该键，读取结果即为相应类型的初始值，例如整数的初始值为 0。第二个结果则表示该键是否存在，即使其值为 0 也是如此。",
+        "how": "在首次写入之前，通过 `make(map[string]int)` 创建一个映射。如果键是新的，计数器 `m[k]++` 将从零开始。",
+        "experiment": "请比较 `delete(m, \"x\")` 操作前后 `\"x\"` 键的值。这两个结果中，哪个发生了变化？"
+      }
+    }
+  },
+  "strings-lab": {
+    "answer": 0,
+    "example": "s := \"Я!\"\nfmt.Println(len(s), len([]rune(s)))",
+    "outputs": ["2 2", "3 2"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "В UTF-8 одной букве может понадобиться несколько байтов. Функция `len` для строки считает байты, а преобразование `[]rune` даёт последовательность кодовых точек.",
+        "how": "Цикл `for i, r := range s` отдаёт смещение в байтах и руну. Чтобы напечатать сам знак, используйте `string(r)`.",
+        "experiment": "Замените `\"Я!\"` на `\"A!\"`. Сравните индексы восклицательного знака."
+      },
+      "en": {
+        "why": "In UTF-8, a single character may take up several bytes. The `len` function for a string counts the number of bytes, while the `[]rune` conversion returns a sequence of code points.",
+        "how": "The `for i, r := range s` loop returns an offset in bytes and a run. To print the character itself, use `string(r)`.",
+        "experiment": "Replace `\"Я!\"` with `\"A!\"`. Compare the indices of the exclamation marks."
+      },
+      "es": {
+        "why": "En UTF-8, una letra puede ocupar varios bytes. La función `len` para una cadena cuenta los bytes, mientras que la conversión `[]rune` devuelve una secuencia de puntos de código.",
+        "how": "El bucle `for i, r := range s` devuelve el desplazamiento en bytes y el runo. Para imprimir el carácter en sí, utiliza `string(r)`.",
+        "experiment": "Sustituye `\"Я!\"` por `\"A!\"`. Compara los índices del signo de exclamación."
+      },
+      "pt-BR": {
+        "why": "No UTF-8, uma letra pode ocupar vários bytes. A função `len` para uma string conta os bytes, enquanto a conversão `[]rune` retorna uma sequência de pontos de código.",
+        "how": "O ciclo `for i, r := range s` retorna o deslocamento em bytes e o run. Para imprimir o próprio caractere, use `string(r)`.",
+        "experiment": "Substitua `\"Я!\"` por `\"A!\"`. Compare os índices do ponto de exclamação."
+      },
+      "de": {
+        "why": "In UTF-8 kann ein Buchstabe mehrere Bytes beanspruchen. Die Funktion `len` für eine Zeichenkette zählt die Bytes, während die Umwandlung `[]rune` eine Folge von Codepunkten liefert.",
+        "how": "Die Schleife `for i, r := range s` liefert den Offset in Byte und das Run. Um das Zeichen selbst auszugeben, verwenden Sie `string(r)`.",
+        "experiment": "Ersetze `\"Я!\"` durch `\"A!\"`. Vergleiche die Indizes der Ausrufezeichen."
+      },
+      "fr": {
+        "why": "En UTF-8, une lettre peut occuper plusieurs octets. La fonction `len` appliquée à une chaîne compte les octets, tandis que la conversion `[]rune` renvoie une séquence de points de code.",
+        "how": "La boucle `for i, r := range s` renvoie un décalage en octets et une rune. Pour afficher le caractère lui-même, utilisez `string(r)`.",
+        "experiment": "Remplacez `\"Я!\"` par `\"A!\"`. Comparez les indices du point d'exclamation."
+      },
+      "zh-CN": {
+        "why": "在 UTF-8 中，一个字母可能需要占用多个字节。字符串的 `len` 函数会统计字节数，而 `[]rune` 转换会返回一个编码点序列。",
+        "how": "循环 `for i, r := range s` 返回以字节为单位的偏移量和字符。要输出该字符本身，请使用 `string(r)`。",
+        "experiment": "将 `\"Я!\"` 替换为 `\"A!\"`。比较感叹号的索引。"
+      }
+    }
+  },
+  "pointers-lab": {
+    "answer": 1,
+    "example": "a, b := 2, 7\np := &a\n*p++\np = &b\nfmt.Println(a, *p)",
+    "outputs": ["3 7", "2 8"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Выражение `&a` даёт адрес. Переменная `p` хранит адрес, а `*p` обозначает значение по этому адресу.",
+        "how": "Операция `(*p)++` меняет число. Присваивание `p = &b` меняет адрес для следующих операций. Перед разыменованием проверьте, что указатель не равен `nil`.",
+        "experiment": "Перенесите увеличение после смены адреса. Нарисуйте стрелку от указателя к числу, которое изменится."
+      },
+      "en": {
+        "why": "The expression `&a` returns an address. The variable `p` stores the address, and `*p` refers to the value at that address.",
+        "how": "The `(*p)++` operation modifies the number. The assignment `p = &b` changes the address for subsequent operations. Before dereferencing, check that the pointer is not `nil`.",
+        "experiment": "Update the number after you change your address. Draw an arrow from the pointer to the number that will change."
+      },
+      "es": {
+        "why": "La expresión `&a` devuelve una dirección. La variable `p` almacena esa dirección, mientras que `*p` representa el valor en esa dirección.",
+        "how": "La operación `(*p)++` modifica el número. La asignación `p = &b` cambia la dirección para las operaciones siguientes. Antes de desreferenciar, comprueba que el puntero no sea `nil`.",
+        "experiment": "Traslada el aumento tras el cambio de dirección. Dibuja una flecha desde el indicador hasta el número que vaya a cambiar."
+      },
+      "pt-BR": {
+        "why": "A expressão `&a` retorna um endereço. A variável `p` armazena esse endereço, e `*p` representa o valor nesse endereço.",
+        "how": "A operação `(*p)++` altera o número. A atribuição `p = &b` altera o endereço para as operações seguintes. Antes de desreferenciar, verifique se o ponteiro não é igual a `nil`.",
+        "experiment": "Transfira o aumento após a mudança de endereço. Desenhe uma seta do indicador até o número que será alterado."
+      },
+      "de": {
+        "why": "Der Ausdruck `&a` liefert eine Adresse. Die Variable `p` speichert diese Adresse, und `*p` bezeichnet den Wert an dieser Adresse.",
+        "how": "Die Operation `(*p)++` ändert den Wert der Zahl. Die Zuweisung `p = &b` ändert die Adresse für die folgenden Operationen. Überprüfen Sie vor der Entreferenzierung, ob der Zeiger nicht gleich `nil` ist.",
+        "experiment": "Übertrage die Vergrößerung nach der Adressänderung. Zeichne einen Pfeil vom Zeiger zu der Zahl, die sich ändern wird."
+      },
+      "fr": {
+        "why": "L'expression `&a` renvoie une adresse. La variable `p` stocke cette adresse, tandis que `*p` désigne la valeur située à cette adresse.",
+        "how": "L'opération `(*p)++` modifie le nombre. L'affectation `p = &b` modifie l'adresse pour les opérations suivantes. Avant de déréférencer, vérifiez que le pointeur n'est pas égal à `nil`.",
+        "experiment": "Reportez l'augmentation après le changement d'adresse. Tracez une flèche partant du repère vers le chiffre qui va changer."
+      },
+      "zh-CN": {
+        "why": "表达式 `&a` 返回一个地址。变量 `p` 存储该地址，而 `*p` 表示该地址处的值。",
+        "how": "运算符 `(*p)++` 会改变该数值。赋值语句 `p = &b` 会改变后续操作所引用的地址。在解引用之前，请先检查指针是否不为 `nil`。",
+        "experiment": "地址变更后，请将放大图移至新位置。从指针处画一条箭头指向将发生变化的数字。"
+      }
+    }
+  },
+  "contacts-lab": {
+    "answer": 0,
+    "example": "m := map[string]string{\"A\": \"01\"}\nif _, ok := m[\"B\"]; !ok { m[\"B\"] = m[\"A\"] }\nfmt.Println(len(m))",
+    "outputs": ["1", "2"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Телефон храните строкой, иначе потеряется ведущий ноль. Разберите команды по строкам через `strings.Split` и проверьте число полей перед обращением по индексу.",
+        "how": "При переименовании сначала убедитесь, что исходное имя существует, а новое свободно. Только потом копируйте номер и удаляйте старый ключ.",
+        "experiment": "Добавьте занятое имя `\"B\"` с другим номером. Проверьте оба номера после попытки записи."
+      },
+      "en": {
+        "why": "Store the phone number as a string; otherwise, the leading zero will be lost. Split the commands into strings using `strings.Split` and check the number of fields before accessing them by index.",
+        "how": "When renaming, first make sure the original name exists and that the new name is available. Only then should you copy the number and delete the old key.",
+        "experiment": "Add the already-taken name `\"B\"` with a different number. Check both numbers after attempting to save."
+      },
+      "es": {
+        "why": "Guarda el número de teléfono en una cadena; de lo contrario, se perderá el cero inicial. Divide los comandos en cadenas mediante `strings.Split` y comprueba el número de campos antes de acceder al índice.",
+        "how": "Al cambiar el nombre, asegúrate primero de que el nombre original existe y de que el nuevo está disponible. Solo entonces copia el número y elimina la clave antigua.",
+        "experiment": "Añade el nombre ya utilizado `\"B\"` con otro número. Comprueba ambos números después de intentar guardar los datos."
+      },
+      "pt-BR": {
+        "why": "Mantenha o número de telefone em uma string; caso contrário, o zero inicial será perdido. Divida os comandos em linhas usando `strings.Split` e verifique o número de campos antes de acessar por índice.",
+        "how": "Ao renomear, certifique-se primeiro de que o nome original existe e que o novo está disponível. Só então copie o número e exclua a chave antiga.",
+        "experiment": "Adicione o nome já em uso `\"B\"` com um número diferente. Verifique os dois números após tentar gravar."
+      },
+      "de": {
+        "why": "Speichern Sie die Telefonnummer als Zeichenkette, da sonst die führende Null verloren geht. Zerlegen Sie die Befehle mit `strings.Split` in einzelne Zeilen und überprüfen Sie die Anzahl der Felder, bevor Sie den Index verwenden.",
+        "how": "Vergewissern Sie sich beim Umbenennen zunächst, dass der ursprüngliche Name existiert und der neue Name noch frei ist. Erst dann kopieren Sie die Nummer und löschen den alten Schlüssel.",
+        "experiment": "Fügen Sie den bereits belegten Namen `\"B\"` mit einer anderen Nummer hinzu. Überprüfen Sie beide Nummern, nachdem Sie versucht haben, den Eintrag zu speichern."
+      },
+      "fr": {
+        "why": "Conservez le numéro de téléphone sous forme de chaîne de caractères, sinon le zéro initial sera perdu. Décomposez les commandes ligne par ligne à l'aide de `strings.Split` et vérifiez le nombre de champs avant d'accéder à l'index.",
+        "how": "Avant de renommer une clé, assurez-vous d'abord que le nom d'origine existe et que le nouveau nom n'est pas déjà utilisé. Ce n'est qu'ensuite que vous pourrez copier le numéro et supprimer l'ancienne clé.",
+        "experiment": "Ajoutez le nom déjà utilisé `\"B\"` avec un autre numéro. Vérifiez les deux numéros après avoir tenté l'enregistrement."
+      },
+      "zh-CN": {
+        "why": "请将电话号码按行存储，否则会丢失前导零。使用 `strings.Split` 将命令按行拆分，并在通过索引访问之前检查字段数量。",
+        "how": "重命名时，请先确认原始名称是否存在，且新名称是否可用。只有确认无误后，才复制编号并删除旧密钥。",
+        "experiment": "请为已占用的名称 `\"B\"` 添加另一个编号。尝试写入后，请检查这两个编号。"
+      }
+    }
+  },
+  "structs-lab": {
+    "answer": 0,
+    "example": "type Item struct { Price, Qty int }\nx := Item{Price: 5}\nfmt.Println(x.Price * x.Qty)",
+    "outputs": ["5", "0"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Структура объединяет связанные поля. В литерале с именами полей можно пропустить количество, тогда для `int` оно равно нулю.",
+        "how": "Выбирайте поле через точку. При обходе среза структур записывайте новое количество через `items[i].Qty`, чтобы обновить сам элемент.",
+        "experiment": "Создайте копию заказа и задайте ей количество 3. Сравните суммы двух заказов."
+      },
+      "en": {
+        "why": "A structure combines related fields. In a literal containing field names, the quantity can be omitted; in that case, for `int`, it is zero.",
+        "how": "Select a field via a point. When iterating through the structure's slices, write the new quantity to `items[i].Qty` to update the element itself.",
+        "experiment": "Create a copy of the order and set the quantity to 3. Compare the totals of the two orders."
+      },
+      "es": {
+        "why": "La estructura agrupa campos relacionados. En el literal con los nombres de los campos se puede omitir el número; en ese caso, para `int` es igual a cero.",
+        "how": "Selecciona el campo a través del punto. Al recorrer la estructura, introduce la nueva cantidad mediante `items[i].Qty` para actualizar el propio elemento.",
+        "experiment": "Crea una copia del pedido y asignale una cantidad de 3. Compara los importes de los dos pedidos."
+      },
+      "pt-BR": {
+        "why": "A estrutura agrupa campos relacionados. No literal com os nomes dos campos, é possível omitir o tipo de dado; nesse caso, para `int`, ele é igual a zero.",
+        "how": "Selecione o campo por meio do ponto. Ao percorrer as estruturas, registre a nova quantidade por meio de `items[i].Qty` para atualizar o próprio elemento.",
+        "experiment": "Crie uma cópia do pedido e defina a quantidade como 3. Compare os valores dos dois pedidos."
+      },
+      "de": {
+        "why": "Eine Struktur fasst zusammenhängende Felder zusammen. In einem Literal mit Feldnamen kann die Anzahl weggelassen werden; im Fall von `int` entspricht sie dann Null.",
+        "how": "Wählen Sie das Feld über den Punkt aus. Wenn Sie die Struktur durchlaufen, schreiben Sie die neue Menge über `items[i].Qty`, um das Element selbst zu aktualisieren.",
+        "experiment": "Erstellen Sie eine Kopie der Bestellung und geben Sie dafür die Menge 3 an. Vergleichen Sie die Beträge der beiden Bestellungen."
+      },
+      "fr": {
+        "why": "Une structure regroupe des champs liés entre eux. Dans un littéral contenant les noms des champs, on peut omettre le type ; dans ce cas, pour `int`, il est considéré comme nul.",
+        "how": "Sélectionnez le champ via le point. Lors de la traversée des structures, enregistrez la nouvelle quantité via `items[i].Qty` afin de mettre à jour l'élément lui-même.",
+        "experiment": "Créez une copie de la commande et attribuez-lui la quantité 3. Comparez les montants des deux commandes."
+      },
+      "zh-CN": {
+        "why": "结构体将相关字段组合在一起。在包含字段名的字面量中，可以省略类型，此时对于 `int` 类型，其值默认为零。",
+        "how": "请通过点选择字段。在遍历结构的切片时，请通过 `items[i].Qty` 写入新的数量，以更新该元素本身。",
+        "experiment": "创建该订单的副本，并将数量设为3。比较这两个订单的金额。"
+      }
+    }
+  },
+  "methods-lab": {
+    "answer": 1,
+    "example": "type Score int\ns := Score(5)\nt := s\nt += 2\nfmt.Println(s, t)",
+    "outputs": ["5 7", "7 7"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Метод похож на функцию с дополнительным параметром перед именем. В `func (s Score) Total() int` получатель `s` содержит копию.",
+        "how": "Для изменения исходного счёта объявите `func (s *Score) Add(n int)` рядом с `main`. В теле можно записать `*s += Score(n)`.",
+        "experiment": "Сравните изменение копии с вызовом `s.Add(2)`. Сначала предскажите значение исходного счёта."
+      },
+      "en": {
+        "why": "The method is similar to a function with an additional parameter before the name. In `func (s Score) Total() int`, the receiver `s` contains a copy.",
+        "how": "To modify the initial score, declare `func (s *Score) Add(n int)` next to `main`. In the body, you can write `*s += Score(n)`.",
+        "experiment": "Compare the change to the copy with the call to `s.Add(2)`. First, predict the value of the original count."
+      },
+      "es": {
+        "why": "El método es similar a una función con un parámetro adicional delante del nombre. En `func (s Score) Total() int`, el receptor `s` contiene una copia.",
+        "how": "Para modificar la variable inicial, declara `func (s *Score) Add(n int)` junto a `main`. En el cuerpo de la función puedes escribir `*s += Score(n)`.",
+        "experiment": "Compara el cambio en la copia con la llamada a `s.Add(2)`. Primero, predice el valor de la cuenta inicial."
+      },
+      "pt-BR": {
+        "why": "O método é semelhante a uma função com um parâmetro adicional antes do nome. Em `func (s Score) Total() int`, o parâmetro `s` contém uma cópia.",
+        "how": "Para alterar a variável inicial, declare `func (s *Score) Add(n int)` ao lado de `main`. No corpo da função, você pode escrever `*s += Score(n)`.",
+        "experiment": "Compare a alteração na cópia com a chamada `s.Add(2)`. Primeiro, tente adivinhar o valor da contagem inicial."
+      },
+      "de": {
+        "why": "Die Methode ähnelt einer Funktion mit einem zusätzlichen Parameter vor dem Namen. In `func (s Score) Total() int` enthält der Empfänger `s` eine Kopie.",
+        "how": "Um den Ausgangswert zu ändern, deklarieren Sie `func (s *Score) Add(n int)` neben `main`. Im Funktionskörper können Sie `*s += Score(n)` schreiben.",
+        "experiment": "Vergleichen Sie die Änderung der Kopie mit dem Aufruf von `s.Add(2)`. Schätzen Sie zunächst den Wert des ursprünglichen Zählers."
+      },
+      "fr": {
+        "why": "Cette méthode s'apparente à une fonction comportant un paramètre supplémentaire placé avant le nom. Dans `func (s Score) Total() int`, le paramètre `s` contient une copie.",
+        "how": "Pour modifier la variable initiale, déclarez `func (s *Score) Add(n int)` à côté de `main`. Dans le corps de la fonction, vous pouvez écrire `*s += Score(n)`.",
+        "experiment": "Comparez cette modification de la copie à l'appel `s.Add(2)`. Commencez par deviner la valeur initiale du compteur."
+      },
+      "zh-CN": {
+        "why": "该方法类似于在函数名前添加额外参数的函数。在 `func (s Score) Total() int` 中，接收参数 `s` 包含一个副本。",
+        "how": "若要修改初始计分，请在 `main` 旁边声明 `func (s *Score) Add(n int)`。在函数体内可以写成 `*s += Score(n)`。",
+        "experiment": "请将该副本的变化与调用 `s.Add(2)` 进行比较。首先预测初始计数器的值。"
+      }
+    }
+  },
+  "interfaces-lab": {
+    "answer": 0,
+    "example": "var r interface{ Len() int } = strings.NewReader(\"abc\")\nfmt.Println(r.Len())",
+    "outputs": ["3", "0"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Интерфейс перечисляет доступные методы. Тип подходит автоматически, когда имена, параметры и результаты совпадают.",
+        "how": "Указатель на читатель строк имеет метод `Len() int`. Через интерфейс можно вызвать только перечисленные в нём методы.",
+        "experiment": "Подставьте `bytes.NewBufferString(\"abcd\")` из пакета `bytes`. Объясните, почему вызов не изменился."
+      },
+      "en": {
+        "why": "An interface in Go defines a set of methods. A type automatically implements an interface if it has all the interface's methods with matching names, parameters, and return types.",
+        "how": "A row reader pointer has a `Len() int` method. Only the methods listed in the interface can be called through it.",
+        "experiment": "Substitute `bytes.NewBufferString(\"abcd\")` from the `bytes` package. Explain why the call hasn't changed."
+      },
+      "es": {
+        "why": "En Go, una interfaz define un conjunto de métodos. Un tipo implementa automáticamente una interfaz si cuenta con todos los métodos de dicha interfaz con los mismos nombres, parámetros y tipos de valores de retorno.",
+        "how": "El puntero al lector de líneas dispone del método `Len() int`. A través de la interfaz solo se pueden invocar los métodos que en ella se enumeran.",
+        "experiment": "Sustituye `bytes.NewBufferString(\"abcd\")` del paquete `bytes`. Explica por qué la llamada no ha cambiado."
+      },
+      "pt-BR": {
+        "why": "Em Go, uma interface define um conjunto de métodos. Um tipo implementa automaticamente uma interface se possuir todos os métodos da interface com nomes, parâmetros e tipos de valores de retorno idênticos.",
+        "how": "O ponteiro para o leitor de linhas possui o método `Len() int`. Através da interface, só é possível chamar os métodos nela listados.",
+        "experiment": "Substitua por `bytes.NewBufferString(\"abcd\")`, do pacote `bytes`. Explique por que a chamada não mudou."
+      },
+      "de": {
+        "why": "Eine Schnittstelle in Go definiert eine Reihe von Methoden. Ein Typ implementiert die Schnittstelle automatisch, wenn er über alle Methoden der Schnittstelle verfügt, deren Namen, Parameter und Rückgabetypen mit denen der Schnittstelle übereinstimmen.",
+        "how": "Der Zeiger auf den Zeilenleser verfügt über die Methode `Len() int`. Über die Schnittstelle können nur die darin aufgeführten Methoden aufgerufen werden.",
+        "experiment": "Ersetzen Sie `bytes.NewBufferString(\"abcd\")` aus dem Paket `bytes`. Erläutern Sie, warum sich der Aufruf nicht geändert hat."
+      },
+      "fr": {
+        "why": "En Go, une interface définit un ensemble de méthodes. Un type implémente automatiquement une interface s'il dispose de toutes les méthodes de celle-ci, dont les noms, les paramètres et les types de valeurs de retour correspondent exactement.",
+        "how": "Le pointeur vers le lecteur de lignes dispose de la méthode `Len() int`. Seules les méthodes répertoriées dans l'interface peuvent être appelées via celle-ci.",
+        "experiment": "Remplacez par `bytes.NewBufferString(\"abcd\")` issu du package `bytes`. Expliquez pourquoi l'appel n'a pas changé."
+      },
+      "zh-CN": {
+        "why": "在 Go 语言中，接口定义了一组方法。如果某个类型包含接口中所有名称、参数和返回类型完全一致的方法，则该类型会自动实现该接口。",
+        "how": "行读取器指针具有 `Len() int` 方法。通过接口只能调用其中列出的方法。",
+        "experiment": "请将 `bytes.NewBufferString(\"abcd\")` 替换为来自 `bytes` 包的代码。请解释为什么调用方式没有改变。"
+      }
+    }
+  },
+  "errors-lab": {
+    "answer": 1,
+    "example": "e := errors.New(\"stop\")\nerr := fmt.Errorf(\"read: %w\", e)\nfmt.Println(errors.Is(err, e))",
+    "outputs": ["false", "true"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Значение `nil` в результате типа `error` означает успех по соглашению Go. При ошибке сначала обработайте её, затем решайте, можно ли использовать остальные результаты.",
+        "how": "Пакет `errors` ищет исходную ошибку через `errors.Is`. Формат `%w` в `fmt.Errorf` сохраняет связь с причиной.",
+        "experiment": "Замените `%w` на `%v`. Выведите текст ошибки и результат проверки причины по отдельности."
+      },
+      "en": {
+        "why": "A `nil` value in an `error`-type result indicates success according to the Go convention. If an error occurs, handle it first, then determine whether the remaining results can be used.",
+        "how": "The `errors` package traces the root cause of an error using `errors.Is`. The `%w` format in `fmt.Errorf` preserves the link to the cause.",
+        "experiment": "Replace `%w` with `%v`. Display the error message and the result of the cause check separately."
+      },
+      "es": {
+        "why": "El valor `nil` en un resultado de tipo `error` significa «éxito», según la convención de Go. Si se produce un error, primero gestionalo y, a continuación, decide si se pueden utilizar los resultados restantes.",
+        "how": "El paquete `errors` busca el error original mediante `errors.Is`. El formato `%w` en `fmt.Errorf` mantiene la relación con la causa.",
+        "experiment": "Sustituye `%w` por `%v`. Muestra el texto del error y el resultado de la comprobación de la causa por separado."
+      },
+      "pt-BR": {
+        "why": "O valor `nil` em um resultado do tipo `error` significa sucesso, de acordo com as convenções do Go. Em caso de erro, trate-o primeiro e, em seguida, decida se é possível utilizar os demais resultados.",
+        "how": "O pacote `errors` localiza o erro original por meio de `errors.Is`. O formato `%w` em `fmt.Errorf` mantém a ligação com a causa.",
+        "experiment": "Substitua `%w` por `%v`. Exiba o texto da mensagem de erro e o resultado da verificação da causa separadamente."
+      },
+      "de": {
+        "why": "Der Wert `nil` im Ergebnis vom Typ `error` bedeutet gemäß der Go-Konvention, dass der Vorgang erfolgreich war. Bei einem Fehler sollten Sie diesen zunächst behandeln und anschließend entscheiden, ob die übrigen Ergebnisse verwendet werden können.",
+        "how": "Das Paket `errors` ermittelt den ursprünglichen Fehler über `errors.Is`. Das Format `%w` in `fmt.Errorf` stellt den Bezug zur Ursache her.",
+        "experiment": "Ersetzen Sie `%w` durch `%v`. Geben Sie den Fehlertext und das Ergebnis der Ursachenprüfung getrennt aus."
+      },
+      "fr": {
+        "why": "Selon les conventions du langage Go, la valeur `nil` dans un résultat de type `error` signifie que l'opération a réussi. En cas d'erreur, traitez-la d'abord, puis déterminez s'il est possible d'utiliser les autres résultats.",
+        "how": "Le module `errors` recherche l'erreur d'origine via `errors.Is`. Le format `%w` dans `fmt.Errorf` permet de conserver un lien avec la cause.",
+        "experiment": "Remplacez `%w` par `%v`. Affichez séparément le message d'erreur et le résultat de la vérification de la cause."
+      },
+      "zh-CN": {
+        "why": "根据 Go 规范，`error` 类型的结果为 `nil` 表示操作成功。若发生错误，请先处理该错误，然后再决定是否可以使用其余结果。",
+        "how": "`errors` 包通过 `errors.Is` 查找原始错误。`fmt.Errorf` 中的 `%w` 格式可保留与错误原因的关联。",
+        "experiment": "将 `%w` 替换为 `%v`。分别输出错误信息和原因检查结果。"
+      }
+    }
+  },
+  "packages-lab": {
+    "answer": 0,
+    "example": "n, err := strconv.Atoi(\"08\")\nfmt.Println(n+1, err == nil)",
+    "outputs": ["081 true", "9 true"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Файл объявляет пакет в первой строке. Добавьте `import \"strconv\"` перед функциями. Имя после точки с заглавной буквы доступно из другого пакета.",
+        "how": "Функция `strconv.Atoi` читает десятичное целое, а `strconv.Itoa` превращает его обратно в строку. Перед сложением проверьте ошибку.",
+        "experiment": "Передайте `\"8x\"` и добавьте ветку ошибки. Убедитесь, что сложение не выполняется."
+      },
+      "en": {
+        "why": "The file declares the package in the first line. Add `import \"strconv\"` before the functions. A name that starts with a capital letter after the period is available from another package.",
+        "how": "The `strconv.Atoi` function reads a decimal integer, and `strconv.Itoa` converts it back to a string. Check for errors before performing the addition.",
+        "experiment": "Pass `\"8x\"` and add an error branch. Make sure the addition is not performed."
+      },
+      "es": {
+        "why": "El archivo declara el paquete en la primera línea. Añade `import \"strconv\"` antes de las funciones. El nombre que aparece después del punto, con mayúscula inicial, pertenece a otro paquete.",
+        "how": "La función `strconv.Atoi` lee un número entero decimal, mientras que `strconv.Itoa` lo vuelve a convertir en una cadena. Comprueba si hay algún error antes de realizar la suma.",
+        "experiment": "Introduce `\"8x\"` y añade la rama de error. Asegúrate de que no se realice la suma."
+      },
+      "pt-BR": {
+        "why": "O arquivo declara o pacote na primeira linha. Adicione `import \"strconv\"` antes das funções. O nome após o ponto, com a primeira letra maiúscula, está disponível em outro pacote.",
+        "how": "A função `strconv.Atoi` lê um número inteiro decimal, enquanto `strconv.Itoa` o converte de volta em uma string. Verifique se há erros antes de somar.",
+        "experiment": "Passe `\"8x\"` e adicione o ramo de erro. Certifique-se de que a soma não seja executada."
+      },
+      "de": {
+        "why": "In der ersten Zeile der Datei wird das Paket deklariert. Fügen Sie vor den Funktionen `import \"strconv\"` ein. Der Name nach dem Punkt, der mit einem Großbuchstaben beginnt, ist aus einem anderen Paket verfügbar.",
+        "how": "Die Funktion `strconv.Atoi` liest eine dezimale Ganzzahl ein, während `strconv.Itoa` diese wieder in eine Zeichenkette umwandelt. Überprüfen Sie vor der Addition, ob ein Fehler vorliegt.",
+        "experiment": "Geben Sie `\"8x\"` ein und fügen Sie einen Fehlerzweig hinzu. Stellen Sie sicher, dass keine Addition durchgeführt wird."
+      },
+      "fr": {
+        "why": "Le fichier déclare le module dans la première ligne. Ajoutez `import \"strconv\"` avant les fonctions. Le nom qui suit le point, commençant par une majuscule, provient d'un autre module.",
+        "how": "La fonction `strconv.Atoi` lit un entier décimal, tandis que `strconv.Itoa` le reconvertit en chaîne de caractères. Vérifiez s'il y a une erreur avant d'effectuer l'addition.",
+        "experiment": "Transmettez `\"8x\"` et ajoutez la branche d'erreur. Assurez-vous que l'addition ne soit pas effectuée."
+      },
+      "zh-CN": {
+        "why": "该文件在第一行声明了包。请在函数前添加 `import \"strconv\"`。点号后大写开头的名称可从其他包中访问。",
+        "how": "函数 `strconv.Atoi` 读取十进制整数，而 `strconv.Itoa` 将其转换回字符串。在进行加法运算之前，请检查是否有错误。",
+        "experiment": "传递 `\"8x\"` 并添加错误分支。请确保不会进行加法运算。"
+      }
+    }
+  },
+  "generics-lab": {
+    "answer": 1,
+    "example": "a := int64(4)\nfmt.Println(max(a, 7))",
+    "outputs": ["7", "4"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Параметр типа в квадратных скобках позволяет описать один алгоритм для нескольких типов. Ограничение указывает допустимые операции.",
+        "how": "В `func First[T any](s []T) T` компилятор выводит тип из среза. Для пустого среза обращение к `s[0]` опасно. Заранее определите поведение.",
+        "experiment": "Замените 7 на 3 и выведите тип результата через `fmt.Printf(\"%T\", max(a, 3))`. Как влияет на него тип переменной `a`?"
+      },
+      "en": {
+        "why": "A type parameter enclosed in square brackets allows you to define a single algorithm for multiple types. The restriction specifies the allowed operations.",
+        "how": "In `func First[T any](s []T) T`, the compiler infers the type from the slice. For an empty slice, accessing `s[0]` is dangerous. Define the behavior in advance.",
+        "experiment": "Replace 7 with 3 and print the result's type using `fmt.Printf(\"%T\", max(a, 3))`. How does the type of variable `a` affect this?"
+      },
+      "es": {
+        "why": "El parámetro de tipo entre corchetes permite describir un único algoritmo para varios tipos. La restricción especifica las operaciones permitidas.",
+        "how": "En `func First[T any](s []T) T`, el compilador deduce el tipo a partir de la sección. En el caso de una sección vacía, acceder a `s[0]` es peligroso. Define el comportamiento de antemano.",
+        "experiment": "Sustituye el 7 por un 3 y muestra el tipo del resultado mediante `fmt.Printf(\"%T\", max(a, 3))`. ¿Cómo influye en él el tipo de la variable `a`?"
+      },
+      "pt-BR": {
+        "why": "O parâmetro de tipo entre colchetes permite descrever um único algoritmo para vários tipos. A restrição indica as operações permitidas.",
+        "how": "Na função `func First[T any](s []T) T`, o compilador deduz o tipo a partir da fatia. No caso de uma fatia vazia, acessar `s[0]` é perigoso. Defina o comportamento antecipadamente.",
+        "experiment": "Substitua 7 por 3 e exiba o tipo do resultado usando `fmt.Printf(\"%T\", max(a, 3))`. Como o tipo da variável `a` influencia esse resultado?"
+      },
+      "de": {
+        "why": "Mit einem Typenparameter in eckigen Klammern lässt sich ein Algorithmus für mehrere Typen beschreiben. Die Einschränkung gibt die zulässigen Operationen an.",
+        "how": "In `func First[T any](s []T) T` leitet der Compiler den Typ aus der Schnittmenge ab. Bei einer leeren Schnittmenge ist der Zugriff auf `s[0]` gefährlich. Legen Sie das Verhalten im Voraus fest.",
+        "experiment": "Ersetze 7 durch 3 und gib den Typ des Ergebnisses mit `fmt.Printf(\"%T\", max(a, 3))` aus. Wie wirkt sich der Typ der Variablen `a` darauf aus?"
+      },
+      "fr": {
+        "why": "Le paramètre de type entre crochets permet de définir un seul algorithme pour plusieurs types. La restriction précise les opérations autorisées.",
+        "how": "Dans `func First[T any](s []T) T`, le compilateur déduit le type à partir de la tranche. Pour une tranche vide, l'accès à `s[0]` est dangereux. Définissez le comportement à l'avance.",
+        "experiment": "Remplacez 7 par 3 et affichez le type du résultat à l'aide de `fmt.Printf(\"%T\", max(a, 3))`. Comment le type de la variable `a` influence-t-il ce résultat ?"
+      },
+      "zh-CN": {
+        "why": "方括号中的类型参数可用于为多种类型定义一个算法。限制条件指定了允许的操作。",
+        "how": "在 `func First[T any](s []T) T` 中，编译器会从切片中推导出类型。对于空切片，访问 `s[0]` 存在风险。请预先定义其行为。",
+        "experiment": "将7替换为3，并通过`fmt.Printf(\"%T\", max(a, 3))`输出结果的类型。变量`a`的类型对其有何影响？"
+      }
+    }
+  },
+  "files-lab": {
+    "answer": 0,
+    "example": "r := strings.NewReader(\"go\\ngo\")\ns := bufio.NewScanner(r)\nn := 0\nfor s.Scan() { n++ }\nfmt.Println(n, s.Err() == nil)",
+    "outputs": ["1 true", "2 true"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Читатель позволяет обработать файл и строку одним циклом. После успешного `os.Open` поставьте `defer f.Close()`. Отложенный вызов сработает при выходе из функции.",
+        "how": "Сканер по умолчанию читает строки. Внутри цикла получите текст через `s.Text()`, а после цикла проверьте `s.Err()`. Последняя строка может быть без перевода строки.",
+        "experiment": "Поменяйте данные на `\"gogo\"`. Сравните число строк с числом вхождений `\"go\"`."
+      },
+      "en": {
+        "why": "The reader allows you to process a file and a string in a single loop. After a successful `os.Open`, add `defer f.Close()`. The deferred call will execute when the function exits.",
+        "how": "The scanner reads lines by default. Inside the loop, retrieve the text using `s.Text()`, and after the loop, check `s.Err()`. The last line may not have a line break.",
+        "experiment": "Replace the data with `\"gogo\"`. Compare the number of lines with the number of occurrences of `\"go\"`."
+      },
+      "es": {
+        "why": "El lector permite procesar un archivo y una cadena en un solo bucle. Tras ejecutar con éxito `os.Open`, añade `defer f.Close()`. La llamada diferida se ejecutará al salir de la función.",
+        "how": "El escáner lee las líneas de forma predeterminada. Dentro del bucle, obtén el texto mediante `s.Text()` y, una vez finalizado el bucle, comprueba `s.Err()`. Es posible que la última línea no incluya un salto de línea.",
+        "experiment": "Cambia los datos por `\"gogo\"`. Compara el número de líneas con el número de veces que aparece `\"go\"`."
+      },
+      "pt-BR": {
+        "why": "O leitor permite processar um arquivo e uma linha em um único ciclo. Após a chamada bem-sucedida de `os.Open`, insira `defer f.Close()`. A chamada adiada será executada ao sair da função.",
+        "how": "O scanner, por padrão, lê as linhas. Dentro do ciclo, obtenha o texto por meio de `s.Text()` e, após o ciclo, verifique `s.Err()`. A última linha pode não ter quebra de linha.",
+        "experiment": "Substitua os dados por `\"gogo\"`. Compare o número de linhas com o número de ocorrências de `\"go\"`."
+      },
+      "de": {
+        "why": "Mit dem Reader lassen sich Dateien und Zeichenfolgen in einem einzigen Durchlauf verarbeiten. Fügen Sie nach einem erfolgreichen `os.Open` den Befehl `defer f.Close()` ein. Der verzögerte Aufruf wird beim Verlassen der Funktion ausgeführt.",
+        "how": "Der Scanner liest standardmäßig Zeilen ein. Rufen Sie innerhalb der Schleife den Text über `s.Text()` ab und überprüfen Sie nach der Schleife `s.Err()`. Die letzte Zeile enthält möglicherweise kein Zeilenumbruchzeichen.",
+        "experiment": "Ändern Sie die Daten in `\"gogo\"`. Vergleichen Sie die Anzahl der Zeilen mit der Anzahl der Vorkommen von `\"go\"`."
+      },
+      "fr": {
+        "why": "Le lecteur permet de traiter un fichier et une chaîne en un seul cycle. Une fois l'appel `os.Open` réussi, ajoutez `defer f.Close()`. L'appel différé s'exécutera à la sortie de la fonction.",
+        "how": "Par défaut, le scanner lit les lignes. À l'intérieur de la boucle, récupérez le texte via `s.Text()`, puis, à la fin de la boucle, vérifiez `s.Err()`. La dernière ligne peut ne pas comporter de saut de ligne.",
+        "experiment": "Remplacez les données par `\"gogo\"`. Comparez le nombre de lignes au nombre d'occurrences de `\"go\"`."
+      },
+      "zh-CN": {
+        "why": "该读取器允许在单个循环中处理文件和字符串。在成功调用 `os.Open` 后，请添加 `defer f.Close()`。该延迟调用将在退出函数时生效。",
+        "how": "扫描器默认读取行。在循环内部，通过 `s.Text()` 获取文本，循环结束后检查 `s.Err()`。最后一行可能没有换行符。",
+        "experiment": "将数据改为 `\"gogo\"`。比较行数与 `\"go\"` 的出现次数。"
+      }
+    }
+  },
+  "json-lab": {
+    "answer": 1,
+    "example": "type Row struct { N int }\nr := Row{N: 3}\nerr := json.Unmarshal([]byte(\"{}\"), &r)\nfmt.Println(r.N, err == nil)",
+    "outputs": ["3 true", "0 true"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Подключите `encoding/json`. При декодировании JSON библиотека записывает значения в экспортируемые поля структуры через указатель.",
+        "how": "Передайте `&r` и проверьте ошибку до чтения полей. Отсутствующий ключ оставит старое значение поля. Для новой записи начинайте с пустой структуры.",
+        "experiment": "Сравните пустой объект и явное поле с нулём. В каком случае исчезнет тройка?"
+      },
+      "en": {
+        "why": "Import the `encoding/json` package. When decoding JSON, the library writes values to the structure's exported fields via a pointer.",
+        "how": "Pass `&r` and check for errors before reading the fields. If a key is missing, the field will retain its old value. To create a new record, start with an empty structure.",
+        "experiment": "Compare an empty object and an explicit field set to zero. In which case will the number 3 disappear?"
+      },
+      "es": {
+        "why": "Importa el paquete `encoding/json`. Al decodificar JSON, la biblioteca escribe los valores en los campos exportados de la estructura a través de un puntero.",
+        "how": "Pasa `&r` y comprueba el error antes de leer los campos. Si falta una clave, se mantendrá el valor anterior del campo. Para crear un nuevo registro, empieza con una estructura vacía.",
+        "experiment": "Compara un objeto vacío con un campo explícito con valor cero. ¿En qué caso desaparecerá el tres?"
+      },
+      "pt-BR": {
+        "why": "Importe o pacote `encoding/json`. Ao decodificar JSON, a biblioteca grava os valores nos campos exportados da estrutura por meio de um ponteiro.",
+        "how": "Passe `&r` e verifique se há erros antes de ler os campos. Se a chave estiver ausente, o valor antigo do campo será mantido. Para um novo registro, comece com uma estrutura vazia.",
+        "experiment": "Compare um objeto vazio e um campo explicitamente definido como zero. Em qual dos casos o número 3 desaparecerá?"
+      },
+      "de": {
+        "why": "Importieren Sie das Paket `encoding/json`. Beim Dekodieren von JSON schreibt die Bibliothek die Werte über einen Zeiger in die exportierten Felder der Struktur.",
+        "how": "Übergeben Sie `&r` und überprüfen Sie den Fehler, bevor Sie die Felder auslesen. Fehlt der Schlüssel, bleibt der alte Wert des Feldes erhalten. Beginnen Sie für einen neuen Eintrag mit einer leeren Struktur.",
+        "experiment": "Vergleichen Sie ein leeres Objekt mit einem explizit auf Null gesetzten Feld. In welchem Fall verschwindet die Drei?"
+      },
+      "fr": {
+        "why": "Importez le package `encoding/json`. Lors du décodage du JSON, la bibliothèque écrit les valeurs dans les champs exportés de la structure via un pointeur.",
+        "how": "Transmettez `&r` et vérifiez l'erreur avant de lire les champs. Si la clé est manquante, l'ancienne valeur du champ sera conservée. Pour créer un nouvel enregistrement, commencez avec une structure vide.",
+        "experiment": "Comparez un objet vide et un champ explicitement défini à zéro. Dans quel cas le nombre 3 disparaîtra-t-il ?"
+      },
+      "zh-CN": {
+        "why": "导入 `encoding/json` 包。在解码 JSON 时，该库会通过指针将值写入结构体的导出字段中。",
+        "how": "传递 `&r`，并在读取字段前检查错误。如果缺少键，字段将保留旧值。对于新记录，请从空结构开始。",
+        "experiment": "请比较一个空对象和一个显式设为零的字段。在什么情况下“3”会消失？"
+      }
+    }
+  },
+  "time-lab": {
+    "answer": 0,
+    "example": "d := 95 * time.Second\nfmt.Println(int(d/time.Minute), d%time.Minute)",
+    "outputs": ["1 35s", "1 95s"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Момент `time.Time` обозначает точку на шкале. Разность `end.Sub(start)` даёт длительность `time.Duration`.",
+        "how": "При делении двух длительностей получаем целое число полных интервалов. Метод `d.Minutes()` сохраняет дробную часть. Для вывода числа без единиц преобразуйте частное в `int`.",
+        "experiment": "Проверьте 59, 60 и 61 секунду. Отметьте момент, когда остаток вернётся к нулю."
+      },
+      "en": {
+        "why": "The `time.Time` object represents a specific point in time. The difference `end.Sub(start)` returns the duration `time.Duration`.",
+        "how": "When dividing two durations, we get an integer number of full intervals. The `d.Minutes()` method preserves the fractional part. To display the number without units, convert the quotient to an `int`.",
+        "experiment": "Check seconds 59, 60, and 61. Note the moment when the balance returns to zero."
+      },
+      "es": {
+        "why": "El momento `time.Time` representa un momento concreto en el tiempo. La diferencia `end.Sub(start)` da como resultado la duración `time.Duration`.",
+        "how": "Al dividir dos duraciones, obtenemos un número entero de intervalos completos. El método `d.Minutes()` conserva la parte fraccionaria. Para mostrar el número sin unidades, convierte el cociente en `int`.",
+        "experiment": "Comprueba los segundos 59, 60 y 61. Anota el momento en el que el saldo vuelva a ser cero."
+      },
+      "pt-BR": {
+        "why": "O momento `time.Time` representa um momento específico no tempo. A diferença `end.Sub(start)` fornece a duração `time.Duration`.",
+        "how": "Ao dividir duas durações, obtemos um número inteiro de intervalos completos. O método `d.Minutes()` mantém a parte fracionária. Para exibir o número sem unidades, converta o quociente em `int`.",
+        "experiment": "Verifique os segundos 59, 60 e 61. Marque o momento em que o saldo voltar a zero."
+      },
+      "de": {
+        "why": "Der Zeitpunkt `time.Time` bezeichnet einen bestimmten Zeitpunkt. Die Differenz `end.Sub(start)` ergibt die Dauer `time.Duration`.",
+        "how": "Bei der Division zweier Zeitangaben erhalten wir eine ganze Zahl, die der Anzahl der vollständigen Intervalle entspricht. Die Methode `d.Minutes()` behält den Bruchteil bei. Um die Zahl ohne Einheiten auszugeben, wandeln Sie den Quotienten in einen `int` um.",
+        "experiment": "Überprüfen Sie die Sekunden 59, 60 und 61. Markieren Sie den Zeitpunkt, an dem der Restwert wieder auf Null zurückfällt."
+      },
+      "fr": {
+        "why": "L'instance `time.Time` désigne un moment précis. La différence `end.Sub(start)` donne la durée `time.Duration`.",
+        "how": "Lorsque l'on divise deux durées, on obtient un nombre entier d'intervalles complets. La méthode `d.Minutes()` conserve la partie fractionnaire. Pour afficher le nombre sans unité, convertissez le quotient en `int`.",
+        "experiment": "Vérifiez les secondes 59, 60 et 61. Notez le moment où le solde revient à zéro."
+      },
+      "zh-CN": {
+        "why": "`time.Time` 表示一个具体的时间点。`end.Sub(start)` 的差值即为 `time.Duration`。",
+        "how": "将两个时长相除后，会得到整数个完整时间段。`d.Minutes()` 方法会保留小数部分。若要输出不带单位的数值，请将商转换为 `int`。",
+        "experiment": "请查看第59、60和61秒。标记余额恢复为零的时刻。"
+      }
+    }
+  },
+  "expenses-lab": {
+    "answer": 1,
+    "example": "sum := map[string]int{}\nfor _, v := range []int{120, 35} { sum[\"food\"] += v }\nfmt.Println(sum[\"food\"])",
+    "outputs": ["35", "155"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Суммы считайте целыми копейками. Разбейте строку через `strings.Fields`, проверьте количество полей и разберите целую сумму через `strconv.Atoi`.",
+        "how": "Заведите один словарь до цикла. Операция `+=` прибавит сумму к уже записанной. Простое `sum[\"food\"] = v` каждый раз забывает прошлую покупку.",
+        "experiment": "Добавьте вторую категорию. Проверьте сумму каждой категории и общий итог по всем строкам."
+      },
+      "en": {
+        "why": "Calculate the amounts in whole kopecks. Split the string using `strings.Fields`, check the number of fields, and parse the whole amount using `strconv.Atoi`.",
+        "how": "Create a single dictionary before the loop. The `+=` operator will add the sum to the value already stored. A simple `sum[\"food\"] = v` ignores the previous purchase each time.",
+        "experiment": "Add a second category. Check the total for each category and the grand total for all rows."
+      },
+      "es": {
+        "why": "Calcula las cantidades en kopeks enteros. Divide la cadena con `strings.Fields`, comprueba el número de campos y convierte la cantidad entera con `strconv.Atoi`.",
+        "how": "Crea un diccionario antes del bucle. La operación `+=` sumará el valor al ya registrado. Un simple `sum[\"food\"] = v` olvida cada vez la compra anterior.",
+        "experiment": "Añade una segunda categoría. Comprueba el importe de cada categoría y el total general de todas las líneas."
+      },
+      "pt-BR": {
+        "why": "Calcule os valores com os cêntimos inteiros. Divida a string usando `strings.Fields`, verifique o número de campos e converta o valor inteiro usando `strconv.Atoi`.",
+        "how": "Crie um dicionário antes do ciclo. A operação `+=` somará o valor ao já registrado. Um simples `sum[\"food\"] = v` desconsidera a compra anterior a cada vez.",
+        "experiment": "Adicione uma segunda categoria. Verifique o valor de cada categoria e o total geral de todas as linhas."
+      },
+      "de": {
+        "why": "Rechnen Sie die Beträge in ganzen Kopeken. Teilen Sie die Zeichenkette mit `strings.Fields` auf, überprüfen Sie die Anzahl der Felder und wandeln Sie den ganzen Betrag mit `strconv.Atoi` in eine Ganzzahl um.",
+        "how": "Legen Sie vor der Schleife ein Wörterbuch an. Die Operation `+=` addiert den Wert zum bereits gespeicherten Wert hinzu. Bei einem einfachen `sum[\"food\"] = v` wird der vorherige Einkauf jedes Mal vergessen.",
+        "experiment": "Fügen Sie eine zweite Kategorie hinzu. Überprüfen Sie die Summe jeder Kategorie und die Gesamtsumme aller Zeilen."
+      },
+      "fr": {
+        "why": "Calculez les montants en kopecks entiers. Décomposez la chaîne à l'aide de `strings.Fields`, vérifiez le nombre de champs et convertissez le montant entier à l'aide de `strconv.Atoi`.",
+        "how": "Créez un dictionnaire avant la boucle. L'opération `+=` ajoutera la somme à celle déjà enregistrée. Une simple instruction `sum[\"food\"] = v` efface à chaque fois l'achat précédent.",
+        "experiment": "Ajoutez une deuxième catégorie. Vérifiez le montant de chaque catégorie et le total général de toutes les lignes."
+      },
+      "zh-CN": {
+        "why": "请将金额按整数和分来计算。使用 `strings.Fields` 将字符串拆分，检查字段数量，并通过 `strconv.Atoi` 将整数金额转换为数字。",
+        "how": "在循环开始前先创建一个字典。操作 `+=` 会将新值加到已记录的数值上。而简单的 `sum[\"food\"] = v` 每次都会忽略上次的购买记录。",
+        "experiment": "添加第二个分类。核对每个分类的金额以及所有行项的总计。"
+      }
+    }
+  },
+  "goroutines-lab": {
+    "answer": 0,
+    "example": "done := make(chan int)\ngo func() { done <- 6 }()\nfmt.Println(<-done)",
+    "outputs": ["6", "0"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Ключевое слово `go` запускает вызов независимо. Если `main` завершится, программа не станет ждать остальные горутины.",
+        "how": "В конце `go func() { ... }()` стоят скобки вызова. Передача через канал без буфера требует получателя, а чтение ждёт отправителя.",
+        "experiment": "Запустите второго отправителя со значением 4. Прочитайте два числа и сложите. Почему порядок неизвестен, а сумма известна?"
+      },
+      "en": {
+        "why": "The keyword `go` runs the call independently. If `main` terminates, the program will not wait for the other goroutines.",
+        "how": "At the end of `go func() { ... }()`, there are call parentheses. Passing data through an unbuffered channel requires a receiver, and reading the channel requires a sender.",
+        "experiment": "Run the second sender with the value 4. Read the two numbers and add them together. Why is the order unknown, but the sum known?"
+      },
+      "es": {
+        "why": "La palabra clave `go` ejecuta la llamada de forma independiente. Si `main` finaliza, el programa no esperará a que terminen las demás goroutines.",
+        "how": "Al final de `go func() { ... }()` aparecen los paréntesis de llamada. La transmisión a través de un canal sin búfer requiere un receptor, mientras que la lectura espera al emisor.",
+        "experiment": "Inicia el segundo emisor con el valor 4. Lee los dos números y súmalos. ¿Por qué se desconoce el orden, pero se conoce la suma?"
+      },
+      "pt-BR": {
+        "why": "A palavra-chave `go` executa a chamada de forma independente. Se `main` for encerrada, o programa não aguardará as demais goroutines.",
+        "how": "No final de `go func() { ... }()`, há parênteses de chamada. A transmissão por meio de um canal sem buffer requer um destinatário, enquanto a leitura aguarda um remetente.",
+        "experiment": "Execute o segundo remetente com o valor 4. Leia os dois números e some-os. Por que a ordem é desconhecida, mas a soma é conhecida?"
+      },
+      "de": {
+        "why": "Das Schlüsselwort `go` führt den Aufruf eigenständig aus. Wenn `main` beendet ist, wartet das Programm nicht auf die übrigen Goroutinen.",
+        "how": "Am Ende von `go func() { ... }()` stehen Aufrufklammern. Bei der Übertragung über einen ungepufferten Kanal ist ein Empfänger erforderlich, und der Lesevorgang wartet auf den Sender.",
+        "experiment": "Starten Sie den zweiten Sender mit dem Wert 4. Lesen Sie zwei Zahlen ein und addieren Sie sie. Warum ist die Reihenfolge unbekannt, die Summe aber bekannt?"
+      },
+      "fr": {
+        "why": "Le mot-clé `go` lance l'appel de manière indépendante. Si `main` se termine, le programme n'attendra pas les autres goroutines.",
+        "how": "À la fin de `go func() { ... }()`, on trouve des parenthèses d'appel. Le transfert via un canal non tamponné nécessite un destinataire, tandis que la lecture attend l'expéditeur.",
+        "experiment": "Lancez le deuxième émetteur avec la valeur 4. Lisez les deux nombres et additionnez-les. Pourquoi l'ordre est-il inconnu, alors que la somme est connue ?"
+      },
+      "zh-CN": {
+        "why": "关键字 `go` 会独立地启动调用。如果 `main` 结束，程序不会等待其余的协程。",
+        "how": "`go func() { ... }()` 的末尾是调用括号。通过无缓冲通道进行数据传递需要接收方，而读取操作则需要等待发送方。",
+        "experiment": "启动第二个发送器，将其值设为4。读取两个数字并相加。为什么顺序未知，而和却是已知的？"
+      }
+    }
+  },
+  "channels-lab": {
+    "answer": 1,
+    "example": "c := make(chan int, 1)\nc <- 0\nclose(c)\nv, ok := <-c\nfmt.Println(v, ok)",
+    "outputs": ["0 true", "0 false"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Буфер на одну ячейку принимает одно значение без немедленного чтения. Закрытие запрещает новые отправки, но оставляет накопленные данные.",
+        "how": "Закрывает канал сторона, которая знает, что отправки закончены. Цикл `for v := range c` завершится после закрытия и опустошения буфера.",
+        "experiment": "Прочитайте пару значений ещё раз. Объясните, как отличить отправленный ноль от завершения потока."
+      },
+      "en": {
+        "why": "A single-cell buffer accepts a single value without reading it immediately. Closing the buffer prevents new data from being sent, but preserves the accumulated data.",
+        "how": "The side that knows that all data has been sent closes the channel. The `for v := range c` loop will end after the buffer is closed and emptied.",
+        "experiment": "Read a couple of the values again. Explain how to distinguish between a zero being sent and the end of the stream."
+      },
+      "es": {
+        "why": "Un búfer de una celda acepta un valor sin leerlo inmediatamente. Al cerrarlo, se impiden nuevos envíos, pero se conservan los datos acumulados.",
+        "how": "La parte que sabe que los envíos han finalizado es la que cierra el canal. El bucle `for v := range c` finalizará tras el cierre y el vaciado del búfer.",
+        "experiment": "Vuelve a leer un par de valores. Explica cómo distinguir entre un cero enviado y el final del flujo."
+      },
+      "pt-BR": {
+        "why": "Um buffer de uma célula aceita um valor sem leitura imediata. O fechamento impede novos envios, mas mantém os dados acumulados.",
+        "how": "O canal é fechado pela parte que sabe que os envios foram concluídos. O ciclo `for v := range c` será encerrado após o fechamento e a limpeza do buffer.",
+        "experiment": "Leia alguns valores mais uma vez. Explique como distinguir um zero enviado do término do fluxo."
+      },
+      "de": {
+        "why": "Ein Puffer mit einer Zelle nimmt einen Wert auf, ohne ihn sofort auszulesen. Durch das Schließen werden neue Übertragungen verhindert, die gespeicherten Daten bleiben jedoch erhalten.",
+        "how": "Der Kanal wird von der Seite geschlossen, die weiß, dass alle Übertragungen abgeschlossen sind. Die Schleife `for v := range c` endet, nachdem der Puffer geschlossen und geleert wurde.",
+        "experiment": "Lesen Sie sich einige Werte noch einmal durch. Erläutern Sie, wie man eine gesendete Null vom Ende des Datenstroms unterscheiden kann."
+      },
+      "fr": {
+        "why": "Un tampon à une cellule accepte une valeur sans la lire immédiatement. Sa fermeture empêche tout nouvel envoi, mais conserve les données accumulées.",
+        "how": "C'est la partie qui sait que les envois sont terminés qui ferme le canal. La boucle `for v := range c` s'achèvera une fois le tampon fermé et vidé.",
+        "experiment": "Relisez quelques valeurs. Expliquez comment distinguer un zéro envoyé d'une fin de flux."
+      },
+      "zh-CN": {
+        "why": "单单元缓冲区会接收一个值，但不会立即读取该值。关闭缓冲区会阻止新的数据发送，但会保留已积累的数据。",
+        "how": "由已知发送操作已完成的一方关闭通道。在关闭通道并清空缓冲区后，循环 `for v := range c` 将结束。",
+        "experiment": "请再读一遍其中几个值。请解释一下，如何区分发送的零与线程结束。"
+      }
+    }
+  },
+  "sync-lab": {
+    "answer": 0,
+    "example": "var wg sync.WaitGroup\nvar x int\nwg.Add(1)\ngo func() { defer wg.Done(); x = 8 }()\nwg.Wait()\nfmt.Println(x)",
+    "outputs": ["0", "8"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Вызов `Add` регистрирует работу до запуска. Отложенный `Done` снимает её с учёта при выходе. Метод `Wait` ждёт нулевого счётчика.",
+        "how": "Если несколько работников меняют общий счётчик, одного ожидания мало. Защитите чтение и запись внутри `mu.Lock()` и `mu.Unlock()` одного мьютекса.",
+        "experiment": "Добавьте второго работника. Пусть каждый пишет в свою ячейку массива. Вычислите сумму после ожидания."
+      },
+      "en": {
+        "why": "Calling `Add` registers the task before it runs. The deferred `Done` removes it from the queue upon exit. The `Wait` method waits for the counter to reach zero.",
+        "how": "If multiple workers are modifying a shared counter, a single lock is not enough. Protect read and write operations inside `mu.Lock()` and `mu.Unlock()` of a single mutex.",
+        "experiment": "Add a second worker. Have each worker write to its own array element. Calculate the sum after the wait."
+      },
+      "es": {
+        "why": "La llamada a `Add` registra la tarea antes de su ejecución. La llamada diferida a `Done` la da por finalizada al salir. El método `Wait` espera a que el contador llegue a cero.",
+        "how": "Si varios trabajadores modifican el contador común, no basta con una sola espera. Protege las operaciones de lectura y escritura dentro de `mu.Lock()` y `mu.Unlock()` de un mismo mutex.",
+        "experiment": "Añade un segundo trabajador. Haz que cada uno escriba en su propia celda del array. Calcula la suma tras el tiempo de espera."
+      },
+      "pt-BR": {
+        "why": "A chamada `Add` registra a tarefa antes da execução. O `Done` adiado a retira do registro ao sair. O método `Wait` aguarda até que o contador chegue a zero.",
+        "how": "Se vários funcionários estiverem alterando o contador geral, não basta apenas uma espera. Proteja as operações de leitura e gravação dentro de `mu.Lock()` e `mu.Unlock()` de um único mutex.",
+        "experiment": "Adicione um segundo funcionário. Faça com que cada um escreva em seu próprio elemento da matriz. Calcule a soma após o tempo de espera."
+      },
+      "de": {
+        "why": "Der Aufruf von `Add` registriert den Vorgang vor dem Start. Das verzögerte `Done` meldet ihn beim Beenden ab. Die Methode `Wait` wartet, bis der Zähler den Wert Null erreicht hat.",
+        "how": "Wenn mehrere Mitarbeiter den gemeinsamen Zähler ändern, reicht es nicht aus, nur einmal zu warten. Schützen Sie Lese- und Schreibvorgänge innerhalb von `mu.Lock()` und `mu.Unlock()` eines Mutex.",
+        "experiment": "Fügen Sie einen zweiten Mitarbeiter hinzu. Jeder soll in sein eigenes Array-Element schreiben. Berechnen Sie die Summe nach Ablauf der Wartezeit."
+      },
+      "fr": {
+        "why": "L'appel à `Add` enregistre la tâche avant son exécution. L'appel différé à `Done` la retire de la liste à la sortie. La méthode `Wait` attend que le compteur atteigne zéro.",
+        "how": "Si plusieurs employés modifient le compteur commun, une seule attente ne suffit pas. Protégez les opérations de lecture et d'écriture à l'intérieur de `mu.Lock()` et `mu.Unlock()` d'un seul mutex.",
+        "experiment": "Ajoutez un deuxième employé. Que chacun écrive dans sa propre cellule du tableau. Calculez la somme après le délai d'attente."
+      },
+      "zh-CN": {
+        "why": "调用 `Add` 会在任务开始前将其注册。延迟的 `Done` 会在任务结束时将其注销。`Wait` 方法会等待计数器归零。",
+        "how": "如果有几名员工同时修改公共计数器，仅靠一次等待是不够的。请在单个互斥锁的 `mu.Lock()` 和 `mu.Unlock()` 内部对读写操作进行保护。",
+        "experiment": "添加第二位员工。让每个人都在数组的各自单元格中写入数据。等待结束后计算总和。"
+      }
+    }
+  },
+  "context-lab": {
+    "answer": 1,
+    "example": "ctx, cancel := context.WithCancel(context.Background())\ncancel()\nselect {\ncase <-ctx.Done(): fmt.Println(1)\ndefault: fmt.Println(0)\n}",
+    "outputs": ["1", "0"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Дочерний контекст получает отмену родителя. Отмена ребёнка не поднимается вверх. Вызов `defer cancel()` освобождает ресурсы при выходе.",
+        "how": "В `select` чтение из закрытого `Done()` готово сразу. Канал `nil` отключает ветку. Если ничего не готово, выполняется `default`. Без него операция ждёт.",
+        "experiment": "Замените `cancel()` на `defer cancel()`. Предскажите выбор ветки до выхода из функции."
+      },
+      "en": {
+        "why": "A child context receives its parent's cancellation. A child's cancellation is not propagated upward. Calling `defer cancel()` frees resources upon exit.",
+        "how": "When executing a `select` from a channel that has already been closed, `Done()` can be read immediately. If the channel is `nil`, Go never selects that branch. If none of the operations can be performed immediately, Go selects the `default` branch; if there is no default branch, it waits.",
+        "experiment": "Replace `cancel()` with `defer cancel()`. Predict the branch selection before exiting the function."
+      },
+      "es": {
+        "why": "El contexto secundario recibe la cancelación del contexto principal. La cancelación del contexto secundario no se transmite hacia arriba. La llamada a `defer cancel()` libera los recursos al salir.",
+        "how": "Al ejecutar `select` con un canal ya cerrado, se puede leer `Done()` inmediatamente. Si el canal es `nil`, Go nunca elige esa rama. Si ninguna de las operaciones se puede ejecutar en ese momento, Go elige la rama `default` y, si esta no existe, espera.",
+        "experiment": "Sustituye `cancel()` por `defer cancel()`. Predice la rama que se elegirá antes de salir de la función."
+      },
+      "pt-BR": {
+        "why": "O contexto filho recebe o cancelamento do pai. O cancelamento do filho não é propagado para cima. A chamada a `defer cancel()` libera os recursos ao sair.",
+        "how": "Ao executar `select` a partir de um canal já fechado, `Done()` pode ser lido imediatamente. Se o canal for `nil`, o Go nunca seleciona essa ramificação. Se nenhuma das operações puder ser executada no momento, o Go seleciona a ramificação `default` e, caso ela não exista, aguarda.",
+        "experiment": "Substitua `cancel()` por `defer cancel()`. Preveja a escolha do ramo antes de sair da função."
+      },
+      "de": {
+        "why": "Der untergeordnete Kontext erhält die Stornierung des übergeordneten Kontexts. Die Stornierung eines untergeordneten Kontexts wird nicht nach oben weitergeleitet. Der Aufruf von `defer cancel()` gibt die Ressourcen beim Verlassen frei.",
+        "how": "Bei der Ausführung von `select` aus einem bereits geschlossenen Kanal kann `Done()` sofort gelesen werden. Ist der Kanal gleich `nil`, wählt Go diesen Zweig niemals aus. Kann derzeit keine der Operationen ausgeführt werden, wählt Go den Zweig `default` aus; ist dieser nicht vorhanden, wartet Go.",
+        "experiment": "Ersetzen Sie `cancel()` durch `defer cancel()`. Legen Sie die Verzweigung vor dem Verlassen der Funktion fest."
+      },
+      "fr": {
+        "why": "Le contexte enfant reçoit l'annulation du contexte parent. L'annulation du contexte enfant n'est pas répercutée vers le haut. L'appel à `defer cancel()` libère les ressources à la sortie.",
+        "how": "Lorsqu'on exécute une instruction `select` à partir d'un canal déjà fermé, on peut lire la valeur de `Done()` immédiatement. Si le canal est égal à `nil`, Go ne choisit jamais cette branche. Si aucune des opérations ne peut être exécutée immédiatement, Go choisit la branche `default` et, en son absence, se met en attente.",
+        "experiment": "Remplacez `cancel()` par `defer cancel()`. Déterminez la branche à suivre avant de sortir de la fonction."
+      },
+      "zh-CN": {
+        "why": "子上下文会接收父上下文的取消操作。子节点的取消操作不会向上传播。调用 `defer cancel()` 会在退出时释放资源。",
+        "how": "在已关闭的通道上执行 `select` 时，可以立即读取 `Done()`。如果通道为 `nil`，Go 绝不会选择该分支。如果当前无法执行任何操作，Go 会选择 `default` 分支；若不存在该分支，则进入等待状态。",
+        "experiment": "将 `cancel()` 替换为 `defer cancel()`。在函数退出之前预测分支的选择。"
+      }
+    }
+  },
+  "downloader-lab": {
+    "answer": 0,
+    "example": "out := make([]string, 2)\nout[1] = \"B\"\nout[0] = \"A\"\nfmt.Println(strings.Join(out, \",\"))",
+    "outputs": ["B,A", "A,B"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Порядок завершения загрузок непредсказуем. Передайте индексы через канал двум или трём работникам. Пусть каждый вызовет `Fetch` и запишет результат по полученному индексу.",
+        "how": "Выделите срезы для ответов и ошибок заранее. Закройте очередь после отправки индексов, дождитесь работников через `Wait` и только потом проверьте ошибки.",
+        "experiment": "Поменяйте порядок присваиваний. Проверьте пустой файл, ошибку в середине списка и пять успешных загрузок."
+      },
+      "en": {
+        "why": "The order in which downloads complete is unpredictable. Pass the indexes to two or three workers via the channel. Have each worker call `Fetch` and record the result for the index it received.",
+        "how": "Identify the sections for correct answers and errors in advance. Close the queue after sending the indexes, wait for the workers using `Wait`, and only then check for errors.",
+        "experiment": "Change the order of the assignments. Check for an empty file, an error in the middle of the list, and five successful downloads."
+      },
+      "es": {
+        "why": "El orden en que finalizan las descargas es impredecible. Envía los índices a dos o tres empleados a través del canal. Que cada uno llame a `Fetch` y anote el resultado según el índice recibido.",
+        "how": "Selecciona de antemano los fragmentos correspondientes a las respuestas y a los errores. Cierra la cola tras enviar los índices, espera a que los trabajadores terminen mediante `Wait` y solo entonces comprueba los errores.",
+        "experiment": "Cambia el orden de las asignaciones. Comprueba el archivo vacío, el error en mitad de la lista y las cinco descargas correctas."
+      },
+      "pt-BR": {
+        "why": "A ordem em que os downloads são concluídos é imprevisível. Envie os índices pelo canal a dois ou três funcionários. Que cada um chame o `Fetch` e registre o resultado de acordo com o índice recebido.",
+        "how": "Identifique antecipadamente os trechos correspondentes às respostas e aos erros. Feche a fila após enviar os índices, aguarde os trabalhadores por meio do `Wait` e só então verifique os erros.",
+        "experiment": "Altere a ordem das atribuições. Verifique o arquivo vazio, o erro no meio da lista e os cinco carregamentos bem-sucedidos."
+      },
+      "de": {
+        "why": "Die Reihenfolge, in der die Downloads abgeschlossen werden, ist unvorhersehbar. Leiten Sie die Indizes über den Kanal an zwei oder drei Mitarbeiter weiter. Jeder soll `Fetch` aufrufen und das Ergebnis unter dem erhaltenen Index speichern.",
+        "how": "Markieren Sie die Abschnitte für die Antworten und Fehler im Voraus. Schließen Sie die Warteschlange nach dem Senden der Indizes, warten Sie mit `Wait` auf die Mitarbeiter und überprüfen Sie erst danach die Fehler.",
+        "experiment": "Ändern Sie die Reihenfolge der Zuweisungen. Überprüfen Sie die leere Datei, den Fehler in der Mitte der Liste und die fünf erfolgreichen Downloads."
+      },
+      "fr": {
+        "why": "L'ordre dans lequel les téléchargements s'achèvent est imprévisible. Transmettez les index via le canal à deux ou trois employés. Que chacun appelle la fonction `Fetch` et enregistre le résultat correspondant à l'index reçu.",
+        "how": "Identifiez à l'avance les sections contenant les réponses et les erreurs. Fermez la file d'attente après avoir envoyé les index, attendez que les employés interviennent via `Wait`, puis vérifiez les erreurs.",
+        "experiment": "Modifiez l'ordre des affectations. Vérifiez qu'il y a un fichier vide, une erreur au milieu de la liste et cinq téléchargements réussis."
+      },
+      "zh-CN": {
+        "why": "下载完成的顺序难以预测。请通过信道将索引传递给两到三名员工。让每个人调用 `Fetch`，并根据收到的索引记录结果。",
+        "how": "请提前标出用于答案和错误的切片。发送索引后关闭队列，通过`Wait`等待工作人员处理，之后再检查错误。",
+        "experiment": "请更改赋值的顺序。请检查一个空文件、列表中间的错误以及五个成功的下载。"
+      }
+    }
+  },
+  "http-lab": {
+    "answer": 1,
+    "example": "r := httptest.NewRecorder()\nr.WriteHeader(404)\nfmt.Fprint(r, \"no\")\nfmt.Println(r.Code, r.Body.Len())",
+    "outputs": ["200 2", "404 2"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Запрос содержит метод и путь. Обработчик пишет статус и тело через `http.ResponseWriter`. Пакет `net/http/httptest` позволяет проверить ответ без запуска сервера.",
+        "how": "Задайте заголовки до `WriteHeader`. Первая запись тела без явного статуса обычно отправляет 200. После `http.Error` завершите обработчик через `return`.",
+        "experiment": "Переставьте запись тела перед установкой статуса. Сравните результат с прогнозом."
+      },
+      "en": {
+        "why": "The request contains a method and a path. The handler writes the status and body using `http.ResponseWriter`. The `net/http/httptest` package allows you to test the response without starting the server.",
+        "how": "Set the headers before `WriteHeader`. The first entry in the body without an explicit status code usually returns a 200. After `http.Error`, terminate the handler by calling `return`.",
+        "experiment": "Adjust the body reading before setting the status. Compare the result with the forecast."
+      },
+      "es": {
+        "why": "La solicitud contiene el método y la ruta. El controlador escribe el estado y el cuerpo mediante `http.ResponseWriter`. El paquete `net/http/httptest` permite comprobar la respuesta sin necesidad de iniciar el servidor.",
+        "how": "Establece los encabezados antes de `WriteHeader`. La primera entrada del cuerpo sin un estado explícito suele enviar un 200. Tras `http.Error`, finaliza el controlador mediante `return`.",
+        "experiment": "Modifica el registro del cuerpo antes de establecer el estado. Compara el resultado con la previsión."
+      },
+      "pt-BR": {
+        "why": "A solicitação contém o método e o caminho. O processador grava o status e o corpo da resposta por meio do `http.ResponseWriter`. O pacote `net/http/httptest` permite verificar a resposta sem precisar iniciar o servidor.",
+        "how": "Defina os cabeçalhos antes de `WriteHeader`. O primeiro registro do corpo, sem um status explícito, geralmente retorna 200. Após `http.Error`, encerre o manipulador usando `return`.",
+        "experiment": "Reajuste o registro do corpo antes de definir o status. Compare o resultado com a previsão."
+      },
+      "de": {
+        "why": "Die Anfrage enthält eine Methode und einen Pfad. Der Handler schreibt den Status und den Inhalt über `http.ResponseWriter`. Mit dem Paket `net/http/httptest` lässt sich die Antwort überprüfen, ohne den Server zu starten.",
+        "how": "Legen Sie die Header vor `WriteHeader` fest. Der erste Eintrag im Hauptteil ohne expliziten Status führt normalerweise zu einem 200-Status. Beenden Sie den Handler nach `http.Error` mit `return`.",
+        "experiment": "Passen Sie den Körperwert vor der Statusfestlegung an. Vergleichen Sie das Ergebnis mit der Prognose."
+      },
+      "fr": {
+        "why": "La requête contient une méthode et une URL. Le gestionnaire écrit le statut et le corps via `http.ResponseWriter`. Le package `net/http/httptest` permet de tester la réponse sans lancer le serveur.",
+        "how": "Définissez les en-têtes avant `WriteHeader`. La première écriture dans le corps, sans statut explicite, renvoie généralement un code 200. Après `http.Error`, terminez le gestionnaire à l'aide de `return`.",
+        "experiment": "Réajustez l'enregistrement des données corporelles avant de définir le statut. Comparez le résultat avec les prévisions."
+      },
+      "zh-CN": {
+        "why": "请求包含方法和路径。处理程序通过 `http.ResponseWriter` 写入状态和正文。`net/http/httptest` 包允许在不启动服务器的情况下验证响应。",
+        "how": "请在调用 `WriteHeader` 之前设置请求头。如果没有显式指定状态码，则第一个正文条目通常会返回 200。在调用 `http.Error` 之后，请通过 `return` 结束处理程序。",
+        "experiment": "在设置状态之前，请重新调整身体记录。将结果与预测值进行比较。"
+      }
+    }
+  },
+  "rest-lab": {
+    "answer": 0,
+    "example": "m := map[int]int{1: 5}\ndelete(m, 1)\ndelete(m, 1)\nfmt.Println(len(m))",
+    "outputs": ["0", "1"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Свяжите путь с ресурсом, а метод с действием. Например, `GET /items/1` читает одну запись, а `DELETE /items/1` удаляет её.",
+        "how": "Перед удалением проверьте наличие ключа. Можно ответить 204 при успехе и 404 при повторе. В обоих случаях итоговое состояние одинаково.",
+        "experiment": "Добавьте вторую запись и повторите удаление первой. Проверьте, что чужая запись уцелела."
+      },
+      "en": {
+        "why": "Associate a path with a resource and a method with an action. For example, `GET /items/1` retrieves a single record, and `DELETE /items/1` deletes it.",
+        "how": "Before deleting, check if the key exists. You can return a 204 response if successful and a 404 response if the operation fails. In both cases, the final state is the same.",
+        "experiment": "Add a second record and repeat the process of deleting the first one. Verify that the other record remains intact."
+      },
+      "es": {
+        "why": "Asigna una ruta a un recurso y un método a una acción. Por ejemplo, `GET /items/1` lee un registro, mientras que `DELETE /items/1` lo elimina.",
+        "how": "Antes de eliminar, comprueba si existe la clave. Se puede responder con el código 204 si se realiza correctamente y con el 404 si se repite. En ambos casos, el estado final es el mismo.",
+        "experiment": "Añade una segunda entrada y repite el proceso de eliminación de la primera. Comprueba que la entrada ajena se haya conservado."
+      },
+      "pt-BR": {
+        "why": "Associe a rota a um recurso e o método a uma ação. Por exemplo, `GET /items/1` lê um registro, enquanto `DELETE /items/1` o exclui.",
+        "how": "Antes de excluir, verifique se a chave existe. É possível retornar o código 204 em caso de sucesso e 404 em caso de repetição. Em ambos os casos, o estado final é o mesmo.",
+        "experiment": "Adicione um segundo registro e repita a exclusão do primeiro. Verifique se o registro alheio permaneceu intacto."
+      },
+      "de": {
+        "why": "Verknüpfen Sie den Pfad mit der Ressource und die Methode mit der Aktion. Beispielsweise ruft `GET /items/1` einen Datensatz ab, während `DELETE /items/1` diesen löscht.",
+        "how": "Überprüfen Sie vor dem Löschen, ob der Schlüssel vorhanden ist. Bei Erfolg kann der Status 204 und bei Wiederholung der Status 404 zurückgegeben werden. In beiden Fällen ist der Endzustand derselbe.",
+        "experiment": "Fügen Sie einen zweiten Eintrag hinzu und wiederholen Sie das Löschen des ersten. Überprüfen Sie, ob der fremde Eintrag erhalten geblieben ist."
+      },
+      "fr": {
+        "why": "Associez une URL à une ressource, et une méthode à une action. Par exemple, `GET /items/1` lit une entrée, tandis que `DELETE /items/1` la supprime.",
+        "how": "Avant la suppression, vérifiez la présence de la clé. Vous pouvez renvoyer un code 204 en cas de réussite et un code 404 en cas de répétition. Dans les deux cas, l'état final est le même.",
+        "experiment": "Ajoutez une deuxième entrée et répétez l'opération de suppression de la première. Vérifiez que l'entrée étrangère est toujours présente."
+      },
+      "zh-CN": {
+        "why": "将路径与资源关联，将方法与操作关联。例如，`GET /items/1` 读取一条记录，而 `DELETE /items/1` 则删除该记录。",
+        "how": "删除前请检查密钥是否存在。成功时可返回204，重复操作时可返回404。两种情况下的最终状态均相同。",
+        "experiment": "添加第二条记录，并重复删除第一条记录的操作。检查是否保留了那条不属于自己的记录。"
+      }
+    }
+  },
+  "sql-lab": {
+    "answer": 1,
+    "example": "total := 0\nfor _, n := range []int{2, 5, 6} {\n if n > 5 { total += n }\n}\nfmt.Println(total)",
+    "outputs": ["6", "11"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "В запросе `SELECT SUM(price) FROM items WHERE price > $1` сначала мысленно отберите строки, затем сложите цены. Передайте границу параметром. При пустой выборке `SUM` вернёт `NULL`.",
+        "how": "Если две записи должны измениться вместе, откройте транзакцию через `db.BeginTx`. Проверьте ошибку и поставьте `defer tx.Rollback()`. Все запросы выполняйте через `tx`. При ошибке вернитесь из функции, при успехе проверьте результат `tx.Commit()`. После успешной фиксации отложенный откат ничего не изменит.",
+        "experiment": "Включите границу через `>=`. Отдельно разберите сбой второй записи при переводе средств. Что произойдёт с первой?"
+      },
+      "en": {
+        "why": "In the query `SELECT SUM(price) FROM items WHERE price > $1`, first mentally select the rows, then add up the prices. Pass the threshold as a parameter. If the selection is empty, `SUM` will return `NULL`.",
+        "how": "If two records need to be updated together, start a transaction using `db.BeginTx`. Check for errors and set `defer tx.Rollback()`. Execute all queries through the transaction object `tx`. If an error occurs, exit the function; if successful, check the result with `tx.Commit()`. After a successful commit, the deferred rollback will not change anything.",
+        "experiment": "Enable the boundary using `>=`. Separately, investigate the error in the second transaction during the transfer. What will happen to the first one?"
+      },
+      "es": {
+        "why": "En la consulta `SELECT SUM(price) FROM items WHERE price > $1`, primero selecciona mentalmente las filas y, a continuación, suma los precios. Indica el límite mediante un parámetro. Si la selección está vacía, `SUM` devolverá `NULL`.",
+        "how": "Si dos registros deben modificarse a la vez, inicia una transacción mediante `db.BeginTx`. Comprueba si se produce algún error y ejecuta `defer tx.Rollback()`. Realiza todas las consultas a través del objeto de transacción `tx`. En caso de error, sal de la función; si todo sale bien, comprueba el resultado con `tx.Commit()`. Una vez confirmada la transacción, la reversión diferida no modificará nada.",
+        "experiment": "Activa el límite mediante `>=`. Analiza por separado el error de la segunda entrada al transferir fondos. ¿Qué pasará con la primera?"
+      },
+      "pt-BR": {
+        "why": "Na consulta `SELECT SUM(price) FROM items WHERE price > $1`, primeiro selecione mentalmente as linhas e, em seguida, some os preços. Passe o limite como parâmetro. Se a seleção estiver vazia, `SUM` retornará `NULL`.",
+        "how": "Se dois registros precisarem ser alterados simultaneamente, inicie uma transação usando `db.BeginTx`. Verifique se houve erro e insira `defer tx.Rollback()`. Execute todas as consultas por meio do objeto de transação `tx`. Em caso de erro, saia da função; em caso de sucesso, verifique o resultado com `tx.Commit()`. Após a confirmação bem-sucedida, o rollback adiado não alterará nada.",
+        "experiment": "Inclua o limite por meio de `>=`. Analise separadamente a falha do segundo registro durante a transferência de fundos. O que acontecerá com o primeiro?"
+      },
+      "de": {
+        "why": "Wählen Sie in der Abfrage `SELECT SUM(price) FROM items WHERE price > $1` zunächst gedanklich die Zeilen aus und addieren Sie dann die Preise. Übergeben Sie den Schwellenwert als Parameter. Bei einer leeren Auswahl gibt `SUM` den Wert `NULL` zurück.",
+        "how": "Wenn zwei Datensätze gemeinsam geändert werden sollen, starten Sie eine Transaktion mit `db.BeginTx`. Überprüfen Sie auf Fehler und setzen Sie `defer tx.Rollback()`. Führen Sie alle Abfragen über das Transaktionsobjekt `tx` aus. Kehren Sie im Fehlerfall aus der Funktion zurück; überprüfen Sie im Erfolgsfall das Ergebnis mit `tx.Commit()`. Nach erfolgreicher Festschreibung hat der aufgeschobene Rollback keine Auswirkungen mehr.",
+        "experiment": "Aktivieren Sie die Grenze über `>=`. Untersuchen Sie den Fehler beim zweiten Eintrag bei der Überweisung separat. Was passiert mit dem ersten?"
+      },
+      "fr": {
+        "why": "Dans la requête `SELECT SUM(price) FROM items WHERE price > $1`, sélectionnez d'abord mentalement les lignes, puis additionnez les prix. Passez la limite en paramètre. Si la sélection est vide, `SUM` renverra `NULL`.",
+        "how": "Si deux enregistrements doivent être modifiés simultanément, ouvrez une transaction à l'aide de `db.BeginTx`. Vérifiez s'il y a une erreur et appelez `defer tx.Rollback()`. Exécutez toutes les requêtes via l'objet de transaction `tx`. En cas d'erreur, quittez la fonction ; en cas de succès, vérifiez le résultat avec `tx.Commit()`. Une fois la validation effectuée, le rollback différé n'aura aucun effet.",
+        "experiment": "Activez la condition `>=`. Analysez séparément l'erreur survenue lors du transfert de fonds pour la deuxième écriture. Que va-t-il se passer pour la première ?"
+      },
+      "zh-CN": {
+        "why": "在查询 `SELECT SUM(price) FROM items WHERE price > $1` 中，先在脑海中筛选出符合条件的行，然后将价格相加。将阈值作为参数传递。如果筛选结果为空，`SUM` 将返回 `NULL`。",
+        "how": "如果两个记录需要同时修改，请通过 `db.BeginTx` 开启事务。检查是否发生错误，并设置 `defer tx.Rollback()`。所有查询都应通过事务对象 `tx` 执行。若发生错误，请退出函数；若成功，请检查结果 `tx.Commit()`。成功提交后，延迟回滚不会改变任何内容。",
+        "experiment": "通过 `>=` 启用边界条件。请单独分析资金转账时第二笔记录出现的错误。第一笔记录会怎样？"
+      }
+    }
+  },
+  "auth-lab": {
+    "answer": 0,
+    "example": "owner, user := 4, 3\nprice := 8\nif owner == user { price = 1 }\nfmt.Println(price)",
+    "outputs": ["1", "8"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Сессия сообщает, кто отправил запрос. Право изменить конкретную запись проверяется отдельно. Сравните пользователя с владельцем из хранилища.",
+        "how": "Сначала найдите запись, затем проверьте доступ и только потом меняйте данные. Не берите идентификатор текущего пользователя из тела запроса.",
+        "experiment": "Сравните три случая — владелец, другой пользователь и отсутствующая запись. Где должна измениться цена?"
+      },
+      "en": {
+        "why": "The session indicates who sent the request. The right to modify a specific record is verified separately. Compare the user with the owner in the repository.",
+        "how": "First, find the record, then verify access, and only then modify the data. Do not retrieve the current user's ID from the request body.",
+        "experiment": "Compare the three scenarios—the owner, another user, and a missing entry. Where should the price change?"
+      },
+      "es": {
+        "why": "La sesión indica quién ha enviado la solicitud. El derecho a modificar un registro concreto se comprueba por separado. Compara al usuario con el propietario del almacén.",
+        "how": "Primero busca el registro, luego comprueba si tienes acceso y solo después modifica los datos. No utilices el identificador del usuario actual del cuerpo de la solicitud.",
+        "experiment": "Compara estos tres casos: el propietario, otro usuario y la ausencia de registro. ¿En qué caso debería cambiar el precio?"
+      },
+      "pt-BR": {
+        "why": "A sessão informa quem enviou a solicitação. O direito de alterar um registro específico é verificado separadamente. Compare o usuário com o proprietário do repositório.",
+        "how": "Primeiro, localize o registro; depois, verifique se você tem acesso e só então altere os dados. Não utilize o identificador do usuário atual do corpo da solicitação.",
+        "experiment": "Compare os três casos — o proprietário, outro usuário e a ausência de registro. Em qual deles o preço deve mudar?"
+      },
+      "de": {
+        "why": "Die Sitzung gibt an, wer die Anfrage gesendet hat. Das Recht, einen bestimmten Eintrag zu ändern, wird separat überprüft. Vergleichen Sie den Benutzer mit dem Eigentümer aus dem Speicher.",
+        "how": "Suchen Sie zunächst den Datensatz, überprüfen Sie dann die Zugriffsberechtigung und ändern Sie erst danach die Daten. Übernehmen Sie die ID des aktuellen Benutzers nicht aus dem Abfragetext.",
+        "experiment": "Vergleichen Sie die drei Fälle – Eigentümer, anderer Nutzer und fehlender Eintrag. Wo sollte sich der Preis ändern?"
+      },
+      "fr": {
+        "why": "La session indique qui a envoyé la requête. Le droit de modifier un enregistrement spécifique est vérifié séparément. Comparez l'utilisateur avec le propriétaire figurant dans le référentiel.",
+        "how": "Commencez par rechercher l'enregistrement, puis vérifiez les droits d'accès et ne modifiez les données qu'ensuite. Ne récupérez pas l'identifiant de l'utilisateur actuel à partir du corps de la requête.",
+        "experiment": "Comparez ces trois cas : le propriétaire, un autre utilisateur et l'absence d'enregistrement. Dans quel cas le prix doit-il changer ?"
+      },
+      "zh-CN": {
+        "why": "会话会告知谁发出了请求。修改特定记录的权限需单独验证。请将该用户与存储库中的所有者进行比对。",
+        "how": "请先查找记录，然后验证访问权限，最后再修改数据。请勿从请求正文中获取当前用户的标识符。",
+        "experiment": "请比较以下三种情况：所有者、其他用户以及无记录。价格应该在何处发生变化？"
+      }
+    }
+  },
+  "middleware-lab": {
+    "answer": 1,
+    "example": "calls := 0\nnext := func() { calls++ }\nfor _, n := range []int{0, 3} {\n if n > 0 { next() }\n}\nfmt.Println(calls)",
+    "outputs": ["2", "1"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Промежуточный обработчик получает следующий обработчик и возвращает обёртку. Код перед `next.ServeHTTP(w, r)` может отклонить запрос.",
+        "how": "После отказа выйдите через `return`. Для разрешённого запроса вызовите следующий обработчик один раз. После вызова можно записать длительность.",
+        "experiment": "Разрешите ноль. Сколько раз сработает внутренний обработчик для прежних входов?"
+      },
+      "en": {
+        "why": "The intermediate handler receives the next handler and returns the wrapper. The code preceding `next.ServeHTTP(w, r)` may reject the request.",
+        "how": "If the request is denied, exit using `return`. For a valid request, call the next handler once. After the call, you can log the duration.",
+        "experiment": "Let's assume zero. How many times will the internal handler be triggered for the previous inputs?"
+      },
+      "es": {
+        "why": "El procesador intermedio recibe el siguiente procesador y devuelve un envoltorio. El código anterior a `next.ServeHTTP(w, r)` puede rechazar la solicitud.",
+        "how": "En caso de rechazo, sal con `return`. Si la solicitud es válida, llama al siguiente controlador una vez. Tras la llamada, puedes registrar la duración.",
+        "experiment": "Supongamos que es cero. ¿Cuántas veces se ejecutará el controlador interno para las entradas anteriores?"
+      },
+      "pt-BR": {
+        "why": "O processador intermediário recebe o próximo processador e retorna o wrapper. O código antes de `next.ServeHTTP(w, r)` pode rejeitar a solicitação.",
+        "how": "Em caso de recusa, saia usando `return`. Para uma solicitação aprovada, chame o próximo manipulador uma vez. Após a chamada, é possível registrar a duração.",
+        "experiment": "Permita o valor zero. Quantas vezes o processador interno será acionado para as entradas anteriores?"
+      },
+      "de": {
+        "why": "Der Zwischenhandler erhält den nächsten Handler und gibt die Hülle zurück. Der Code vor `next.ServeHTTP(w, r)` kann die Anfrage ablehnen.",
+        "how": "Im Falle einer Ablehnung verlassen Sie die Funktion mit `return`. Bei einer zulässigen Anfrage rufen Sie den folgenden Handler einmal auf. Nach dem Aufruf können Sie die Dauer aufzeichnen.",
+        "experiment": "Nehmen wir einmal an, es sei Null. Wie oft wird der interne Handler für die bisherigen Eingaben ausgelöst?"
+      },
+      "fr": {
+        "why": "Le gestionnaire intermédiaire reçoit le gestionnaire suivant et renvoie un wrapper. Le code précédant `next.ServeHTTP(w, r)` peut rejeter la requête.",
+        "how": "En cas de refus, sortez à l'aide de `return`. Pour une requête autorisée, appelez le gestionnaire suivant une seule fois. Après l'appel, vous pouvez enregistrer la durée.",
+        "experiment": "Supposons que la valeur soit nulle. Combien de fois le gestionnaire interne se déclenchera-t-il pour les entrées précédentes ?"
+      },
+      "zh-CN": {
+        "why": "中间处理器获取下一个处理器，并返回一个包装器。位于 `next.ServeHTTP(w, r)` 之前的代码可能会拒绝该请求。",
+        "how": "拒绝请求后，请通过 `return` 退出。对于被允许的请求，请调用下一个处理程序一次。调用后，可以记录请求时长。",
+        "experiment": "请允许为零。针对之前的输入，内部处理程序会触发多少次？"
+      }
+    }
+  },
+  "testing-lab": {
+    "answer": 0,
+    "example": "failed := 0\nfor _, tc := range [][2]int{{1, 2}, {2, 5}} {\n if tc[0]*2 != tc[1] { failed++ }\n}\nfmt.Println(failed)",
+    "outputs": ["1", "2"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "Сохраните тест в `double_test.go` и импортируйте `testing`. Команда `go test ./...` найдёт функцию `func TestDouble(t *testing.T)`. Таблица хранит пары входа и ожидаемого ответа.",
+        "how": "В цикле сравните фактическое значение с ожиданием. При расхождении вызовите `t.Errorf(\"got %d, want %d\", got, want)`. Выделить случай по имени можно через `t.Run(\"zero\", func(t *testing.T) { ... })`.",
+        "experiment": "Исправьте неверное ожидание и добавьте нулевой вход. Затем специально сломайте вычисление и убедитесь, что тест это замечает."
+      },
+      "en": {
+        "why": "Save the test in `double_test.go` and import `testing`. The command `go test ./...` will find the function `func TestDouble(t *testing.T)`. The table stores pairs of inputs and expected outputs.",
+        "how": "In the loop, compare the actual value with the expected value. If there is a discrepancy, call `t.Errorf(\"got %d, want %d\", got, want)`. You can specify a case by name using `t.Run(\"zero\", func(t *testing.T) { ... })`.",
+        "experiment": "Correct the incorrect expectation and add a zero input. Then, intentionally break the calculation and make sure the test catches it."
+      },
+      "es": {
+        "why": "Guarda la prueba en `double_test.go` e importa `testing`. El comando `go test ./...` encontrará la función `func TestDouble(t *testing.T)`. La tabla almacena pares de entrada y respuesta esperada.",
+        "how": "En el bucle, compara el valor real con el esperado. Si hay una discrepancia, llama a `t.Errorf(\"got %d, want %d\", got, want)`. Se puede seleccionar un caso por su nombre mediante `t.Run(\"zero\", func(t *testing.T) { ... })`.",
+        "experiment": "Corrige la expectativa errónea y añade una entrada nula. A continuación, haz que el cálculo falle a propósito y comprueba que la prueba lo detecte."
+      },
+      "pt-BR": {
+        "why": "Salve o teste em `double_test.go` e importe `testing`. O comando `go test ./...` localizará a função `func TestDouble(t *testing.T)`. A tabela armazena pares de entrada e resposta esperada.",
+        "how": "No ciclo, compare o valor real com o esperado. Em caso de discrepância, chame `t.Errorf(\"got %d, want %d\", got, want)`. É possível destacar um caso específico pelo nome usando `t.Run(\"zero\", func(t *testing.T) { ... })`.",
+        "experiment": "Corrija a expectativa incorreta e adicione uma entrada zero. Em seguida, interrompa propositalmente o cálculo e verifique se o teste detecta isso."
+      },
+      "de": {
+        "why": "Speichern Sie den Test in `double_test.go` und importieren Sie `testing`. Der Befehl `go test ./...` findet die Funktion `func TestDouble(t *testing.T)`. Die Tabelle speichert Paare aus Eingabe und erwarteter Antwort.",
+        "how": "Vergleichen Sie in der Schleife den tatsächlichen Wert mit dem erwarteten Wert. Bei einer Abweichung rufen Sie `t.Errorf(\"got %d, want %d\", got, want)` auf. Sie können den Fall anhand seines Namens herausgreifen, indem Sie `t.Run(\"zero\", func(t *testing.T) { ... })` verwenden.",
+        "experiment": "Korrigieren Sie die falsche Erwartung und fügen Sie eine Null als Eingabe hinzu. Bringen Sie die Berechnung anschließend absichtlich zum Absturz und vergewissern Sie sich, dass der Test dies erkennt."
+      },
+      "fr": {
+        "why": "Enregistrez le test dans `double_test.go` et importez `testing`. La commande `go test ./...` trouvera la fonction `func TestDouble(t *testing.T)`. Le tableau stocke les paires d'entrées et de réponses attendues.",
+        "how": "Dans la boucle, comparez la valeur réelle à la valeur attendue. En cas de divergence, appelez `t.Errorf(\"got %d, want %d\", got, want)`. Vous pouvez isoler un cas par son nom à l'aide de `t.Run(\"zero\", func(t *testing.T) { ... })`.",
+        "experiment": "Corrigez l'attente erronée et ajoutez une entrée nulle. Ensuite, faites exprès de fausser le calcul et assurez-vous que le test le détecte."
+      },
+      "zh-CN": {
+        "why": "将测试代码保存到 `double_test.go` 中，并导入 `testing`。执行命令 `go test ./...` 将找到函数 `func TestDouble(t *testing.T)`。该表存储了输入与预期返回值的配对。",
+        "how": "在循环中，将实际值与预期值进行比较。若出现偏差，请调用 `t.Errorf(\"got %d, want %d\", got, want)`。可通过 `t.Run(\"zero\", func(t *testing.T) { ... })` 按名称指定特定情况。",
+        "experiment": "修正错误的预期，并添加一个零值输入。然后故意让计算出错，并确保测试能检测到这一点。"
+      }
+    }
+  },
+  "docker-lab": {
+    "answer": 1,
+    "example": "n, err := strconv.Atoi(\"0\")\nfmt.Println(err == nil, n > 0)",
+    "outputs": ["false false", "true false"],
+    "correct": 1,
+    "text": {
+      "ru": {
+        "why": "Образ содержит файлы и команду запуска. Контейнер — запущенный экземпляр образа. В `Dockerfile` инструкция `FROM` выбирает основу, `COPY` переносит файлы, `CMD` задаёт команду по умолчанию.",
+        "how": "При запуске `docker run -e SIZE=0 app` функция `os.Getenv(\"SIZE\")` получит строку. Сначала разберите число, потом отдельно проверьте допустимый диапазон.",
+        "experiment": "Сравните пустую строку, ноль и единицу. Для каждого ввода укажите первую неудачную проверку."
+      },
+      "en": {
+        "why": "An image contains files and a startup command. A container is a running instance of an image. In a `Dockerfile`, the `FROM` directive selects a base image, `COPY` copies files, and `CMD` specifies the default command.",
+        "how": "When you run `docker run -e SIZE=0 app`, the `os.Getenv(\"SIZE\")` function will return a string. First, parse the number, then check the valid range separately.",
+        "experiment": "Compare an empty string, zero, and one. For each input, specify the first validation failure."
+      },
+      "es": {
+        "why": "Una imagen contiene archivos y un comando de ejecución. Un contenedor es una instancia de la imagen que se ha puesto en marcha. En el `Dockerfile`, la instrucción `FROM` selecciona la imagen base, `COPY` copia los archivos y `CMD` establece el comando por defecto.",
+        "how": "Al ejecutar `docker run -e SIZE=0 app`, la función `os.Getenv(\"SIZE\")` obtendrá una cadena de caracteres. Primero, extrae el número y, a continuación, comprueba por separado si se encuentra dentro del rango válido.",
+        "experiment": "Compara una cadena vacía, el cero y el uno. Para cada entrada, indica la primera comprobación que falla."
+      },
+      "pt-BR": {
+        "why": "Uma imagem contém arquivos e um comando de execução. Um contêiner é uma instância da imagem em execução. No `Dockerfile`, a instrução `FROM` seleciona a imagem base, `COPY` copia os arquivos e `CMD` define o comando padrão.",
+        "how": "Ao executar `docker run -e SIZE=0 app`, a função `os.Getenv(\"SIZE\")` receberá uma string. Primeiro, extraia o número e, em seguida, verifique separadamente se ele está dentro do intervalo permitido.",
+        "experiment": "Compare uma linha vazia, o zero e o um. Para cada entrada, indique a primeira verificação que falhou."
+      },
+      "de": {
+        "why": "Ein Image enthält Dateien und einen Startbefehl. Ein Container ist eine ausgeführte Instanz eines Images. Im `Dockerfile` wählt die Anweisung `FROM` die Basis aus, `COPY` kopiert Dateien und `CMD` legt den Standardbefehl fest.",
+        "how": "Beim Ausführen von `docker run -e SIZE=0 app` gibt die Funktion `os.Getenv(\"SIZE\")` eine Zeichenkette zurück. Analysieren Sie zunächst die Zahl und prüfen Sie anschließend separat, ob sie innerhalb des zulässigen Bereichs liegt.",
+        "experiment": "Vergleichen Sie eine leere Zeile, die Null und die Eins. Geben Sie für jede Eingabe die erste fehlgeschlagene Überprüfung an."
+      },
+      "fr": {
+        "why": "Une image contient des fichiers et une commande de démarrage. Un conteneur est une instance de l'image en cours d'exécution. Dans le fichier `Dockerfile`, l'instruction `FROM` sélectionne l'image de base, `COPY` copie les fichiers et `CMD` définit la commande par défaut.",
+        "how": "Lors de l'exécution de `docker run -e SIZE=0 app`, la fonction `os.Getenv(\"SIZE\")` renverra une chaîne de caractères. Commencez par extraire le nombre, puis vérifiez séparément s'il se situe dans la plage autorisée.",
+        "experiment": "Comparez une chaîne vide, zéro et un. Pour chaque entrée, indiquez la première vérification qui échoue."
+      },
+      "zh-CN": {
+        "why": "镜像包含文件和启动命令。容器是已启动的镜像实例。在 `Dockerfile` 中，`FROM` 指令用于选择基础镜像，`COPY` 指令用于复制文件，`CMD` 指令用于设置默认命令。",
+        "how": "在运行 `docker run -e SIZE=0 app` 时，函数 `os.Getenv(\"SIZE\")` 将返回一个字符串。首先将该字符串解析为数字，然后单独检查其是否在有效范围内。",
+        "experiment": "请比较空字符串、零和1。对于每个输入，请指出第一次验证失败的情况。"
+      }
+    }
+  },
+  "backend-lab": {
+    "answer": 0,
+    "example": "page := []int{}\nfor _, n := range []int{-1, 2, 4} {\n if n > 0 { page = append(page, n) }\n if len(page) == 2 { break }\n}\nfmt.Println(page)",
+    "outputs": ["[2 4]", "[2]"],
+    "correct": 0,
+    "text": {
+      "ru": {
+        "why": "До формирования страницы проверьте параметры запроса и отберите доступные записи. Установите устойчивый порядок, например по идентификатору.",
+        "how": "Смещение и лимит относятся к видимым записям. Если сначала ограничить сырые строки, скрытая запись займёт место и страница окажется неполной.",
+        "experiment": "Вставьте ещё одну скрытую запись перед четвёркой. Затем проверьте пустую страницу за пределами списка."
+      },
+      "en": {
+        "why": "Before the page is rendered, check the query parameters and select the available records. Sort them in a consistent order, such as by ID.",
+        "how": "Offset and limit apply to visible records. If you limit the raw rows first, a hidden record will take up space and the page will be incomplete.",
+        "experiment": "Insert one more hidden entry before the number four. Then check the blank page outside the list."
+      },
+      "es": {
+        "why": "Antes de generar la página, comprueba los parámetros de la consulta y selecciona los registros disponibles. Establece un orden fijo, por ejemplo, por identificador.",
+        "how": "El desplazamiento y el límite se aplican a los registros visibles. Si primero se limitan las filas sin procesar, el registro oculto ocupará ese espacio y la página quedará incompleta.",
+        "experiment": "Inserta otra entrada oculta antes del número cuatro. A continuación, comprueba la página en blanco que hay fuera de la lista."
+      },
+      "pt-BR": {
+        "why": "Antes de gerar a página, verifique os parâmetros da consulta e selecione os registros disponíveis. Defina uma ordem consistente, por exemplo, por identificador.",
+        "how": "O deslocamento e o limite se referem aos registros visíveis. Se limitarmos primeiro as linhas brutas, o registro oculto ocupará espaço e a página ficará incompleta.",
+        "experiment": "Insira mais um registro oculto antes do número quatro. Em seguida, verifique a página em branco fora da lista."
+      },
+      "de": {
+        "why": "Überprüfen Sie vor dem Erstellen der Seite die Abfrageparameter und wählen Sie die verfügbaren Datensätze aus. Legen Sie eine feste Sortierreihenfolge fest, beispielsweise nach der ID.",
+        "how": "Verschiebung und Begrenzung beziehen sich auf die sichtbaren Datensätze. Wenn man zunächst die Rohdatensätze begrenzt, nimmt der ausgeblendete Datensatz Platz ein, sodass die Seite unvollständig erscheint.",
+        "experiment": "Fügen Sie vor der Vier noch einen versteckten Eintrag ein. Überprüfen Sie anschließend die leere Seite außerhalb der Liste."
+      },
+      "fr": {
+        "why": "Avant de générer la page, vérifiez les paramètres de la requête et sélectionnez les enregistrements disponibles. Définissez un ordre stable, par exemple par identifiant.",
+        "how": "Le décalage et la limite s'appliquent aux enregistrements visibles. Si l'on limite d'abord le nombre de lignes brutes, l'enregistrement masqué prendra la place et la page sera incomplète.",
+        "experiment": "Insérez une autre entrée masquée avant le numéro 4. Vérifiez ensuite s'il y a une page blanche en dehors de la liste."
+      },
+      "zh-CN": {
+        "why": "在生成页面之前，请检查查询参数并筛选出可用的记录。按某个标准（例如标识符）设定一个稳定的排序顺序。",
+        "how": "偏移量和限制均适用于可见记录。如果先对原始行进行限制，隐藏记录将占据空间，导致页面显示不完整。",
+        "experiment": "在“4”前面再插入一条隐藏条目。然后检查列表外的空白页。"
+      }
+    }
+  }
+}

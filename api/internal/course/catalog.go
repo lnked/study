@@ -1,25 +1,17 @@
 package course
 
 func Catalog() Course {
-	catalog := Course{Version: "1.8.0", Modules: []Module{
+	catalog := Course{Version: "1.9.0", Modules: []Module{
 		{ID: "basics", Title: "Основы", Stages: []Stage{
 			{ID: "intro", Title: "Знакомство с Go", Lessons: []Lesson{
 				{ID: "print-line", Title: "Первая строка", Text: "Выполнение начинается с функции main. Вызов fmt.Println выводит строку и добавляет перенос строки.",
 					Walkthrough: firstLine(),
-					Tasks: []Task{{ID: "greeting", Title: "Приветствие", Variants: []Variant{
-						{ID: "hello-go", Prompt: "Выведите Привет, Go! с переносом строки.", Answer: `fmt.Println("Привет, Go!")`, HiddenTests: []string{"Привет, Go!\n"}},
-						{ID: "hello-world", Prompt: "Выведите Привет, мир! с переносом строки.", Answer: `fmt.Println("Привет, мир!")`, HiddenTests: []string{"Привет, мир!\n"}},
-					}}},
 				},
 				{ID: "print-order", Walkthrough: printOrder(), Title: "Порядок вывода", Text: "Внутри main команды выполняются сверху вниз. Если сначала вызвать fmt.Println(1), а затем fmt.Println(2), в консоли появится 1, а на следующей строке — 2. Чтобы поменять строки местами, переставьте вызовы."},
 			}},
 			{ID: "types", Title: "Переменные и типы данных", Requires: "intro", Lessons: []Lesson{
 				{ID: "declare", Title: "Короткое объявление", Text: "Внутри функции запись n := 5 создаёт переменную n типа int и присваивает ей значение 5.",
 					Walkthrough: declare(),
-					Tasks: []Task{{ID: "print-number", Title: "Вывод числа", Variants: []Variant{
-						{ID: "five", Prompt: "Объявите n со значением 5 и выведите его.", Answer: "n := 5\nfmt.Println(n)", HiddenTests: []string{"5\n"}},
-						{ID: "eight", Prompt: "Объявите n со значением 8 и выведите его.", Answer: "n := 8\nfmt.Println(n)", HiddenTests: []string{"8\n"}},
-					}}},
 				},
 			}},
 			{ID: "conditions", Title: "Условия", Requires: "types", Lessons: []Lesson{{ID: "compare", Title: "Сравнение чисел", Text: "Конструкция if выбирает, какой блок кода выполнить. Если условие истинно, Go выполняет первый блок. Иначе выполняется блок else.", Walkthrough: compare()}}},

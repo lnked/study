@@ -2,7 +2,13 @@
 // Only the two editable Go files and stdin come from the browser.
 package workbench
 
-import "strings"
+import (
+	"maps"
+	"slices"
+	"strings"
+)
+
+func RequiredProjects() []string { return slices.Sorted(maps.Keys(projects)) }
 
 type Project struct {
 	Title           string   `json:"title"`
@@ -106,7 +112,7 @@ null
 `, expected: "{}\n{\"a\":5,\"b\":3}\nERROR\nERROR\nERROR\nERROR\n"},
 	"downloader": {Title: "Конкурентный загрузчик", Steps: []string{
 		"Вместо сети используйте Fetch из model.go. Каждая строка содержит имена файлов через пробел. Любое имя, кроме missing, даёт строку data:имя.",
-		"Создайте до трёх работников. Запустите их через go, передайте индексы через канал. Сохраните исходный порядок и соедините результаты запятой.",
+		"При пяти файлах загружайте одновременно от двух до трёх файлов. Запустите их через go, передайте индексы через канал. Сохраните исходный порядок и соедините результаты запятой.",
 		"При ошибке верните ERROR без частичного ответа. Дождитесь всех работников. Для пустого ввода верните пустую строку. Реальный HTTP и отмена по контексту разбираются в labs/download.go."},
 		Model: `package main
 import "errors"
@@ -121,7 +127,7 @@ func Handle(line string) string {
  // Распределите задания между работниками.
  return "ERROR"
 }
-`, Example: "a b c\nmissing\n", Output: "data:a,data:b,data:c\nERROR\n", input: "a\nx y x z q\na missing b\n\nтест\n", expected: "data:a\ndata:x,data:y,data:x,data:z,data:q\nERROR\n\ndata:тест\n"},
+`, Example: "a b c\nmissing\n", Output: "data:a,data:b,data:c\nERROR\n", input: "a\nx y x z q\nb c d e f\na missing b\n\nтест\n", expected: "data:a\ndata:x,data:y,data:x,data:z,data:q\ndata:b,data:c,data:d,data:e,data:f\nERROR\n\ndata:тест\n"},
 	"rest": {Title: "REST API каталога", Main: httpMain, Steps: []string{
 		"Опишите хранилище названий. В каждой строке заданы метод, символ - и тело. main.go вызывает обработчик через httptest без сетевых соединений.",
 		"GET /ads возвращает JSON-массив названий по порядку добавления, изначально []. POST /ads принимает обычный текст, обрезает пробелы, добавляет название и возвращает 201 и OK.",

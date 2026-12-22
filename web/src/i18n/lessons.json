@@ -1,0 +1,107 @@
+{
+  "Предскажите вывод": [
+    "Predict the program's output",
+    "Predice el resultado del programa",
+    "Preveja o resultado do programa",
+    "Sagen Sie die Ausgabe des Programms voraus",
+    "Prédisez le résultat du programme",
+    "请预测该程序的输出结果"
+  ],
+  "Верно!": ["That's right!", "¡Exacto!", "Isso mesmo!", "Stimmt!", "C'est vrai !", "没错！"],
+  "Попробуйте ещё раз.": [
+    "Please try again.",
+    "Inténtalo de nuevo.",
+    "Tente novamente.",
+    "Versuchen Sie es noch einmal.",
+    "Réessayez.",
+    "请再试一次。"
+  ],
+  "Проверьте себя на другом примере": [
+    "Test yourself with another example",
+    "Compruébalo con otro ejemplo",
+    "Teste seus conhecimentos com outro exemplo",
+    "Testen Sie sich anhand eines weiteren Beispiels",
+    "Testez vos connaissances avec un autre exemple",
+    "通过另一个例子来检验一下自己"
+  ],
+  "Вернуться к объяснению": [
+    "Back to the explanation",
+    "Volver a la explicación",
+    "Voltar à explicação",
+    "Zurück zur Erklärung",
+    "Retour à l'explication",
+    "返回说明"
+  ],
+  "Повторите перед следующей попыткой": [
+    "Review these topics before your next attempt",
+    "Repasa estos temas antes de volver a intentarlo",
+    "Repasse esses tópicos antes da próxima tentativa",
+    "Wiederholen Sie diese Themen vor dem nächsten Versuch.",
+    "Révisez ces points avant votre prochaine tentative",
+    "在下一次尝试之前，请复习这些内容"
+  ],
+  "Начальное значение целого числа": [
+    "Initial value of an integer",
+    "Valor inicial de un número entero",
+    "Valor inicial de um número inteiro",
+    "Ausgangswert einer ganzen Zahl",
+    "Valeur initiale d'un nombre entier",
+    "整数的初始值"
+  ],
+  "Границы среза": [
+    "Slice Bounds in the Go Programming Language",
+    "Los límites de un «slice» en el lenguaje de programación Go",
+    "Limites de slice na linguagem de programação Go",
+    "Slice-Grenzen in der Programmiersprache Go",
+    "Les limites d'un slice dans le langage de programmation Go",
+    "Go 编程语言中的切片边界"
+  ],
+  "Проверка наличия ключа": [
+    "Checking if a key exists in a map",
+    "Comprobación de si existe una clave en el mapa",
+    "Verificação da existência de uma chave no mapa",
+    "Prüfung, ob ein Schlüssel in der Map vorhanden ist",
+    "Vérification de l'existence d'une clé dans la table",
+    "检查map中是否存在键"
+  ],
+  "Сохранение причины ошибки": [
+    "Saving the cause of the error",
+    "Almacenamiento de la causa del error",
+    "Salvar a causa do erro",
+    "Speichern der Fehlerursache",
+    "Enregistrement de la cause de l'erreur",
+    "保存错误原因"
+  ],
+  "Отложенный вызов": [
+    "Deferred function call (defer)",
+    "Llamada diferida a una función (defer)",
+    "Chamada diferida de função (defer)",
+    "Aufgeschobener Funktionsaufruf (defer)",
+    "Appel différé d'une fonction (defer)",
+    "函数延迟调用（defer）"
+  ],
+  "Отключение ветки select": [
+    "Disabling the \"select\" branch",
+    "Desactivación de la rama «select»",
+    "Desativação do ramo “select”",
+    "Deaktivierung des Select-Zweigs",
+    "Désactivation de la branche « select »",
+    "禁用 select 分支"
+  ],
+  "Откат транзакции": [
+    "Transaction Rollback in the Database",
+    "Reversión de una transacción en la base de datos",
+    "Revertação de uma transação no banco de dados",
+    "Rückgängigmachen einer Transaktion in der Datenbank",
+    "Annulation d'une transaction dans la base de données",
+    "数据库中的事务回滚"
+  ],
+  "На счёте было 100. В транзакции списали 30, затем успешно выполнили Rollback. Сколько осталось?": [
+    "The account balance was 100. A transaction debited 30, and then a rollback was successfully performed. How much is left?",
+    "Había 100 en la cuenta. En la transacción se cargaron 30 y, a continuación, se realizó correctamente un rollback. ¿Cuánto queda?",
+    "Havia 100 na conta. Foram debitados 30 na transação e, em seguida, foi executado com sucesso um rollback. Quanto restou?",
+    "Auf dem Konto waren 100. Bei der Transaktion wurden 30 abgebucht, anschließend wurde ein Rollback erfolgreich durchgeführt. Wie viel ist noch übrig?",
+    "Le solde était de 100. Lors d'une transaction, 30 ont été débités, puis un rollback a été effectué avec succès. Combien reste-t-il ?",
+    "账户余额为100。某笔交易扣除了30，随后成功执行了回滚。还剩多少？"
+  ]
+}

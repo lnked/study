@@ -77,7 +77,6 @@ ${indexed.map((path) => `  <url><loc>${origin}${path}</loc></url>`).join("\n")}
           content={indexed.includes(page) ? "index, follow" : "noindex, nofollow"}
         />
         <link rel="canonical" href={url} />
-        {preview && <link rel="stylesheet" href="/src/i18n/locales.css" />}
         {page !== "/login/" && (
           <>
             {alternatives.map((value) => (

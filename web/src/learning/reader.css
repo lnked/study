@@ -368,7 +368,7 @@
 }
 .guide-example,
 .diagram,
-.guide-question {
+:is(.guide-question, .prediction) {
   min-width: 0;
 }
 .guide-example .eyebrow {
@@ -395,7 +395,7 @@
   border-inline-start: 3px solid transparent;
   padding-right: 18px;
 }
-.guide-code code > span > span {
+.guide-code code > span > span[aria-hidden] {
   display: inline-block;
   color: #afc7c7;
   width: 3em;
@@ -432,7 +432,7 @@
 .diagram-controls,
 .diagram-controls label,
 .diagram-range,
-.guide-question [role="group"] {
+:is(.guide-question, .prediction) [role="group"] {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -448,18 +448,18 @@
   font: 600 14px/1.5 var(--mono);
 }
 .diagram-state dd > span.changed,
-.guide-question [aria-pressed="true"] {
+:is(.guide-question, .prediction) [aria-pressed="true"] {
   border-color: var(--teal);
   color: var(--teal);
   background: color-mix(in srgb, var(--teal) 9%, transparent);
   box-shadow: inset 0 -2px var(--teal);
 }
 .diagram-controls,
-.guide-question [role="group"] {
+:is(.guide-question, .prediction) [role="group"] {
   margin-top: 14px;
 }
 .diagram-controls button,
-.guide-question button,
+:is(.guide-question, .prediction) button,
 .diagram-controls select {
   border: 1px solid var(--line);
   min-width: 44px;
@@ -495,7 +495,7 @@
   flex: 1;
   height: 32px;
 }
-.guide-question [role="status"]:not(:empty) {
+:is(.guide-question, .prediction) [role="status"]:not(:empty) {
   margin-top: 12px;
 }
 @media (max-width: 920px) {
@@ -519,4 +519,30 @@
   .diagram-controls .primary {
     padding-inline: 10px;
   }
+}
+
+.lesson-guide p + p {
+  margin-top: 12px;
+}
+.lesson-guide p code {
+  font-size: 0.92em;
+  color: var(--teal);
+  white-space: pre-wrap;
+}
+.lesson-guide [data-correct="true"] strong {
+  color: var(--teal);
+}
+.prediction {
+  min-width: 0;
+}
+.prediction h3 {
+  margin-top: 18px;
+}
+.prediction button {
+  font-family: monospace;
+  white-space: pre-wrap;
+}
+.experiment {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
 }

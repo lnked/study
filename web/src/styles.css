@@ -1,5 +1,6 @@
 @import "@fontsource-variable/mona-sans/index.css";
 @import "./login.css";
+@import "./i18n/locales.css";
 
 @media (scripting: none) {
   .requires-js {
@@ -18,6 +19,14 @@
     "Mona Sans Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix",
     "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+:root.study-dark {
+  background: #121f20;
+  color: #e1eeec;
+  --line: #425b5a;
+  --muted: #bad0ce;
+  --teal: #70dacf;
+  color-scheme: dark;
 }
 * {
   box-sizing: border-box;
@@ -493,7 +502,7 @@ h3 {
   nav .primary {
     display: none;
   }
-  nav a[href="/login/"] {
+  nav > a[href="/login/"] {
     color: var(--teal);
   }
 }
@@ -507,4 +516,126 @@ samp {
 select,
 textarea {
   font-family: inherit;
+}
+
+.header-tools,
+.login-header {
+  display: flex;
+  align-items: center;
+}
+.login-header {
+  width: 100%;
+  justify-content: space-between;
+}
+.header-tools {
+  gap: 4px;
+  flex-shrink: 0;
+}
+.theme-toggle,
+.profile-link,
+.public-language {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 10px;
+  color: inherit;
+}
+.theme-toggle:hover,
+.profile-link:hover,
+.public-language:hover {
+  background: color-mix(in srgb, var(--teal) 10%, transparent);
+  color: var(--teal);
+}
+.theme-toggle .lucide-sun,
+.study-dark .theme-toggle .lucide-moon {
+  display: none;
+}
+.study-dark .theme-toggle .lucide-sun {
+  display: block;
+}
+.public-language {
+  gap: 6px;
+  padding-inline: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.public-language span:first-child {
+  font-size: 18px;
+  line-height: 1;
+}
+.public-language select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+.public-language:has(select:focus-visible) {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+.study-dark :is(.panel, article, .login-card, .quiz button) {
+  background: #1b3032;
+  color: #edf9f7;
+}
+.study-dark :is(.stamp, .quiz button[aria-pressed="true"]) {
+  background: #24514d;
+}
+.study-dark .login [role="alert"] {
+  color: #ffa9a3;
+}
+@media (max-width: 810px) {
+  nav.wrap:not(.student-nav) {
+    height: auto;
+    min-height: 64px;
+    gap: 0 12px;
+    flex-wrap: wrap;
+  }
+  nav.wrap:not(.student-nav) .primary {
+    display: none;
+  }
+}
+@media (max-width: 420px) {
+  nav.wrap:not(.student-nav) {
+    gap: 0 6px;
+  }
+  .public-language {
+    padding-inline: 4px;
+    gap: 4px;
+  }
+  .header-tools {
+    gap: 0;
+  }
+}
+@media (max-width: 359px) {
+  nav.wrap:not(.student-nav) a[href="#program"] {
+    display: none;
+  }
+}
+@media (scripting: none) {
+  .header-tools.requires-js {
+    display: none;
+  }
+}
+
+.study-resuming #root {
+  visibility: hidden;
+}
+.session-pending,
+.session-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 40vh;
+  color: var(--muted);
+}
+.session-overlay {
+  position: fixed;
+  inset: 0;
 }

@@ -2847,13 +2847,13 @@
     "Utilisez Fetch à partir de model.go au lieu d'un réseau. Chaque ligne contient des noms de fichiers séparés par des espaces. Chaque nom sauf missing renvoie data:name.",
     "使用model.go的Fetch而不是网络。每行包含空格分隔出的文件名。除了missing之外,每个名称都返回data:name 。"
   ],
-  "Создайте до трёх работников. Запустите их через go, передайте индексы через канал. Сохраните исходный порядок и соедините результаты запятой.": [
-    "Start up to three workers with go. Send indices over a channel. Keep the original order and join the results with commas.",
-    "Comience hasta tres trabajadores con go. Enviar índices sobre un canal. Mantenga el orden original y únase a los resultados con comas.",
-    "Iniciar até três trabalhadores com go. Enviar índices sobre um canal. Manter a ordem original e juntar os resultados com vírgulas.",
-    "Starten Sie bis zu drei Worker mit go. Senden Sie Indizes über einen Kanal. Behalten Sie die ursprüngliche Reihenfolge bei und verbinden Sie die Ergebnisse mit Kommas.",
-    "Commencez jusqu'à trois travailleurs avec go. Envoyez des indices sur un canal. Gardez l'ordre original et rejoignez les résultats avec des virgules.",
-    "用 go 启动最多三个工作协程，通过通道发送索引。保持原始顺序，用逗号拼接结果。"
+  "При пяти файлах загружайте одновременно от двух до трёх файлов. Запустите их через go, передайте индексы через канал. Сохраните исходный порядок и соедините результаты запятой.": [
+    "For five files, download two or three at a time. Start workers with go. Send indices over a channel. Keep the original order and join the results with commas.",
+    "Para cinco archivos, descarga dos o tres a la vez. Inicia los trabajadores con go. Enviar índices sobre un canal. Mantenga el orden original y únase a los resultados con comas.",
+    "Para cinco arquivos, baixe dois ou três por vez. Inicie os trabalhadores com go. Enviar índices sobre um canal. Manter a ordem original e juntar os resultados com vírgulas.",
+    "Lade bei fünf Dateien zwei oder drei gleichzeitig herunter. Starte die Worker mit go. Senden Sie Indizes über einen Kanal. Behalten Sie die ursprüngliche Reihenfolge bei und verbinden Sie die Ergebnisse mit Kommas.",
+    "Pour cinq fichiers, téléchargez-en deux ou trois à la fois. Lancez les workers avec go. Envoyez des indices sur un canal. Gardez l'ordre original et rejoignez les résultats avec des virgules.",
+    "有五个文件时，同时下载两到三个。用 go 启动工作协程，通过通道发送索引。保持原始顺序，用逗号拼接结果。"
   ],
   "При ошибке верните ERROR без частичного ответа. Дождитесь всех работников. Для пустого ввода верните пустую строку. Реальный HTTP и отмена по контексту разбираются в labs/download.go.": [
     "On failure return ERROR without partial results. Wait for all workers. Return an empty line for empty input. See labs/download.go for HTTP and cancellation.",
@@ -3129,5 +3129,13 @@
     "Aufgabe geändert. Kopiere den Code und lade die Lektion neu.",
     "Exercice modifié. Copiez le code et rechargez la leçon.",
     "练习已更新。请复制代码并重新加载课程。"
+  ],
+  "Зачёт сохранён. Чтобы проверить текущий код, сдайте проект ещё раз.": [
+    "Credit retained. Submit again to check the current code.",
+    "El crédito se conserva. Vuelve a enviar el proyecto para comprobar el código actual.",
+    "O crédito foi mantido. Envie novamente para verificar o código atual.",
+    "Der Erfolg bleibt erhalten. Reiche den aktuellen Code zur Prüfung erneut ein.",
+    "Le projet reste validé. Soumettez-le à nouveau pour vérifier le code actuel.",
+    "已保留通过记录。请重新提交以检查当前代码。"
   ]
 }

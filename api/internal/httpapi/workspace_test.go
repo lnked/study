@@ -124,9 +124,14 @@ func TestWorkspaceHTTP(t *testing.T) {
 	if strings.Contains(post(prefix+`exam"}`, 200), "correct") {
 		t.Fatal("answers leaked")
 	}
+	if got := post(prefix+`certificate","answers":[1,0,2,1,0,0,0]}`, 422); !strings.Contains(got, "sql-lab") || !strings.Contains(got, "context-lab") || strings.Contains(got, "declare") || strings.Contains(got, "correct") {
+		t.Fatal(got)
+	}
 	post(prefix+`certificate","answers":[1]}`, 422)
 	post(prefix+`certificate","answers":[1,null,2,1,null,2,1]}`, 422)
 	post(prefix+`certificate","answers":[1,0,2,1,0,2,1]}`, 403)
+	post(prefix+`certificate","alternate":true,"answers":[1,0,2,1,0,2,1]}`, 422)
+	post(prefix+`certificate","alternate":true,"answers":[2,1,0,2,1,0,2]}`, 403)
 	post(prefix+`erase","confirm":"other@example.test"}`, 400)
 	post(prefix+`erase","confirm":"alice@example.test"}`, 200)
 	post(prefix+`stats"}`, 401)

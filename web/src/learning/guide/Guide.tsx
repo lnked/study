@@ -1,18 +1,20 @@
+import { highlightGo } from "../highlight";
 import { panelText } from "../../i18n/panel";
 import type { Locale } from "../../routes";
 import { ui } from "../../i18n/study";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, Pause, Play, RotateCcw } from "lucide-react";
 import { describeFrame, playback, type Diagram, type Guide } from "./model";
 
 function Code({ example, line, locale }: { example: string; line?: number; locale: Locale }) {
+  const lines = useMemo(() => highlightGo(example), [example]);
   return (
     <pre className="guide-code" tabIndex={0} aria-label={locale === "ru" ? "Фрагмент Go" : "Go"}>
       <code>
-        {example.split("\n").map((source, i) => (
+        {lines.map((source, i) => (
           <span key={i} aria-current={line === i + 1 ? "step" : undefined}>
             <span aria-hidden="true">{i + 1}</span>
-            {source}
+            <span dangerouslySetInnerHTML={{ __html: source }} />
             {"\n"}
           </span>
         ))}
@@ -142,6 +144,51 @@ export function DiagramPlayer({
   );
 }
 
+function Inline({ text }: { text: string }) {
+  return <p>{text.split("`").map((piece, i) => (i % 2 ? <code key={i}>{piece}</code> : piece))}</p>;
+}
+
+function SelfCheck({
+  question,
+  choices,
+  correct,
+  locale,
+  explanation,
+}: {
+  question: string;
+  choices: string[];
+  correct?: number;
+  locale: Locale;
+  explanation: string;
+}) {
+  const [choice, choose] = useState<number>();
+  return (
+    <>
+      <div role="group" aria-label={question}>
+        {choices.map((item, i) => (
+          <button key={i} aria-pressed={i === choice} onClick={() => choose(i)}>
+            {item}
+          </button>
+        ))}
+      </div>
+      <p role="status" data-correct={choice === undefined ? undefined : choice === correct}>
+        {choice !== undefined && (
+          <>
+            {correct !== undefined && (
+              <strong>
+                {choice === correct
+                  ? panelText("Верно!", locale)
+                  : panelText("Попробуйте ещё раз.", locale)}{" "}
+              </strong>
+            )}
+            {explanation}
+          </>
+        )}
+      </p>
+    </>
+  );
+}
+
 export function LessonGuide({ guide, locale = "ru" }: { guide: Guide; locale?: Locale }) {
   const translation = guide.translations?.[locale];
   const lang = translation ? locale : "ru";
@@ -153,14 +200,16 @@ export function LessonGuide({ guide, locale = "ru" }: { guide: Guide; locale?: L
         { id: "practice", title: t.practice, text: translation.practice },
       ]
     : guide.sections;
-  const [choice, choose] = useState<number>();
+  const note = guide.experiment;
+  const prose = note?.text[lang] ?? note?.text.ru;
   return (
     <section lang={lang} className="lesson-guide" aria-label={t.guide} data-guide={guide.id}>
       <div className="guide-panes">
-        {sections.map((section) => (
+        {sections.map((section, index) => (
           <div key={section.id} data-section={section.id}>
             <h2>{section.title}</h2>
             <p>{section.text}</p>
+            {prose && <Inline text={index === 0 ? prose.why : prose.how} />}
           </div>
         ))}
       </div>
@@ -176,20 +225,39 @@ export function LessonGuide({ guide, locale = "ru" }: { guide: Guide; locale?: L
         <div className="guide-question">
           <h3>{t.self}</h3>
           <p>{content.question}</p>
-          <div role="group" aria-label={content.question}>
-            {content.choices.map((item, i) => (
-              <button key={item} aria-pressed={i === choice} onClick={() => choose(i)}>
-                {item}
-              </button>
-            ))}
-          </div>
-          <p role="status">{choice !== undefined && content.explanation}</p>
+          <SelfCheck
+            key={guide.id}
+            question={content.question}
+            choices={content.choices}
+            correct={note?.answer}
+            locale={lang}
+            explanation={content.explanation}
+          />
         </div>
         <div className="guide-summary">
           <h3>{t.summary}</h3>
           <p>{content.summary}</p>
         </div>
       </div>
+      {note && prose && (
+        <div className="guide-panes experiment" key={guide.id}>
+          <div className="guide-example">
+            <h3>{panelText("Предскажите вывод", lang)}</h3>
+            <Code example={note.example} locale={lang} />
+          </div>
+          <div className="prediction">
+            <SelfCheck
+              question={panelText("Предскажите вывод", lang)}
+              choices={note.outputs}
+              correct={note.correct}
+              locale={lang}
+              explanation={note.outputs[note.correct]}
+            />
+            <h3>{panelText("Проверьте себя на другом примере", lang)}</h3>
+            <Inline text={prose.experiment} />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

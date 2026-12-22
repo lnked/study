@@ -67,7 +67,8 @@ func check(ctx context.Context, run runner.Execute, stage string, variant int, t
 	if !matches {
 		return r, nil
 	}
-	harness, hint := program(stage, task.ID, source, task.Cases)
+	probe := course.Probe(stage, task.ID, variant, task.Cases)
+	harness, hint := privateProgram(stage, task.ID, source, task.Cases, variant, probe)
 	if hint != "" {
 		checks.Hint = hint
 		return r, nil
@@ -93,7 +94,11 @@ func check(ctx context.Context, run runner.Execute, stage string, variant int, t
 		return r, nil
 	}
 	lines := strings.SplitAfter(private.Output, "\n")
-	if len(lines) != len(task.Cases)+1 || lines[len(lines)-1] != "" {
+	expectedLines := len(task.Cases) + 1
+	if probe.Expected != "" {
+		expectedLines++
+	}
+	if len(lines) != expectedLines || lines[len(lines)-1] != "" {
 		checks.Hint = "Верните значение из Solve. Уберите дополнительные вызовы печати из функции."
 		return r, nil
 	}
@@ -104,8 +109,17 @@ func check(ctx context.Context, run runner.Execute, stage string, variant int, t
 		checks.Passed = append(checks.Passed, ok)
 		r.passed = r.passed && ok
 	}
+	// Keep the published case count stable. The final private check
+	// also requires the result for independently varied data.
+	probeFailed := probe.Expected != "" && lines[len(task.Cases)] != probe.Expected
+	if probeFailed {
+		checks.Passed[len(checks.Passed)-1] = false
+		r.passed = false
+	}
 	if !checks.Passed[0] {
 		checks.Hint = "Вывод main совпал с примером, но Solve вернула другой результат для того же аргумента."
+	} else if probeFailed {
+		checks.Hint = "Проверьте решение с другими данными при том же `n`."
 	} else if !r.passed {
 		checks.Hint = "Пример пройден. Проверьте, как результат зависит от аргумента n, и попробуйте другие значения."
 	}
@@ -123,6 +137,10 @@ func singleType(list *ast.FieldList, want string) bool {
 // Parse only bounded source that already compiled in the sandbox. Never
 // execute or type-check learner code in the API process.
 func program(stage, id, source string, cases []course.Case) (string, string) {
+	return privateProgram(stage, id, source, cases, 1, course.SkillProbe{})
+}
+
+func privateProgram(stage, id, source string, cases []course.Case, variant int, probe course.SkillProbe) (string, string) {
 	set := token.NewFileSet()
 	file, err := parser.ParseFile(set, "main.go", source, parser.SkipObjectResolution)
 	if err != nil {
@@ -148,13 +166,25 @@ func program(stage, id, source string, cases []course.Case) (string, string) {
 	if main == nil || solve == nil || solve.Type.TypeParams != nil || !singleType(solve.Type.Params, "int") || !singleType(solve.Type.Results, ret) {
 		return "", "Сохраните main и объявите func Solve(n int) " + ret + ". Верните результат через return."
 	}
-	if hint := structureHint(stage, id, solve.Body); hint != "" {
+	solution, hint := solutionBody(stage, id, variant, file, solve)
+	if hint != "" {
+		return "", hint
+	}
+	if hint := structureHint(stage, id, solution); hint != "" {
 		return "", hint
 	}
 	var body strings.Builder
 	body.WriteString("{\n")
 	for _, c := range cases {
 		fmt.Fprintf(&body, "fmt.Println(Solve(%d))\n", c.Input)
+	}
+	if probe.Expected != "" {
+		pos := set.File(solve.Body.Pos())
+		tail := source[pos.Offset(solution.List[0].Pos()):pos.Offset(solve.Body.End())]
+		// An anonymous copy avoids collisions with package declarations.
+		// Preserve the signature, including named results and bare returns.
+		signature := source[pos.Offset(solve.Type.Params.Pos()):pos.Offset(solve.Body.Pos())]
+		body.WriteString("fmt.Println((func" + signature + "{\n" + probe.Setup + "\n" + tail + ")(2))\n")
 	}
 	body.WriteString("}")
 	// Offsets must use physical bytes even for files with //line directives.

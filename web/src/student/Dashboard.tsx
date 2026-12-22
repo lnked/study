@@ -111,81 +111,65 @@ export function Preferences({
       }}
     >
       <fieldset disabled={busy}>
-        <div className="student-grid">
-          <article>
-            <h2>{panelText("Напоминания")}</h2>
-            <label className="student-row">
-              <input
-                type="checkbox"
-                checked={form.emailEnabled}
-                onChange={(e) => patch({ emailEnabled: e.target.checked })}
-              />
-              {panelText("Письма на")} {email}
-            </label>
-            <p>{panelText("На локальном стенде письма приходят в Mailpit.")}</p>
-            <div className="student-row days">
-              {[
-                panelText("Пн"),
-                panelText("Вт"),
-                panelText("Ср"),
-                panelText("Чт"),
-                panelText("Пт"),
-                panelText("Сб"),
-                panelText("Вс"),
-              ].map((day, i) => {
-                const n = i + 1,
-                  active = form.weekdays.includes(n);
-                return (
-                  <button
-                    type="button"
-                    aria-pressed={active}
-                    key={day}
-                    onClick={() =>
-                      patch({
-                        weekdays: active
-                          ? form.weekdays.filter((x) => x !== n)
-                          : [...form.weekdays, n].sort(),
-                      })
-                    }
-                  >
-                    {day}
-                  </button>
-                );
-              })}
-            </div>
-            <label>
-              {panelText("Время")}
-              <input
-                required
-                type="time"
-                value={form.time}
-                onChange={(e) => patch({ time: e.target.value })}
-              />
-            </label>
-            <label>
-              {panelText("Часовой пояс")}
-              <select value={form.timezone} onChange={(e) => patch({ timezone: e.target.value })}>
-                {[...zones].map((z) => (
-                  <option key={z}>{z}</option>
-                ))}
-              </select>
-            </label>
-          </article>
-          <article>
-            <h2>{panelText("Оформление")}</h2>
-            {(["system", "light", "dark"] as const).map((v, i) => (
-              <label className="student-row" key={v}>
-                <input
-                  name="theme"
-                  type="radio"
-                  checked={form.theme === v}
-                  onChange={() => patch({ theme: v })}
-                />
-                {[panelText("Как в системе"), panelText("Светлая"), panelText("Тёмная")][i]}
-              </label>
-            ))}
-          </article>
-        </div>
+        <article>
+          <h2>{panelText("Напоминания")}</h2>
+          <label className="student-row">
+            <input
+              type="checkbox"
+              checked={form.emailEnabled}
+              onChange={(e) => patch({ emailEnabled: e.target.checked })}
+            />
+            {panelText("Письма на")} {email}
+          </label>
+          <p>{panelText("На локальном стенде письма приходят в Mailpit.")}</p>
+          <div className="student-row days">
+            {[
+              panelText("Пн"),
+              panelText("Вт"),
+              panelText("Ср"),
+              panelText("Чт"),
+              panelText("Пт"),
+              panelText("Сб"),
+              panelText("Вс"),
+            ].map((day, i) => {
+              const n = i + 1,
+                active = form.weekdays.includes(n);
+              return (
+                <button
+                  type="button"
+                  aria-pressed={active}
+                  key={day}
+                  onClick={() =>
+                    patch({
+                      weekdays: active
+                        ? form.weekdays.filter((x) => x !== n)
+                        : [...form.weekdays, n].sort(),
+                    })
+                  }
+                >
+                  {day}
+                </button>
+              );
+            })}
+          </div>
+          <label>
+            {panelText("Время")}
+            <input
+              required
+              type="time"
+              value={form.time}
+              onChange={(e) => patch({ time: e.target.value })}
+            />
+          </label>
+          <label>
+            {panelText("Часовой пояс")}
+            <select value={form.timezone} onChange={(e) => patch({ timezone: e.target.value })}>
+              {[...zones].map((z) => (
+                <option key={z}>{z}</option>
+              ))}
+            </select>
+          </label>
+        </article>
         {form.emailEnabled && !form.weekdays.length && (
           <p>{panelText("Выберите хотя бы один день.")}</p>
         )}

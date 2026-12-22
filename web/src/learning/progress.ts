@@ -30,7 +30,10 @@ export function overview(progress: Progress) {
 }
 
 export class CourseError extends Error {
-  constructor(readonly status: number) {
+  constructor(
+    readonly status: number,
+    readonly response?: Response,
+  ) {
     super(
       status === 401
         ? panelText("Сессия истекла. Войдите снова.")
@@ -42,7 +45,12 @@ export class CourseError extends Error {
     );
   }
 }
-export async function request(path: string, signal: AbortSignal, body?: object) {
+export async function request(
+  path: string,
+  signal: AbortSignal,
+  body?: object,
+  locale = readingLocale(),
+) {
   const response = await fetch("/api/v1/" + path, {
     cache: "no-store",
     signal,
@@ -50,7 +58,7 @@ export async function request(path: string, signal: AbortSignal, body?: object) 
       ...(body && { "Content-Type": "application/json" }),
       ...((path.startsWith("lessons/") && path.endsWith("/help")) ||
       /^stages\/[^/]+\/assessment(?:\/|$)/.test(path)
-        ? { "X-Study-Locale": readingLocale() }
+        ? { "X-Study-Locale": locale }
         : {}),
     },
     ...(body && {
@@ -58,7 +66,7 @@ export async function request(path: string, signal: AbortSignal, body?: object) 
       body: JSON.stringify(body),
     }),
   });
-  if (!response.ok) throw new CourseError(response.status);
+  if (!response.ok) throw new CourseError(response.status, response);
   return response;
 }
 

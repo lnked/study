@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Bookmark, NotebookPen } from "lucide-react";
 import { placeLink, same, type Note, type Place, type Profile, type Save } from "./model";
 import { glossary } from "../i18n/glossary";
-import { useReadingLocale, ReadingLanguage } from "../i18n/ReadingLanguage";
+import { useReadingLocale } from "../i18n/ReadingLanguage";
 function Editor({ note, save, close }: { note: Note; save: Save; close: () => void }) {
   const [text, set] = useState(note.text);
   const [busy, block] = useState(false);
@@ -72,14 +72,14 @@ export function Library({
   save: Save;
   title: (id: string) => string;
 }) {
-  const [locale, choose] = useReadingLocale();
+  const [locale] = useReadingLocale();
   const terms = glossary(locale);
-  const [tab, set] = useState(panelText("Закладки")),
+  const [tab, set] = useState("Закладки"),
     [query, search] = useState(""),
     [edit, select] = useState<number>();
   const matches = (s: string) => s.toLowerCase().includes(query.trim().toLowerCase());
   const items =
-    tab === panelText("Словарь")
+    tab === "Словарь"
       ? terms
           .filter((pair) => matches(pair.join(" ")))
           .map(([term, text]) => (
@@ -88,7 +88,7 @@ export function Library({
               <p>{text}</p>
             </article>
           ))
-      : (tab === panelText("Закладки") ? profile.bookmarks : profile.notes)
+      : (tab === "Закладки" ? profile.bookmarks : profile.notes)
           .filter((item) => matches(title(item.lessonId) + " " + ("text" in item ? item.text : "")))
           .map((item) => {
             const note = "text" in item ? (item as Note) : undefined;
@@ -127,7 +127,7 @@ export function Library({
   return (
     <>
       <div className="student-row">
-        {[panelText("Закладки"), panelText("Заметки"), panelText("Словарь")].map((t) => (
+        {["Закладки", "Заметки", "Словарь"].map((t) => (
           <button
             key={t}
             aria-pressed={t === tab}
@@ -137,13 +137,10 @@ export function Library({
               select(undefined);
             }}
           >
-            {t}
+            {panelText(t)}
           </button>
         ))}
       </div>
-      {tab === panelText("Словарь") && (
-        <ReadingLanguage label={panelText("Язык словаря")} locale={locale} choose={choose} />
-      )}
       <input
         type="search"
         aria-label={panelText("Поиск в библиотеке")}

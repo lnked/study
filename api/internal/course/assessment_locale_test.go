@@ -20,6 +20,9 @@ func TestAssessmentLocales(t *testing.T) {
 								t.Fatalf("%s/%s/%d %s: %q => %q", stage.ID, c.ID, v, locale, source, text)
 							}
 						}
+						if requirement := SkillRequirement(stage.ID, c.ID); requirement != "" {
+							check(requirement, AssessmentText(locale, requirement))
+						}
 						for _, s := range []string{c.Kind, c.Title, c.Feedback} {
 							check(s, AssessmentText(locale, s))
 						}

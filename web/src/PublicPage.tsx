@@ -12,8 +12,9 @@ import {
 } from "lucide-react";
 import type { CourseState } from "./course";
 import { copy, count } from "./i18n";
-import { LanguagePicker } from "./i18n/LanguagePicker";
-import { pageURL, rememberLocale, type Locale } from "./routes";
+import { HeaderTools } from "./HeaderTools";
+import { useReadingLocale } from "./i18n/ReadingLanguage";
+import { navigationURL, rememberLocale, type Locale } from "./routes";
 import { Syllabus } from "./Syllabus";
 import { Example, useHydrated } from "./Example";
 
@@ -32,7 +33,7 @@ function Overview({ state, locale }: { state: CourseState; locale: Locale }) {
       <h1>{t.title}</h1>
       <p className="intro">{t.intro}</p>
       <div className="actions">
-        <a className="primary" href={pageURL(locale, true)}>
+        <a className="primary" href={navigationURL(locale, true)}>
           {t.start} <ArrowRight size={19} />
         </a>
         {modules.length === 0 ? (
@@ -86,7 +87,7 @@ function Lesson({ locale }: { locale: Locale }) {
   const answer = "Привет, Go!";
   return (
     <>
-      <a id="lesson" className="link" href={pageURL(locale, false)}>
+      <a id="lesson" className="link" href={navigationURL(locale, false)}>
         <ArrowLeft size={17} />
         {t.back}
       </a>
@@ -166,24 +167,34 @@ export function PublicPage({
   retry: () => void;
 }) {
   const t = copy(locale);
+  const [, choose] = useReadingLocale();
+  function rememberLanguage() {
+    if (preview) rememberLocale(locale);
+  }
   return (
     <>
       <header>
         <nav className="wrap">
-          <a className="brand" href={pageURL(locale, false)}>
+          <a className="brand" href={navigationURL(locale, false)}>
             study<span>.</span>
           </a>
           <a href="#program">{t.program}</a>
-          {preview && <LanguagePicker locale={locale} lesson={lesson} />}
-          <a
-            href="/login/"
-            onClick={() => {
-              if (preview && locale !== "ru") rememberLocale(locale);
+          <HeaderTools
+            locale={locale}
+            choose={(next) => {
+              choose(next);
+              if (preview)
+                window.location.assign(navigationURL(next, lesson) + window.location.hash);
             }}
-          >
-            {signedIn ? t.account : t.login}
-          </a>
-          <a href={pageURL(locale, !lesson)} className="primary">
+            account={signedIn ? t.account : undefined}
+            onAccount={rememberLanguage}
+          />
+          {!signedIn && (
+            <a href="/login/" onClick={rememberLanguage}>
+              {t.login}
+            </a>
+          )}
+          <a href={navigationURL(locale, !lesson)} className="primary">
             {lesson ? t.overview : t.trial}
           </a>
         </nav>

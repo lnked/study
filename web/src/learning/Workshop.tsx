@@ -35,7 +35,11 @@ export function Workshop({ stage, email }: { stage: string; email: string }) {
         stdin(project.example);
         save(d.revision ? d : { ...d, logic: project.logic, model: project.model });
         warn("");
-        say(d.passed ? panelText("Проект сдан") : "");
+        say(
+          d.passed
+            ? panelText("Зачёт сохранён. Чтобы проверить текущий код, сдайте проект ещё раз.")
+            : "",
+        );
       })
       .catch((e) => {
         if (!c.signal.aborted) warn(failure(e));
@@ -123,7 +127,7 @@ export function Workshop({ stage, email }: { stage: string; email: string }) {
   const src = file === "main" ? p.main : doc[file];
   function edit(value: string) {
     if (file !== "main" && doc) {
-      save({ ...doc, [file]: value, passed: false });
+      save({ ...doc, [file]: value });
       say(panelText("Есть несохранённые изменения"));
       show(undefined);
     }

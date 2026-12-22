@@ -20,16 +20,16 @@ func TestRequirements(t *testing.T) {
 		for _, task := range tasks[:7] {
 			state.credits[task.ID] = Credit{Solved: true, Independent: true}
 		}
-		if a := state.project(tasks); a.Required != 8 || a.Solved != 7 || a.meetsRequirements() {
+		if a := state.project("", tasks); a.Required != 8 || a.Solved != 7 || a.meetsRequirements() {
 			t.Fatalf("threshold for %d", n)
 		}
 		state.credits[tasks[7].ID] = Credit{Solved: true}
-		if state.project(tasks).meetsRequirements() {
+		if state.project("", tasks).meetsRequirements() {
 			t.Fatal("passed without control")
 		}
 		delete(state.credits, tasks[7].ID)
 		state.credits[tasks[n-1].ID] = Credit{Solved: true}
-		if !state.project(tasks).meetsRequirements() {
+		if !state.project("", tasks).meetsRequirements() {
 			t.Fatalf("eight of %d rejected", n)
 		}
 	}
@@ -174,7 +174,7 @@ func TestWorkshopExpansionPreservesEarnedProgress(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	a := state.project(tasks)
+	a := state.project("", tasks)
 	if !a.Passed || a.Solved != 3 || !a.ControlPassed || a.Independent != 2 || a.Required != 7 || len(a.Tasks) != 8 || a.Tasks[7].Variant != 3 {
 		t.Fatalf("progress lost: %+v", a)
 	}

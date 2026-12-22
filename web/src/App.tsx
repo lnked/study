@@ -1,12 +1,13 @@
+import { useHydrated } from "./Example";
 import { useReadingLocale } from "./i18n/ReadingLanguage";
 import { Student } from "./student/Student";
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { fetchCourse, type CourseState } from "./course";
 import { Learning } from "./learning/Learning";
 import { Login } from "./Login";
 import { useSession } from "./useSession";
 import { LoginPending, PublicPage } from "./PublicPage";
-import { pagePath, legacyPath, localeOf } from "./routes";
+import { pagePath, legacyPath, localeOf, navigationURL } from "./routes";
 
 export function App() {
   const [studyLocale] = useReadingLocale();
@@ -16,23 +17,18 @@ export function App() {
   const locale = localeOf(window.location.pathname);
   const path = pagePath(window.location.pathname);
   const lesson = path === "/lesson/";
-  const {
-    account,
-    checking,
-    error: sessionError,
-    refresh,
-    update,
-  } = useSession(
-    ["#projects", "#studio", "#history", "#settings", "#library", "#progress"].includes(route) ||
-      route.startsWith("#read/") ||
-      route.startsWith("#stage/") ||
-      route.startsWith("#workshop/") ||
-      route === "#project/calculator",
-  );
+  const hydrated = useHydrated();
+  const privateRoute = path === "/" && locale === "ru" && !!route && route !== "#program";
+  useLayoutEffect(() => {
+    if (hydrated) document.documentElement.classList.remove("study-resuming");
+  }, [hydrated]);
+  const { account, checking, error: sessionError, refresh, update } = useSession(privateRoute);
   useEffect(() => {
-    if (window.location.pathname === "/")
-      document.documentElement.lang = account ? studyLocale : "ru";
-  }, [studyLocale, account]);
+    document.documentElement.lang =
+      path === "/login/" || (account && !lesson && locale === "ru") || !import.meta.env.DEV
+        ? studyLocale
+        : locale;
+  }, [studyLocale, account, path, lesson, locale]);
   useEffect(() => {
     function navigate() {
       const hash = window.location.hash;
@@ -89,20 +85,39 @@ export function App() {
         account={account}
         onChange={(user) => {
           update(user);
-          window.location.assign(user ? "/#resume" : "/");
+          window.location.assign(user ? "/#resume" : navigationURL(studyLocale, false));
         }}
       />
     );
   }
+  if (hydrated && privateRoute && account === undefined)
+    return (
+      <main className="wrap session-pending" id="content">
+        {sessionError ? (
+          <>
+            <p role="alert">Не удалось проверить вход.</p>
+            <button className="link" onClick={refresh}>
+              Повторить
+            </button>
+          </>
+        ) : (
+          <p role="status">Проверяем вход…</p>
+        )}
+      </main>
+    );
   if (account && !lesson && locale === "ru")
     return (
       <>
         {checking && (
-          <p className="wrap" role="status">
+          <p className="session-overlay" role="status">
             {sessionError ? "Нет связи. Урок откроется после проверки входа." : "Проверяем вход…"}
           </p>
         )}
-        <div hidden={checking} inert={checking}>
+        <div
+          style={checking ? { visibility: "hidden" } : undefined}
+          inert={checking}
+          aria-hidden={checking}
+        >
           <Student
             key={account.email + (route === "#settings" ? ":settings" : "")}
             email={account.email}
@@ -121,7 +136,7 @@ export function App() {
     );
   return (
     <PublicPage
-      locale={locale}
+      locale={import.meta.env.DEV ? locale : studyLocale}
       preview={import.meta.env.DEV}
       lesson={lesson}
       state={state}

@@ -1,6 +1,7 @@
+import { HeaderTools } from "./HeaderTools";
 import { ui } from "./i18n/study";
-import { ReadingLanguage, useReadingLocale } from "./i18n/ReadingLanguage";
-import { pageURL } from "./routes";
+import { useReadingLocale } from "./i18n/ReadingLanguage";
+import { navigationURL } from "./routes";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, Mail, MailCheck, UserRound } from "lucide-react";
 import { AuthError, logout, sendCode, verify, type Account } from "./auth";
@@ -70,17 +71,18 @@ export function Login({
     t.retryIn + " " + Math.floor(seconds / 60) + ":" + String(seconds % 60).padStart(2, "0");
   return (
     <main lang={locale} className="login" tabIndex={-1} id="content">
-      <a className="brand" href={pageURL(locale, false)}>
-        study<span>.</span>
-      </a>
-      <ReadingLanguage
-        label={t.language}
-        locale={locale}
-        choose={(next) => {
-          choose(next);
-          setError("");
-        }}
-      />
+      <div className="login-header">
+        <a className="brand" href={navigationURL(locale, false)}>
+          study<span>.</span>
+        </a>
+        <HeaderTools
+          locale={locale}
+          choose={(next) => {
+            choose(next);
+            setError("");
+          }}
+        />
+      </div>
       <div className="login-card">
         <div className="stamp">{account ? <UserRound /> : sent ? <MailCheck /> : <Mail />}</div>
         {account ? (
@@ -176,7 +178,7 @@ export function Login({
         {error && <p role="alert">{error}</p>}
       </div>
       {!account && <p>{t.newUser}</p>}
-      <a href={pageURL(locale, false)} className="link">
+      <a href={navigationURL(locale, false)} className="link">
         <ArrowLeft size={17} />
         {t.overview}
       </a>
