@@ -49,7 +49,7 @@ export const ptBR = {
   error: "Não foi possível carregar o programa do curso.",
   retry: "Tentar novamente",
   empty: "O curso ainda não tem módulos.",
-  locked: "Bloqueado",
+  freeOrder: "Entre para começar por qualquer aula ou projeto.",
   courseMeta: "Aprenda Go do zero — study",
   courseDescription:
     "Aprenda Go com exemplos interativos. Acompanhe o programa linha por linha, resolva exercícios e crie uma calculadora de terminal.",

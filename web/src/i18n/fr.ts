@@ -50,7 +50,7 @@ export const fr = {
   error: "Impossible de charger le programme.",
   retry: "Réessayer",
   empty: "Le cours ne contient pas encore de modules.",
-  locked: "Verrouillé",
+  freeOrder: "Connectez-vous pour commencer par le cours ou le projet de votre choix.",
   courseMeta: "Apprenez Go à partir de zéro — study",
   courseDescription:
     "Découvrez Go avec des exemples interactifs. Suivez chaque ligne d’un programme, faites des exercices et créez une calculatrice en ligne de commande.",

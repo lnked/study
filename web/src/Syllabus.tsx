@@ -1,4 +1,4 @@
-import { ChevronDown, LockKeyhole, RefreshCw, ArrowUpRight } from "lucide-react";
+import { ChevronDown, RefreshCw, ArrowUpRight } from "lucide-react";
 import type { CourseState } from "./course";
 import { copy, count, topic } from "./i18n";
 import { navigationURL, type Locale } from "./routes";
@@ -16,6 +16,7 @@ export function Syllabus({
   return (
     <section className="panel" id="program" tabIndex={-1}>
       <h2>{t.syllabus}</h2>
+      <p>{t.freeOrder}</p>
       <div aria-live="polite">
         {state.status === "loading" && (
           <>
@@ -55,10 +56,7 @@ export function Syllabus({
                           <ArrowUpRight size={16} />
                         </a>
                       ) : (
-                        <>
-                          <LockKeyhole size={13} aria-label={t.locked} />
-                          {topic(locale, stage)}
-                        </>
+                        topic(locale, stage)
                       )}
                     </li>
                   ))}

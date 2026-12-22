@@ -13,16 +13,42 @@ export type CourseStage = Stage & {
 };
 export type Progress = { lastLessonId: string; modules: (Stage & { stages: CourseStage[] })[] };
 
+export function ready(stage: CourseStage) {
+  return (
+    (stage.status === "available" || stage.status === "completed") &&
+    stage.lessons.length > 0 &&
+    stage.lessons.every((l) => l.completed)
+  );
+}
+
 export function overview(progress: Progress) {
   const stages = progress.modules.flatMap((m) => m.stages);
   const accessible = stages.filter((s) => s.status === "available" || s.status === "completed");
-  const lessons = accessible.flatMap((s) => s.lessons);
-  const last = lessons.find((l) => l.id === progress.lastLessonId);
-  const next = lessons.find((l) => !l.completed);
+  const index = accessible.findIndex((s) => s.lessons.some((l) => l.id === progress.lastLessonId));
+  const recent = accessible[index];
+  const last = recent?.lessons.find((l) => l.id === progress.lastLessonId);
+  // Stay in the chosen stage, then continue forward before revisiting skipped stages.
+  const available = (s: CourseStage) => s.status === "available";
+  const current =
+    accessible.slice(Math.max(index, 0)).find(available) ?? accessible.find(available);
+  const next = current?.lessons.find((l) => !l.completed);
+  const project = current?.project ? current : undefined;
+  const practice = current && ready(current) ? current : undefined;
   const suggested = last && !last.completed ? last : (next ?? last);
+  const resume = !last
+    ? "#home"
+    : project
+      ? "#project/calculator"
+      : practice
+        ? "#stage/" + practice.id
+        : "#read/" + last.id;
   return {
     total: stages.length,
     done: stages.filter((s) => s.status === "completed").length,
+    current,
+    project,
+    practice,
+    resume,
     last,
     next,
     suggested,

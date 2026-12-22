@@ -53,7 +53,7 @@ export const de = {
   error: "Der Kursplan konnte nicht geladen werden.",
   retry: "Erneut versuchen",
   empty: "Der Kurs enthält noch keine Module.",
-  locked: "Gesperrt",
+  freeOrder: "Nach der Anmeldung kannst du mit jeder Lektion oder jedem Projekt beginnen.",
   courseMeta: "Go von Grund auf lernen — study",
   courseDescription:
     "Lerne Go mit interaktiven Beispielen. Verfolge Programme Zeile für Zeile, löse Aufgaben und entwickle einen Taschenrechner für die Konsole.",

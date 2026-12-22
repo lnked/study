@@ -2,14 +2,13 @@ import { ui, lessonTitle } from "../i18n/study";
 import { topic } from "../i18n";
 import { useReadingLocale } from "../i18n/ReadingLanguage";
 
-import { ready } from "./assessment";
 import { Playground } from "./Playground";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { Practice } from "./Practice";
 import { LessonGuide } from "./guide/Guide";
 import { Trace } from "./Trace";
 import "./reader.css";
-import { overview, type Lesson, type Progress } from "./progress";
+import { ready, overview, type Lesson, type Progress } from "./progress";
 
 export function Reader({
   email,

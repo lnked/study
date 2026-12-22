@@ -1,29 +1,22 @@
 import { panelText } from "../i18n/panel";
 import { ui, lessonTitle } from "../i18n/study";
-import { ready, pendingStage } from "./assessment";
 import { ArrowRight, Check, ChevronDown, LockKeyhole, Play } from "lucide-react";
 import { count, topic } from "../i18n";
 import { useReadingLocale } from "../i18n/ReadingLanguage";
-import { overview, type Progress } from "./progress";
+import { ready, overview, type Progress } from "./progress";
 import reader from "./reader.svg";
 
 type Props = { progress: Progress; open: (id: string) => void; busy: boolean };
 
 export function CourseMap({ progress, open, busy }: Props) {
   const [locale] = useReadingLocale();
-  const { done, total, suggested, last } = overview(progress);
-  const project = progress.modules
-    .flatMap((m) => m.stages)
-    .find((s) => s.project && s.status === "available");
-  const practice = pendingStage(progress.modules.flatMap((m) => m.stages));
-  const current = progress.modules.find((unit) =>
-    unit.stages.some((stage) => stage.lessons.some((l) => l.id === suggested?.id)),
-  );
+  const { done, total, suggested, last, project, practice, current } = overview(progress);
   return (
     <>
       <div className="map-title">
         <div className="eyebrow">{panelText("Программа курса")}</div>
         <h1>{locale === "ru" ? "Программирование на Go" : ui(locale).course + " · Go"}</h1>
+        <p>{panelText("Можно начать с любого урока или проекта.")}</p>
       </div>
       <aside className="course-aside">
         <section className="counter">
@@ -87,7 +80,7 @@ export function CourseMap({ progress, open, busy }: Props) {
       </aside>
       <section className="modules" aria-label={panelText("Модули")}>
         {progress.modules.map((unit, i) => (
-          <details key={unit.id} open={unit === current || (!current && i === 0)}>
+          <details key={unit.id} open={current ? unit.stages.includes(current) : i === 0}>
             <summary>
               <span className="number">{String(i + 1).padStart(2, "0")}</span>
               <span>

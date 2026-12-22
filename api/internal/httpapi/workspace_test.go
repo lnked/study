@@ -112,7 +112,7 @@ func TestWorkspaceHTTP(t *testing.T) {
 	}
 	post(prefix+`format","logic":"package main\nfunc main(){}"}`, 200)
 	post(prefix+`format","logic":"??? "}`, 422)
-	post(prefix+`load","stage":"backend"}`, 403)
+	post(prefix+`load","stage":"backend"}`, 200)
 	post(prefix+`save","stage":"intro","task":"final","logic":null}`, 400)
 	post(prefix+`save","stage":"contacts","logic":"partial"}`, 400)
 	post(prefix+`check","stage":"contacts","logic":"partial","model":null}`, 400)

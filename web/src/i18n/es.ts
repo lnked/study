@@ -49,7 +49,7 @@ export const es = {
   error: "No se pudo cargar el temario.",
   retry: "Reintentar",
   empty: "Este curso aún no tiene módulos.",
-  locked: "Bloqueado",
+  freeOrder: "Inicia sesión para empezar por cualquier lección o proyecto.",
   courseMeta: "Aprende Go desde cero — study",
   courseDescription:
     "Aprende Go con ejemplos interactivos. Sigue un programa línea por línea, resuelve ejercicios y crea una calculadora de consola.",

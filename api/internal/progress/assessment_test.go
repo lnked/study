@@ -151,7 +151,7 @@ func TestLegacyMigration(t *testing.T) {
 	if _, err = s.Open(ctx, 1, "declare"); err != nil {
 		t.Fatal(err)
 	}
-	if _, err = s.Open(ctx, 2, "declare"); !errors.Is(err, ErrLocked) {
+	if _, err = s.Assessment(ctx, 2, "intro"); !errors.Is(err, ErrLocked) {
 		t.Fatal("partial progress promoted")
 	}
 	sql, err := os.ReadFile("migrations/004_assessments.down.sql")

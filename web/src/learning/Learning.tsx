@@ -3,7 +3,7 @@ import { Supplement } from "../student/Studio";
 import { Workshop } from "./Workshop";
 import { Calculator } from "./Calculator";
 import { AssessmentPage } from "./AssessmentPage";
-import { fetchAssessment, pendingStage, type Assessment } from "./assessment";
+import { fetchAssessment, type Assessment } from "./assessment";
 import { useEffect, useRef, useState } from "react";
 import { CourseMap } from "./Map";
 import { Reader } from "./Reader";
@@ -45,20 +45,7 @@ export function Learning({
       const progress = await fetchProgress(signal);
       if (signal.aborted) return;
       if (route === "#resume") {
-        const last = overview(progress).last;
-        const project = progress.modules
-          .flatMap((m) => m.stages)
-          .find((s) => s.project && s.status === "available");
-        const practice = pendingStage(progress.modules.flatMap((m) => m.stages));
-        window.location.replace(
-          project
-            ? "#project/calculator"
-            : practice
-              ? "#stage/" + practice.id
-              : last
-                ? "#read/" + last.id
-                : "#home",
-        );
+        window.location.replace(overview(progress).resume);
         return;
       }
       if (
@@ -72,13 +59,20 @@ export function Learning({
               (s.status === "available" || s.status === "completed"),
           )
       ) {
-        setError(panelText("Чтобы открыть проект, завершите этап «Функции»."));
+        setError(panelText("Проект недоступен."));
         return;
       }
       const assessment = route.startsWith("#stage/")
         ? await fetchAssessment(stageId, signal)
         : undefined;
-      const lesson = route.startsWith("#read/") ? await readLesson(stageId, signal) : undefined;
+      let lesson: Lesson | undefined;
+      if (route.startsWith("#read/")) {
+        if (progress.lastLessonId !== stageId) {
+          await recordLesson(stageId, "open", signal, email);
+          progress.lastLessonId = stageId;
+        }
+        lesson = await readLesson(stageId, signal);
+      }
       if (!signal.aborted) setScreen({ progress, lesson, assessment });
     }
     load().catch((e) => {
@@ -87,7 +81,7 @@ export function Learning({
       else setError(e instanceof CourseError ? e.message : panelText("Не удалось загрузить курс."));
     });
     return () => controller.abort();
-  }, [attempt, route, refresh, stageId]);
+  }, [attempt, route, refresh, stageId, email]);
   async function change(id: string, kind: "open" | "complete") {
     if (action.current) return;
     const controller = new AbortController();

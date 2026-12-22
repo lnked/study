@@ -46,7 +46,7 @@ export const zhCN = {
   error: "无法加载课程大纲。",
   retry: "重试",
   empty: "本课程暂无模块。",
-  locked: "未解锁",
+  freeOrder: "登录后可从任意课程或项目开始。",
   courseMeta: "从零开始学习 Go — study",
   courseDescription: "通过交互式示例学习 Go。逐行跟踪程序，完成练习，制作命令行计算器。",
   lessonMeta: "你的第一个 Go 程序 — study 试听课",

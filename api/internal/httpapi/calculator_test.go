@@ -81,14 +81,14 @@ func TestCalculatorHTTP(t *testing.T) {
 	if request(nil, "read", origin, read).Code != 401 || request(alice, "read", "https://wrong.test", read).Code != 403 {
 		t.Fatal("missing auth or origin guard")
 	}
-	send("read", read, 403)
+	send("read", read, 200)
 	for _, stage := range catalog.Modules[0].Stages[:5] {
 		for _, lesson := range stage.Lessons {
 			_, err = store.Open(ctx, user.ID, lesson.ID)
 			must(err)
 			must(store.Complete(ctx, user.ID, lesson.ID))
 		}
-		send("read", read, 403)
+		send("read", read, 200)
 		for _, task := range course.Challenges(stage.ID, 1) {
 			_, _, err = store.Submit(ctx, user.ID, stage.ID, progress.Attempt{TaskID: task.ID, Variant: 1}, task.Solution, testgrade.Reference(t, stage.ID, task))
 			must(err)
@@ -97,7 +97,7 @@ func TestCalculatorHTTP(t *testing.T) {
 	if _, err = store.Assessment(ctx, user.ID, "calculator"); !errors.Is(err, progress.ErrLocked) {
 		t.Fatal("project accepted assessment")
 	}
-	if request(bob, "read", origin, read).Code != 403 || request(bob, "read", origin, map[string]any{"email": "bob@example.test"}).Code != 403 {
+	if request(bob, "read", origin, read).Code != 403 || request(bob, "read", origin, map[string]any{"email": "bob@example.test"}).Code != 200 {
 		t.Fatal("project leaked")
 	}
 	send("read", map[string]any{"email": "bob@example.test"}, 403)

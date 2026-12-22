@@ -69,6 +69,33 @@ it("prefers the last unfinished lesson, then the first unfinished lesson", () =>
   stage.status = "completed";
   expect(overview(progress)).toMatchObject({ done: 1, total: 3, suggested: { id: "two" } });
 });
+it("resumes the chosen topic across gaps without advancing skipped stages", () => {
+  const progress = sample();
+  const stages = progress.modules[0].stages;
+  const project = { ...stages[0], id: "calculator", project: true, lessons: [] };
+  const advanced = {
+    ...stages[0],
+    id: "advanced",
+    lessons: [
+      { id: "later", title: "Тема", completed: false },
+      { id: "last", title: "Итог", completed: false },
+    ],
+  };
+  stages.push(project, advanced);
+  expect(overview(progress)).toMatchObject({ resume: "#home", suggested: { id: "one" } });
+  progress.lastLessonId = "later";
+  stages[0].lessons.forEach((l) => (l.completed = true));
+  expect(overview(progress)).toMatchObject({ resume: "#read/later", suggested: { id: "later" } });
+  advanced.lessons[0].completed = true;
+  expect(overview(progress).next?.id).toBe("last");
+  advanced.lessons[1].completed = true;
+  expect(overview(progress)).toMatchObject({ resume: "#stage/advanced", done: 0 });
+  advanced.status = "completed";
+  expect(overview(progress)).toMatchObject({ practice: { id: "intro" }, done: 1 });
+  stages[0].status = "completed";
+  progress.lastLessonId = "two";
+  expect(overview(progress).resume).toBe("#project/calculator");
+});
 it("never offers hidden lessons or follows stale progress", () => {
   const progress = sample();
   progress.lastLessonId = "hidden";

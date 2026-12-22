@@ -117,27 +117,19 @@ func (s *Service) load(ctx context.Context, user int64) (history, error) {
 	return h, rows.Err()
 }
 
-// The map and direct requests use the same prerequisite rules.
+// Published stages are independent. Only assessment readiness depends on lesson completion.
 func (h history) overview(c course.Course) Overview {
 	var latest int64
 	out := Overview{lessons: make(map[string]Lesson), ready: make(map[string]bool)}
-	stages := make(map[string]Stage)
 	for _, m := range c.Modules {
 		module := Module{ID: m.ID, Title: m.Title}
 		for _, s := range m.Stages {
 			out.ready[s.ID] = false
 			view := Stage{Project: s.ID == "calculator", ID: s.ID, Title: s.Title, Lessons: []Summary{}}
-			switch {
-			case len(s.Lessons) == 0 && !view.Project:
+			if len(s.Lessons) == 0 && !view.Project {
 				view.Status = "unpublished"
 				view.Reason = "Уроки ещё не опубликованы"
-			case s.Requires != "" && stages[s.Requires].Status != "completed":
-				view.Status = "locked"
-				for _, lesson := range s.Lessons {
-					out.lessons[lesson.ID] = Lesson{}
-				}
-				view.Reason = "Завершите этап «" + stages[s.Requires].Title + "»"
-			default:
+			} else {
 				view.Status = "available"
 				allDone := true
 				for _, lesson := range s.Lessons {
@@ -158,7 +150,6 @@ func (h history) overview(c course.Course) Overview {
 					view.Status = "completed"
 				}
 			}
-			stages[s.ID] = view
 			module.Stages = append(module.Stages, view)
 		}
 		out.Modules = append(out.Modules, module)
@@ -183,7 +174,7 @@ func (s *Service) lesson(ctx context.Context, user int64, id string, requireOpen
 	if !known {
 		return Lesson{}, ErrUnknown
 	}
-	if lesson.ID == "" || requireOpened && h.lessons[id].opened == 0 {
+	if requireOpened && h.lessons[id].opened == 0 {
 		return Lesson{}, ErrLocked
 	}
 	return lesson, nil

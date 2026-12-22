@@ -1,13 +1,7 @@
 import { readingLocale } from "../i18n/ReadingLanguage";
 import type { Locale } from "../routes";
 import { named } from "../course";
-import {
-  CourseError,
-  request,
-  type RunResult,
-  type TestReport,
-  type CourseStage,
-} from "./progress";
+import { CourseError, request, type RunResult, type TestReport } from "./progress";
 
 export type Task = {
   testCount?: number;
@@ -41,16 +35,6 @@ export type Action =
   | { kind: "retry" };
 export type Reply = { assessment: Assessment; text?: string; result?: RunResult };
 
-export function ready(stage: CourseStage) {
-  return (
-    (stage.status === "available" || stage.status === "completed") &&
-    stage.lessons.length > 0 &&
-    stage.lessons.every((l) => l.completed)
-  );
-}
-export function pendingStage(stages: CourseStage[]) {
-  return stages.find((stage) => stage.status === "available" && ready(stage));
-}
 function record(v: unknown): v is Record<string, unknown> {
   return !!v && typeof v === "object";
 }

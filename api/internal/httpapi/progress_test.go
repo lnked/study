@@ -98,13 +98,35 @@ func TestProgress(t *testing.T) {
 	request(alice, "GET", "lessons/print-line", 403)
 	request(alice, "POST", "lessons/print-line/complete", 403)
 	request(alice, "POST", "lessons/unknown/open", 404)
-	request(alice, "POST", "lessons/declare/open", 403)
 	request(alice, "GET", "lessons/declare", 403)
 	request(alice, "POST", "lessons/declare/complete", 403)
 	initial := overview(alice)
 	stages := initial.Modules[0].Stages
-	if initial.LastLessonID != "" || len(initial.Modules) != 7 || stages[0].Status != "available" || len(stages[0].Lessons) != 2 || stages[1].Status != "locked" || stages[1].Reason == "" || stages[1].Lessons == nil || len(stages[1].Lessons) != 0 || stages[2].Status != "locked" || stages[3].Status != "locked" || stages[4].Status != "locked" || !stages[5].Project || stages[5].Status != "locked" {
+	if initial.LastLessonID != "" || len(initial.Modules) != 7 || len(stages[0].Lessons) != 2 || !stages[5].Project {
 		t.Fatal("incorrect initial access")
+	}
+	for _, module := range initial.Modules {
+		for _, stage := range module.Stages {
+			if stage.Status != "available" || stage.Reason != "" || (!stage.Project && len(stage.Lessons) == 0) {
+				t.Fatalf("stage %s unavailable", stage.ID)
+			}
+		}
+	}
+	last := initial.Modules[len(initial.Modules)-1]
+	finalStage := last.Stages[len(last.Stages)-1]
+	id := finalStage.Lessons[0].ID
+	request(alice, "GET", "stages/"+finalStage.ID+"/assessment", 403)
+	request(alice, "POST", "lessons/"+id+"/open", 200)
+	request(alice, "GET", "lessons/"+id, 200)
+	request(alice, "POST", "lessons/"+id+"/complete", 204)
+	request(alice, "GET", "stages/"+finalStage.ID+"/assessment", 200)
+	passStage(finalStage.ID)
+	skipped := overview(alice)
+	if skipped.Modules[len(initial.Modules)-1].Stages[len(last.Stages)-1].Status != "completed" {
+		t.Fatal("late stage did not keep its own credit")
+	}
+	if skipped.LastLessonID != id || skipped.Modules[0].Stages[0].Lessons[0].Completed || skipped.Modules[0].Stages[0].Status != "available" {
+		t.Fatal("jump changed earlier progress or lost position")
 	}
 	const practice = "lessons/print-line/practice"
 	const correct = `{"choice":1}`
@@ -226,7 +248,7 @@ func TestProgress(t *testing.T) {
 		t.Fatal("practice changed completion")
 	}
 	request(alice, "POST", "lessons/print-line/complete", 204)
-	request(alice, "POST", "lessons/declare/open", 403)
+	request(alice, "POST", "lessons/declare/open", 200)
 	request(alice, "POST", "lessons/print-order/open", 200)
 	request(alice, "GET", "lessons/print-line", 200)
 	send(alice, "POST", practice, correct, origin, 200)
@@ -235,14 +257,14 @@ func TestProgress(t *testing.T) {
 		t.Fatal("read or duplicate changed position")
 	}
 	request(alice, "POST", "lessons/print-order/complete", 204)
-	request(alice, "POST", "lessons/declare/open", 403)
+	request(alice, "POST", "lessons/declare/open", 200)
 	passStage("intro")
 	stages = overview(alice).Modules[0].Stages
 	if stages[0].Status != "completed" || stages[1].Status != "available" {
 		t.Fatal("next stage not available")
 	}
 	request(alice, "POST", "lessons/declare/open", 200)
-	request(bob, "POST", "lessons/declare/open", 403)
+	request(bob, "GET", "lessons/declare", 403)
 	request(bob, "GET", "lessons/print-line", 403)
 	if overview(bob).LastLessonID != "" {
 		t.Fatal("progress shared between users")
@@ -262,7 +284,7 @@ func TestProgress(t *testing.T) {
 	}
 	request(again, "POST", "lessons/declare/complete", 204)
 	passStage("types")
-	request(again, "POST", "lessons/loop-sum/open", 403)
+	request(again, "POST", "lessons/loop-sum/open", 200)
 	request(again, "POST", "lessons/compare/open", 200)
 	request(again, "POST", "lessons/compare/complete", 204)
 	passStage("conditions")

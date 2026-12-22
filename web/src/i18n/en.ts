@@ -49,7 +49,7 @@ export const en = {
   error: "Could not load the syllabus.",
   retry: "Try again",
   empty: "This course has no modules yet.",
-  locked: "Locked",
+  freeOrder: "Sign in to start with any lesson or project.",
   courseMeta: "Learn Go from scratch — study",
   courseDescription:
     "Explore Go with interactive examples. Trace each line of a program, solve exercises and build a command-line calculator.",

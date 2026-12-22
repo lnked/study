@@ -1,15 +1,8 @@
 import { afterEach, expect, it, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import { AssessmentPage } from "./AssessmentPage";
-import {
-  attempt,
-  fetchAssessment,
-  pendingStage,
-  ready,
-  type Task,
-  type Assessment,
-} from "./assessment";
-import type { CourseStage } from "./progress";
+import { attempt, fetchAssessment, type Task, type Assessment } from "./assessment";
+import { ready, type CourseStage } from "./progress";
 
 const stage: CourseStage = {
   id: "intro",
@@ -46,9 +39,8 @@ afterEach(() => vi.unstubAllGlobals());
 it("resumes an available assessment only after the lessons", () => {
   expect(ready({ ...stage, lessons: [] })).toBe(false);
   expect(ready({ ...stage, lessons: [{ ...stage.lessons[0], completed: false }] })).toBe(false);
-  expect(
-    pendingStage([{ ...stage, status: "completed" }, { ...stage, status: "locked" }, stage]),
-  ).toBe(stage);
+  expect(ready({ ...stage, status: "locked" })).toBe(false);
+  expect(ready(stage)).toBe(true);
 });
 it("renders server credit and preserves pre-migration results", () => {
   const view = (initial: Assessment) =>

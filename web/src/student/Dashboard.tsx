@@ -38,7 +38,7 @@ export function Dashboard({
             {panelText("Освоенные навыки ·")} {profile.skills.length}
           </h2>
           {profile.skills.length === 0 && (
-            <p>{panelText("Завершите первый этап, чтобы увидеть результат.")}</p>
+            <p>{panelText("Завершите любой этап, чтобы увидеть результат.")}</p>
           )}
           {profile.skills.map((s) => (
             <p key={s.stageId}>✓ {topic(readingLocale(), { id: s.stageId, title: s.title })}</p>

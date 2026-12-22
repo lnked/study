@@ -17,8 +17,8 @@ type Module struct {
 }
 
 type Stage struct {
-	ID, Title, Requires string
-	Lessons             []Lesson
+	ID, Title string
+	Lessons   []Lesson
 }
 
 type Lesson struct {
@@ -33,7 +33,6 @@ func (c Course) Validate() error {
 		return fmt.Errorf("missing course version or modules")
 	}
 	ids := make(idSet)
-	dependencies := make(map[string]string)
 	for _, m := range c.Modules {
 		if err := ids.claim(m.ID, m.Title); err != nil {
 			return err
@@ -45,7 +44,6 @@ func (c Course) Validate() error {
 			if err := ids.claim(s.ID, s.Title); err != nil {
 				return err
 			}
-			dependencies[s.ID] = s.Requires
 			if len(s.Lessons) > 0 {
 				if err := validateChallenges(Challenges(s.ID, 1)); err != nil {
 					return fmt.Errorf("stage %s: %w", s.ID, err)
@@ -56,18 +54,6 @@ func (c Course) Validate() error {
 					return err
 				}
 			}
-		}
-	}
-	for id := range dependencies {
-		seen := map[string]bool{}
-		for current := id; current != ""; current = dependencies[current] {
-			if _, ok := dependencies[current]; !ok {
-				return fmt.Errorf("missing prerequisite %q", current)
-			}
-			if seen[current] {
-				return fmt.Errorf("cycle at stage %q", current)
-			}
-			seen[current] = true
 		}
 	}
 	return nil

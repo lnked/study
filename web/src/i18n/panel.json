@@ -922,13 +922,13 @@
     "Exercices d'étape",
     "阶段练习"
   ],
-  "Чтобы открыть проект, завершите этап «Функции».": [
-    "Complete the Functions stage to unlock this project.",
-    "Completa la etapa Funciones para desbloquear este proyecto.",
-    "Complete o estágio Funções para desbloquear este projeto.",
-    "Schließen Sie die Funktionsphase ab, um dieses Projekt freizuschalten.",
-    "Terminez l'étape Fonctions pour débloquer ce projet.",
-    "完成函数阶段以解锁此工程 。"
+  "Можно начать с любого урока или проекта.": [
+    "Start with any lesson or project.",
+    "Puedes empezar por cualquier lección o proyecto.",
+    "Comece por qualquer aula ou projeto.",
+    "Du kannst mit jeder Lektion oder jedem Projekt beginnen.",
+    "Commencez par le cours ou le projet de votre choix.",
+    "可从任意课程或项目开始。"
   ],
   "Не удалось загрузить курс.": [
     "Could not load course.",
@@ -970,13 +970,13 @@
     "Compétences acquises",
     "获得的技能"
   ],
-  "Завершите первый этап, чтобы увидеть результат.": [
-    "Complete the first stage to see your progress.",
-    "Complete la primera etapa para ver su progreso.",
-    "Complete a primeira etapa para ver o seu progresso.",
-    "Schließen Sie die erste Phase ab, um Ihren Fortschritt zu sehen.",
-    "Terminez la première étape pour voir vos progrès.",
-    "完成第一个阶段 看你的进展。"
+  "Завершите любой этап, чтобы увидеть результат.": [
+    "Complete any stage to see your progress.",
+    "Complete cualquier etapa para ver su progreso.",
+    "Complete qualquer etapa para ver o seu progresso.",
+    "Schließen Sie eine beliebige Phase ab, um Ihren Fortschritt zu sehen.",
+    "Terminez une étape de votre choix pour voir vos progrès.",
+    "完成任意阶段即可查看进度。"
   ],
   "Возвращайтесь к теме через 1, 3, 7 и 14 дней после зачёта. Повторение добровольное.": [
     "Review topics 1, 3, 7 and 14 days after passing. Reviews are optional.",
@@ -1230,13 +1230,13 @@
     "正在装入..."
   ],
   "Практикум": ["Projects", "Proyectos", "Projectos", "Projekte", "Projets", "项目"],
-  "Проекты открываются вместе с соответствующими этапами. Калькулятор входит в курс. Остальные пять проектов нужны для допуска к экзамену.": [
-    "Projects open with their stages. The calculator is part of the course. Pass the other five projects to qualify for the exam.",
-    "Proyectos abiertos con sus etapas. La calculadora es parte del curso. Pase los otros cinco proyectos para calificar para el examen.",
-    "Projetos abertos com suas etapas. A calculadora faz parte do curso. Passe os outros cinco projetos para se qualificar para o exame.",
-    "Projekte öffnen sich mit ihren Stufen. Der Rechner ist Teil des Kurses. Passieren Sie die anderen fünf Projekte, um sich für die Prüfung zu qualifizieren.",
-    "Projets ouverts avec leurs étapes. La calculatrice fait partie du cours. Passez les cinq autres projets pour se qualifier pour l'examen.",
-    "项目随阶段而开放,计算器是课程的一部分,通过其他五个项目来取得考试资格."
+  "Проекты можно выполнять в любом порядке. Калькулятор входит в курс. Остальные пять проектов нужны для допуска к экзамену.": [
+    "Complete projects in any order. The calculator is part of the course. Pass the other five projects to qualify for the exam.",
+    "Puedes hacer los proyectos en cualquier orden. La calculadora es parte del curso. Pase los otros cinco proyectos para calificar para el examen.",
+    "Faça os projetos em qualquer ordem. A calculadora faz parte do curso. Passe os outros cinco projetos para se qualificar para o exame.",
+    "Die Reihenfolge der Projekte ist frei. Der Rechner ist Teil des Kurses. Passieren Sie die anderen fünf Projekte, um sich für die Prüfung zu qualifizieren.",
+    "Réalisez les projets dans l’ordre de votre choix. La calculatrice fait partie du cours. Passez les cinq autres projets pour se qualifier pour l'examen.",
+    "可按任意顺序完成项目,计算器是课程的一部分,通过其他五个项目来取得考试资格."
   ],
   "✓ Сдан": ["✓ Passed", "✓ Aprobado", "⇩ Passado", "✓ bestanden", "✓ Passé", "通过了"],
   "Доступен": ["Available", "Disponible", "Disponível", "Verfügbar", "Disponible", "可用"],

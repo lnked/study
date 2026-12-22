@@ -40,5 +40,5 @@ it("shows an empty week without inventing skills", () => {
   };
   expect(
     renderToStaticMarkup(<Dashboard stages={[]} profile={profile} save={async () => true} />),
-  ).toContain("Завершите первый этап");
+  ).toContain("Завершите любой этап");
 });

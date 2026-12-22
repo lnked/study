@@ -57,6 +57,7 @@ describe("guest view", () => {
     expect(html).toContain('href="/lesson/">Введение');
     expect(html.match(/href=/g)).toHaveLength(1);
     expect(html).toContain("Типы");
+    expect(html).toContain("с любого урока или проекта");
   });
   it("distinguishes loading, empty and failed states", () => {
     const view = (state: Parameters<typeof Syllabus>[0]["state"]) =>
